@@ -4057,11 +4057,36 @@
   "payload_max_kg": 12,
   "reach_mm": 3123,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "wrist_moment_nm": [
+   22,
+   22,
+   9.8
+  ],
+  "wrist_inertia_kgm2": [
+   0.65,
+   0.65,
+   0.17
+  ],
   "mass_kg": 540,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-12l",
   "checked": "2026-12-23",
-  "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "verify": false
  },
  {
   "id": "fanuc-m-710ic-20l",
@@ -4391,11 +4416,36 @@
   "payload_max_kg": 70,
   "reach_mm": 2104,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   300,
+   300,
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   30,
+   30,
+   15
+  ],
   "mass_kg": 580,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710id-70",
   "checked": "2026-12-23",
-  "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "verify": false
  },
  {
   "id": "fanuc-m-800-60-20b",
@@ -4449,11 +4499,33 @@
   "payload_max_kg": 60,
   "reach_mm": 2040,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "wrist_moment_nm": [
+   210,
+   210,
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   30,
+   30,
+   20
+  ],
   "mass_kg": 820,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-800ib-60",
   "checked": "2026-12-23",
-  "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "verify": false
  },
  {
   "id": "fanuc-m-810-190-20b",
