@@ -1,9 +1,9 @@
 {
- "built": "2026-12-23T19:13:12.370Z",
- "count": 174,
+ "built": "2026-12-23T19:27:04.172Z",
+ "count": 186,
  "brands": 3,
  "byCategory": {
-  "articulated": 114,
+  "articulated": 126,
   "scara": 41,
   "delta": 12,
   "palletiser": 7

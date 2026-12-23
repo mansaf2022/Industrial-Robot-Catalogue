@@ -3258,11 +3258,26 @@
   "payload_max_kg": 3,
   "reach_mm": 1130,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
   "mass_kg": 130,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2ia-3sl",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet. FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
  },
  {
   "id": "fanuc-m-2ia-6hl",
@@ -3309,14 +3324,38 @@
   "payload_max_kg": 25,
   "reach_mm": 1853,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   51,
+   51,
+   31
+  ],
+  "wrist_inertia_kgm2": [
+   2.2,
+   2.2,
+   1.2
+  ],
   "mass_kg": 210,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
   "variants": [
    "M-20iB/25C"
   ],
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "source_url": "https://www.fanucamerica.com/products/robot/m-20ib-25",
   "checked": "2026-12-23",
-  "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "verify": false
  },
  {
   "id": "fanuc-m-20ib-35s",
@@ -3805,7 +3844,8 @@
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-410ib-140h",
   "checked": "2026-12-23",
-  "verify": false
+  "verify": false,
+  "notes": "The page gives one wrist value without a clear unit (moment or inertia), so it is left out."
  },
  {
   "id": "fanuc-m-410ib-700",
@@ -3835,7 +3875,8 @@
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-410ib-700",
   "checked": "2026-12-23",
-  "verify": false
+  "verify": false,
+  "notes": "The page gives one wrist value without a clear unit (moment or inertia), so it is left out."
  },
  {
   "id": "fanuc-m-410ic-110",
@@ -3865,7 +3906,8 @@
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-410ic-110",
   "checked": "2026-12-23",
-  "verify": false
+  "verify": false,
+  "notes": "The page gives one wrist value without a clear unit (moment or inertia), so it is left out."
  },
  {
   "id": "fanuc-m-410ic-185",
@@ -3879,11 +3921,24 @@
   "payload_max_kg": 185,
   "reach_mm": 3143,
   "reach_basis": "not-stated",
-  "mass_kg": 1600,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "repeat_mm": 0.05,
+  "mass_kg": 1330,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410ic-185",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "notes": "Mass is without the pedestal; FANUC gives 1600 kg with it. The page gives one wrist value without a clear unit (moment or inertia), so it is left out."
  },
  {
   "id": "fanuc-m-410ic-315",
@@ -3897,11 +3952,24 @@
   "payload_max_kg": 315,
   "reach_mm": 3143,
   "reach_basis": "not-stated",
-  "mass_kg": 1600,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "repeat_mm": 0.05,
+  "mass_kg": 1330,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410ic-315",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "notes": "Mass is without the pedestal; FANUC gives 1600 kg with it. The page gives one wrist value without a clear unit (moment or inertia), so it is left out."
  },
  {
   "id": "fanuc-m-410ic-500",
@@ -3915,11 +3983,24 @@
   "payload_max_kg": 500,
   "reach_mm": 3143,
   "reach_basis": "not-stated",
-  "mass_kg": 2410,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "repeat_mm": 0.05,
+  "mass_kg": 1910,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410ic-500",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "notes": "Mass is without the pedestal; FANUC gives 2410 kg with it. The page gives one wrist value without a clear unit (moment or inertia), so it is left out."
  },
  {
   "id": "fanuc-m-710-50-26d",
@@ -4317,6 +4398,46 @@
   "notes": "From FANUC's product overview; the product page has not been read yet."
  },
  {
+  "id": "fanuc-m-800-60-20b",
+  "brand": "fanuc",
+  "family": "M-800",
+  "model": "M-800/60-20B",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 2040,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "wrist_moment_nm": [
+   210,
+   210,
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   30,
+   30,
+   20
+  ],
+  "mass_kg": 820,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-800-60-20b",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
   "id": "fanuc-m-800ib-60",
   "brand": "fanuc",
   "family": "M-800",
@@ -4333,6 +4454,129 @@
   "checked": "2026-12-23",
   "verify": false,
   "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-810-190-20b",
+  "brand": "fanuc",
+  "family": "M-810",
+  "model": "M-810/190-20B",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 190,
+  "reach_mm": 2040,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   1200,
+   1200,
+   630
+  ],
+  "wrist_inertia_kgm2": [
+   200,
+   200,
+   180
+  ],
+  "mass_kg": 1360,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-810-190-20b",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-810-270-27b",
+  "brand": "fanuc",
+  "family": "M-810",
+  "model": "M-810/270-27B",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 2687,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   1730,
+   1730,
+   900
+  ],
+  "wrist_inertia_kgm2": [
+   320,
+   320,
+   230
+  ],
+  "mass_kg": 1430,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-810-270-27b",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-900-330f-32b",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900/330F-32B",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 330,
+  "reach_mm": 3203,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "wrist_moment_nm": [
+   2205,
+   2205,
+   1200
+  ],
+  "wrist_inertia_kgm2": [
+   340,
+   340,
+   220
+  ],
+  "mass_kg": 1780,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-900-330f-32b",
+  "checked": "2026-12-23",
+  "verify": false
  },
  {
   "id": "fanuc-m-900ib-280",
@@ -4389,6 +4633,52 @@
   "notes": "From FANUC's product overview; the product page has not been read yet."
  },
  {
+  "id": "fanuc-m-900ib-360",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900iB/360",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "wrist_moment_nm": [
+   1960,
+   1960,
+   1050
+  ],
+  "wrist_inertia_kgm2": [
+   460,
+   460,
+   360
+  ],
+  "mass_kg": 1540,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "M-900iB/360E"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-360",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
   "id": "fanuc-m-900ib-400l",
   "brand": "fanuc",
   "family": "M-900",
@@ -4405,6 +4695,90 @@
   "checked": "2026-12-23",
   "verify": false,
   "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-900ib-700",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900iB/700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 700,
+  "reach_mm": 2832,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "wrist_moment_nm": [
+   3400,
+   3400,
+   1725
+  ],
+  "wrist_inertia_kgm2": [
+   1098,
+   1098,
+   444
+  ],
+  "mass_kg": 2800,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "M-900iB/700E"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-700",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-950-500f-28a",
+  "brand": "fanuc",
+  "family": "M-950",
+  "model": "M-950/500F-28A",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2830,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "wrist_moment_nm": [
+   3420,
+   3420,
+   1850
+  ],
+  "wrist_inertia_kgm2": [
+   1100,
+   1100,
+   445
+  ],
+  "mass_kg": 2500,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-950-500f-28a",
+  "checked": "2026-12-23",
+  "verify": false
  },
  {
   "id": "fanuc-m-950ia-500",
@@ -4465,6 +4839,46 @@
   "checked": "2026-12-23",
   "verify": false,
   "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-55-15-21a",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-55/15-21A",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 2050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   65,
+   55,
+   11.5
+  ],
+  "wrist_inertia_kgm2": [
+   3,
+   2.1,
+   0.35
+  ],
+  "mass_kg": 410,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/p-55-15-21a",
+  "checked": "2026-12-23",
+  "verify": false
  },
  {
   "id": "fanuc-p-250ib",
@@ -4644,6 +5058,49 @@
   "notes": "From FANUC's product overview; the product page has not been read yet."
  },
  {
+  "id": "fanuc-r-1000ia-120f-7b",
+  "brand": "fanuc",
+  "family": "R-1000",
+  "model": "R-1000iA/120F-7B",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 120,
+  "reach_mm": 2230,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   800,
+   800,
+   360
+  ],
+  "wrist_inertia_kgm2": [
+   71,
+   71,
+   38
+  ],
+  "mass_kg": 790,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-120f-7b",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "7-axis arm. Wrist limits are listed as FANUC labels them, J4 to J6."
+ },
+ {
   "id": "fanuc-r-1000ia-130f",
   "brand": "fanuc",
   "family": "R-1000",
@@ -4660,6 +5117,40 @@
   "checked": "2026-12-23",
   "verify": false,
   "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000-120r-39e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/120R-39E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 120,
+  "reach_mm": 3905,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1000,
+   1000,
+   570
+  ],
+  "wrist_inertia_kgm2": [
+   132,
+   132,
+   110
+  ],
+  "mass_kg": 1540,
+  "mounting": [
+   "rack"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-120r-39e",
+  "checked": "2026-12-23",
+  "verify": false
  },
  {
   "id": "fanuc-r-2000-125f-31e",
@@ -4759,6 +5250,40 @@
    "R-50iA"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-210f-31e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000-210r-31e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/210R-31E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3095,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1590,
+   1590,
+   800
+  ],
+  "wrist_inertia_kgm2": [
+   250,
+   250,
+   200
+  ],
+  "mass_kg": 1335,
+  "mounting": [
+   "rack"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-210r-31e",
   "checked": "2026-12-23",
   "verify": false
  },
@@ -4866,6 +5391,47 @@
    "R-50iA"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-300f-27e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000ic-100p",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/100P",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3540,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1000,
+   1000,
+   706
+  ],
+  "wrist_inertia_kgm2": [
+   227,
+   227,
+   196
+  ],
+  "mass_kg": 1470,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-100p",
   "checked": "2026-12-23",
   "verify": false
  },
@@ -5193,11 +5759,25 @@
   "payload_max_kg": 3,
   "reach_mm": 400,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
   "mass_kg": 17,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "floor",
+   "wall"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Compact Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-3ia-h",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "notes": "The page lists a J4 inertia of 0.06 kg·m² although this is a 3-axis robot, so it is left out."
  },
  {
   "id": "fanuc-sr-3ia-u",
@@ -5211,14 +5791,28 @@
   "payload_max_kg": 3,
   "reach_mm": 350,
   "reach_basis": "not-stated",
+  "wrist_inertia_kgm2": [
+   0.06
+  ],
   "mass_kg": 27,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Compact Plus"
+  ],
   "variants": [
    "SR-3iA/U Environmental"
   ],
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-3ia-u",
   "checked": "2026-12-23",
-  "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "verify": false
  },
  {
   "id": "fanuc-sr-6ia",
@@ -5269,11 +5863,24 @@
   "payload_max_kg": 6,
   "reach_mm": 650,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
   "mass_kg": 28,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "floor",
+   "wall"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Compact Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-6ia-h",
   "checked": "2026-12-23",
-  "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "verify": false
  },
  {
   "id": "fanuc-sr-9ia-r",
@@ -5287,11 +5894,27 @@
   "payload_max_kg": 9,
   "reach_mm": 620,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
   "mass_kg": 76,
-  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-9ia-r",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "From FANUC's product overview; the product page has not been read yet."
+  "notes": "The page gives a 0.7 s cycle time but no test move or load, so it is left out."
  },
  {
   "id": "fanuc-sr-12ia",
