@@ -1,0 +1,5813 @@
+[
+ {
+  "id": "epson-ax6-a901",
+  "brand": "epson",
+  "family": "AX Series",
+  "model": "AX6-A901",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 900,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.03,
+  "mass_kg": 18,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "RC-A101"
+  ],
+  "tcp_speed_mms": 2000,
+  "safety": "Power and force limiting; the maker requires a risk assessment before use without safety shields",
+  "source_url": "https://epson.com/p/RAX6-A901SSTA",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach is measured from joint 2 to the wrist centre."
+ },
+ {
+  "id": "epson-c4-a601",
+  "brand": "epson",
+  "family": "C Series",
+  "model": "C4-A601 (C4)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 4,
+  "reach_mm": 600,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.15,
+   0.15,
+   0.1
+  ],
+  "mass_kg": 27,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.37,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 665 mm. Maximum payload is 5 kg with the arm pointing down."
+ },
+ {
+  "id": "epson-c4-a901",
+  "brand": "epson",
+  "family": "C Series",
+  "model": "C4-A901 (C4L)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 4,
+  "reach_mm": 900,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.03,
+  "wrist_inertia_kgm2": [
+   0.15,
+   0.15,
+   0.1
+  ],
+  "mass_kg": 29,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.47,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 965 mm. Maximum payload is 5 kg with the arm pointing down."
+ },
+ {
+  "id": "epson-c8-a701",
+  "brand": "epson",
+  "family": "C Series",
+  "model": "C8-A701 (C8)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 8,
+  "reach_mm": 711,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.15
+  ],
+  "mass_kg": 49,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Reach to the flange is 791 mm. The catalogue lists fewer inertia values than models and the pairing is inferred. IP67 is the protected version (53 kg)."
+ },
+ {
+  "id": "epson-c8-a901",
+  "brand": "epson",
+  "family": "C Series",
+  "model": "C8-A901 (C8L)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 8,
+  "reach_mm": 901,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.03,
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.15
+  ],
+  "mass_kg": 52,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Reach to the flange is 981 mm. The catalogue lists fewer inertia values than models and the pairing is inferred. IP67 is the protected version (56 kg)."
+ },
+ {
+  "id": "epson-c8-a1401",
+  "brand": "epson",
+  "family": "C Series",
+  "model": "C8-A1401 (C8XL)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 8,
+  "reach_mm": 1400,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.05,
+  "mass_kg": 62,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.53,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 1480 mm. The catalogue does not clearly pair inertia values with this model, so they are left out."
+ },
+ {
+  "id": "epson-c12xl-a1401",
+  "brand": "epson",
+  "family": "C Series",
+  "model": "C12XL-A1401 (C12XL)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 1400,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.05,
+  "mass_kg": 63,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 1480 mm. The catalogue does not clearly pair inertia values with this model, so they are left out."
+ },
+ {
+  "id": "epson-g1-171",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G1-171",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 0.5,
+  "payload_max_kg": 1,
+  "reach_mm": 175,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.005,
+  "stroke_mm": [
+   100
+  ],
+  "wrist_inertia_kgm2": [
+   0.004
+  ],
+  "mass_kg": 8,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Payload is inferred from the column order (1 kg for 4-axis, 1.5 kg for 3-axis versions). Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g1-171xz",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G1-171xZ",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 0.5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 175,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.005,
+  "stroke_mm": [
+   100
+  ],
+  "mass_kg": 8,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Payload is inferred from the column order (1 kg for 4-axis, 1.5 kg for 3-axis versions). Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g1-221",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G1-221",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 0.5,
+  "payload_max_kg": 1,
+  "reach_mm": 225,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.008,
+  "stroke_mm": [
+   100
+  ],
+  "wrist_inertia_kgm2": [
+   0.004
+  ],
+  "mass_kg": 8,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Payload is inferred from the column order (1 kg for 4-axis, 1.5 kg for 3-axis versions). Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g1-221xz",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G1-221xZ",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 0.5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 225,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.008,
+  "stroke_mm": [
+   100
+  ],
+  "mass_kg": 8,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Payload is inferred from the column order (1 kg for 4-axis, 1.5 kg for 3-axis versions). Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g3-251",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G3-251",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 250,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.008,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 14,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The catalogue gives two repeatability values for three arm lengths; the pairing here is inferred. Cycle time is 0.36 or 0.37 s (300 mm move, 1 kg), not clearly paired, so it is left out. A side-mounted \"Multiple\" version is also listed. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g3-301",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G3-301",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 300,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 14,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The catalogue gives two repeatability values for three arm lengths; the pairing here is inferred. Cycle time is 0.36 or 0.37 s (300 mm move, 1 kg), not clearly paired, so it is left out. A side-mounted \"Multiple\" version is also listed. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g3-351",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G3-351",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 14,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The catalogue gives two repeatability values for three arm lengths; the pairing here is inferred. Cycle time is 0.36 or 0.37 s (300 mm move, 1 kg), not clearly paired, so it is left out. A side-mounted \"Multiple\" version is also listed. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g6-45x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G6-45x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 450,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   180,
+   330
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g6-55x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G6-55x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   180,
+   330
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.36,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g6-65x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G6-65x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 650,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   180,
+   330
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g10-65x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G10-65x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 650,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   180,
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   0.25
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.34,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 46-53 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g10-85x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G10-85x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   180,
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   0.25
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.37,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 46-53 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g20-85x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G20-85x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 20,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   180,
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.37,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 48-55 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-g20-a0x",
+  "brand": "epson",
+  "family": "G Series",
+  "model": "G20-A0x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   180,
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 48-55 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-gx4-a251x",
+  "brand": "epson",
+  "family": "GX Series",
+  "model": "GX4-A251x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 4,
+  "reach_mm": 250,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.008,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700D"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The catalogue gives two repeatability values for three arm lengths; the pairing here is inferred. The catalogue table does not clearly pair masses with versions: 15-17 kg. A side-mounted \"Multiple\" version is also listed. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-gx4-a301x",
+  "brand": "epson",
+  "family": "GX Series",
+  "model": "GX4-A301x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 4,
+  "reach_mm": 300,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700D"
+  ],
+  "cycle_s": 0.34,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The catalogue gives two repeatability values for three arm lengths; the pairing here is inferred. The catalogue table does not clearly pair masses with versions: 15-17 kg. A side-mounted \"Multiple\" version is also listed. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-gx4-a351x",
+  "brand": "epson",
+  "family": "GX Series",
+  "model": "GX4-A351x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 4,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700D"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The catalogue gives two repeatability values for three arm lengths; the pairing here is inferred. The catalogue table does not clearly pair masses with versions: 15-17 kg. A side-mounted \"Multiple\" version is also listed. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-gx8-a45x",
+  "brand": "epson",
+  "family": "GX Series",
+  "model": "GX8-A45x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 450,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   200,
+   330
+  ],
+  "wrist_inertia_kgm2": [
+   0.16
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700D"
+  ],
+  "cycle_s": 0.28,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-gx8-a55x",
+  "brand": "epson",
+  "family": "GX Series",
+  "model": "GX8-A55x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   200,
+   330
+  ],
+  "wrist_inertia_kgm2": [
+   0.16
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700D"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-gx8-a65x",
+  "brand": "epson",
+  "family": "GX Series",
+  "model": "GX8-A65x",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 650,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   200,
+   330
+  ],
+  "wrist_inertia_kgm2": [
+   0.16
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700D"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls3-b401",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS3-B401",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 14,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls6-b502",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS6-B502",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 500,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 17,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls6-b602",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS6-B602",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 17,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls6-b702",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS6-B702",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 18,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls10-b60x",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS10-B60X",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 22,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls10-b70x",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS10-B70X",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 22,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.41,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls10-b80x",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS10-B80X",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 23,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.44,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls20-b804",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS20-B804",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   1
+  ],
+  "mass_kg": 48,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-ls20-ba04",
+  "brand": "epson",
+  "family": "LS-B Series",
+  "model": "LS20-BA04",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   1
+  ],
+  "mass_kg": 51,
+  "mounting": [
+   "floor"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "RC90B"
+  ],
+  "cycle_s": 0.43,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-n2-a450",
+  "brand": "epson",
+  "family": "N Series",
+  "model": "N2-A450",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 2.5,
+  "reach_mm": 450,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.08
+  ],
+  "mass_kg": 19,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "controller": [
+   "RC700A"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 507 mm."
+ },
+ {
+  "id": "epson-n6-a10x",
+  "brand": "epson",
+  "family": "N Series",
+  "model": "N6-A10x",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 1000,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.04,
+  "wrist_inertia_kgm2": [
+   0.42,
+   0.42,
+   0.14
+  ],
+  "mass_kg": 69,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "controller": [
+   "RC700A"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 1110 mm."
+ },
+ {
+  "id": "epson-n6-a85x",
+  "brand": "epson",
+  "family": "N Series",
+  "model": "N6-A85x",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 850,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.03,
+  "wrist_inertia_kgm2": [
+   0.42,
+   0.42,
+   0.14
+  ],
+  "mass_kg": 64,
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RC700A"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 960 mm."
+ },
+ {
+  "id": "epson-rs3-351",
+  "brand": "epson",
+  "family": "RS Series",
+  "model": "RS3-351",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 17,
+  "mounting": [
+   "ceiling"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.34,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-rs4-551",
+  "brand": "epson",
+  "family": "RS Series",
+  "model": "RS4-551",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 4,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 19,
+  "mounting": [
+   "ceiling"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC700A"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Cleanroom versions have a shorter stroke."
+ },
+ {
+  "id": "epson-t3-b401",
+  "brand": "epson",
+  "family": "T Series",
+  "model": "T3-B-401",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.01
+  ],
+  "mass_kg": 16,
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "Built-in"
+  ],
+  "cycle_s": 0.52,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "epson-t6-b602",
+  "brand": "epson",
+  "family": "T Series",
+  "model": "T6-B-602",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.04,
+  "stroke_mm": [
+   200
+  ],
+  "wrist_inertia_kgm2": [
+   0.08
+  ],
+  "mass_kg": 22,
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "Built-in"
+  ],
+  "cycle_s": 0.46,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "epson-vt6-a901",
+  "brand": "epson",
+  "family": "VT Series",
+  "model": "VT6-A901 (VT6L)",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 920,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.1,
+  "wrist_inertia_kgm2": [
+   0.3,
+   0.3,
+   0.1
+  ],
+  "mass_kg": 40,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "Built-in"
+  ],
+  "cycle_s": 0.6,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "variants": [
+   "VT6-A901-DC (48 V DC)"
+  ],
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Reach to the flange is 1000 mm. IP67 and cleanroom are separate versions; the DC version is standard only."
+ },
+ {
+  "id": "fanuc-arc-mate-50id-7l",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 50iD/7L",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 911,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   16.6,
+   16.6,
+   9.4
+  ],
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.15
+  ],
+  "mass_kg": 27,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-50id-7l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-arc-mate-100id",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 100iD",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1441,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   26,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.9,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 130,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP55"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-100id",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "FANUC's product page gives 130 kg robot mass; its overview gives 145."
+ },
+ {
+  "id": "fanuc-arc-mate-100id-8l",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 100iD/8L",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 2032,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   16.1,
+   16.1,
+   5.9
+  ],
+  "wrist_inertia_kgm2": [
+   0.63,
+   0.63,
+   0.061
+  ],
+  "mass_kg": 180,
+  "mounting": [
+   "floor",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP55"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-100id-8l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-arc-mate-100id-10l",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 100iD/10L",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1636,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   22,
+   22,
+   9.8
+  ],
+  "wrist_inertia_kgm2": [
+   0.65,
+   0.65,
+   0.17
+  ],
+  "mass_kg": 150,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP55"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-100id-10l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-arc-mate-120id",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 120iD",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1831,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   52,
+   52,
+   32
+  ],
+  "wrist_inertia_kgm2": [
+   2.4,
+   2.4,
+   1.2
+  ],
+  "mass_kg": 250,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-120id",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-arc-mate-120id-12l",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 120iD/12L",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2272,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   22,
+   22,
+   9.8
+  ],
+  "wrist_inertia_kgm2": [
+   0.65,
+   0.65,
+   0.17
+  ],
+  "mass_kg": 250,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP55"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-120id-12l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-arc-mate-120id-35",
+  "brand": "fanuc",
+  "family": "ARC Mate",
+  "model": "ARC Mate 120iD/35",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1831,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   110,
+   110,
+   60
+  ],
+  "wrist_inertia_kgm2": [
+   4,
+   4,
+   1.5
+  ],
+  "mass_kg": 250,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/arc-mate-120id-35",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-cr-15ia",
+  "brand": "fanuc",
+  "family": "CR",
+  "model": "CR-15iA",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1441,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   26.9,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.9,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 255,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 800,
+  "source_url": "https://www.fanucamerica.com/products/robot/cr-15ia",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "High-speed mode: 1500 mm/s."
+ },
+ {
+  "id": "fanuc-cr-35ib",
+  "brand": "fanuc",
+  "family": "CR",
+  "model": "CR-35iB",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 1643,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   110,
+   110,
+   60
+  ],
+  "wrist_inertia_kgm2": [
+   4,
+   4,
+   1.5
+  ],
+  "mass_kg": 375,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 300,
+  "source_url": "https://www.fanucamerica.com/products/robot/cr-35ib",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC's overview also gives 35 kg at 1831 mm."
+ },
+ {
+  "id": "fanuc-crx-3ia",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX-3iA",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 692,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   8.5,
+   6.5,
+   4
+  ],
+  "wrist_inertia_kgm2": [
+   0.32,
+   0.24,
+   0.08
+  ],
+  "mass_kg": 11,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Mini Plus"
+  ],
+  "collab_speed_mms": 1200,
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-3ia",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "High-speed mode: 2500 mm/s."
+ },
+ {
+  "id": "fanuc-crx-5ia",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX-5iA",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 994,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   19,
+   15.4,
+   6.7
+  ],
+  "wrist_inertia_kgm2": [
+   0.77,
+   0.5,
+   0.1
+  ],
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 1000,
+  "variants": [
+   "CRX-5iA Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-5ia",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "High-speed mode: 2000 mm/s."
+ },
+ {
+  "id": "fanuc-crx-10ia",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX-10iA",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1249,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   34.8,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   1.28,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 39,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 1000,
+  "variants": [
+   "CRX-10iA Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-10ia",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "High-speed mode: 2000 mm/s."
+ },
+ {
+  "id": "fanuc-crx-10ia-l",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX-10iA/L",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1418,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   34.8,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   1.28,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 39,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 1000,
+  "variants": [
+   "CRX-10iA/L Food Grade",
+   "CRX-10iA/L Paint"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-10ia-l",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "High-speed mode: 2000 mm/s."
+ },
+ {
+  "id": "fanuc-crx-20ia-l",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX-20iA/L",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1418,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "wrist_moment_nm": [
+   70,
+   64,
+   30
+  ],
+  "wrist_inertia_kgm2": [
+   4,
+   4,
+   2
+  ],
+  "mass_kg": 41,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 1000,
+  "variants": [
+   "CRX-20iA/L Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-20ia-l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-crx-30ia",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX-30iA",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1889,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   100,
+   74,
+   32
+  ],
+  "wrist_inertia_kgm2": [
+   4.7,
+   4,
+   2
+  ],
+  "mass_kg": 135,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "collab_speed_mms": 1000,
+  "variants": [
+   "CRX-30iA Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-30ia",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "FANUC gives two reaches: 1889 mm in the spec table and 1756 mm in the text. Its overview pairs 30 kg with 1756 mm and 25 kg with 1889 mm, so the full 30 kg is assumed to apply at 1756 mm only. High-speed mode: 2000 mm/s."
+ },
+ {
+  "id": "fanuc-crx-20-14a",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX/20-14A",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1418,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "wrist_moment_nm": [
+   70,
+   64,
+   30
+  ],
+  "wrist_inertia_kgm2": [
+   4,
+   4,
+   2
+  ],
+  "mass_kg": 41,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "collab_speed_mms": 1000,
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-20-14a",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-crx-30-18a",
+  "brand": "fanuc",
+  "family": "CRX",
+  "model": "CRX/30-18A",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1756,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   115,
+   85,
+   32
+  ],
+  "wrist_inertia_kgm2": [
+   4.7,
+   4,
+   2
+  ],
+  "mass_kg": 135,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "collab_speed_mms": 1000,
+  "source_url": "https://www.fanucamerica.com/products/robot/crx-30-18a",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "High-speed mode: 2000 mm/s."
+ },
+ {
+  "id": "fanuc-dr-3ib-6-stainless",
+  "brand": "fanuc",
+  "family": "DR",
+  "model": "DR-3iB/6 STAINLESS",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 250,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/dr-3ib-6-stainless",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-dr-3ib-8l",
+  "brand": "fanuc",
+  "family": "DR",
+  "model": "DR-3iB/8L",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 1600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 170,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/dr-3ib-8l",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-er-4ia",
+  "brand": "fanuc",
+  "family": "Education",
+  "model": "ER-4iA",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "education"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   8.86,
+   8.86,
+   4.8
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.067
+  ],
+  "mass_kg": 20,
+  "mounting": [
+   "angle"
+  ],
+  "ip_body": [
+   "IP50"
+  ],
+  "ip_wrist": [
+   "IP50"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/er-4ia",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-200id",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate 200iD",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 717,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   16.6,
+   16.6,
+   9.4
+  ],
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.15
+  ],
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "LR Mate 200iD/7C",
+   "LR Mate 200iD/7WE",
+   "LR Mate 200iD/7WP"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-200id",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-200id-4s",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate 200iD/4S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   8.86,
+   8.86,
+   4.9
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.067
+  ],
+  "mass_kg": 20,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-200id-4s",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-200id-4sh",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate 200iD/4SH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 4,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   8.86,
+   4
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.046
+  ],
+  "mass_kg": 19,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-200id-4sh",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-200id-7h",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate 200iD/7H",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 7,
+  "reach_mm": 717,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   16.6,
+   4
+  ],
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.046
+  ],
+  "mass_kg": 24,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-200id-7h",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-200id-7l",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate 200iD/7L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 911,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   16.6,
+   16.6,
+   9.4
+  ],
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.15
+  ],
+  "mass_kg": 27,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "LR Mate 200iD/7LC"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-200id-7l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-200id-14l",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate 200iD/14L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 14,
+  "reach_mm": 911,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   31,
+   31,
+   13.4
+  ],
+  "wrist_inertia_kgm2": [
+   0.66,
+   0.66
+  ],
+  "mass_kg": 27,
+  "mounting": [
+   "angle"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-200id-14l",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC's overview gives an 820 mm reach when the load is over 12 kg. The page gives no J6 inertia, so the inertia list stops at J5."
+ },
+ {
+  "id": "fanuc-lr-mate-10-11a-food-clean",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate/10-11A Food/Clean",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 13,
+  "reach_mm": 1101,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   21,
+   21,
+   10
+  ],
+  "wrist_inertia_kgm2": [
+   0.77,
+   0.77,
+   0.28
+  ],
+  "mass_kg": 46,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-10-11a-food-clean",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-mate-14-7d",
+  "brand": "fanuc",
+  "family": "LR Mate",
+  "model": "LR Mate/14-7D",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 14,
+  "reach_mm": 717,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_moment_nm": [
+   31,
+   31,
+   13.4
+  ],
+  "wrist_inertia_kgm2": [
+   0.66,
+   0.66,
+   0.3
+  ],
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-mate-14-7d",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-lr-10ia-10",
+  "brand": "fanuc",
+  "family": "LR-10",
+  "model": "LR-10iA/10",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 13,
+  "reach_mm": 1101,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   21,
+   21,
+   10
+  ],
+  "wrist_inertia_kgm2": [
+   0.77,
+   0.77,
+   0.28
+  ],
+  "mass_kg": 46,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/lr-10ia-10",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-1ia-0-5al",
+  "brand": "fanuc",
+  "family": "M-1",
+  "model": "M-1iA/0.5AL",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 0.5,
+  "reach_mm": 420,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 26,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-1ia-0-5al",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Overview gives 1 kg as an alternate payload. FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-1ia-0-5s",
+  "brand": "fanuc",
+  "family": "M-1",
+  "model": "M-1iA/0.5S",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 0.5,
+  "reach_mm": 280,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 20,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-1ia-0-5s",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Overview gives 1 kg as an alternate payload. FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-1ia-0-5sl",
+  "brand": "fanuc",
+  "family": "M-1",
+  "model": "M-1iA/0.5SL",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 0.5,
+  "reach_mm": 420,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 23,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-1ia-0-5sl",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-1ia-1h",
+  "brand": "fanuc",
+  "family": "M-1",
+  "model": "M-1iA/1H",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 1,
+  "reach_mm": 280,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 18,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-1ia-1h",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-10-12-14d",
+  "brand": "fanuc",
+  "family": "M-10",
+  "model": "M-10/12-14D",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1441,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   26,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.9,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 145,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-10-12-14d",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-10id-8l",
+  "brand": "fanuc",
+  "family": "M-10",
+  "model": "M-10iD/8L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 2032,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   16.1,
+   16.1,
+   5.9
+  ],
+  "wrist_inertia_kgm2": [
+   0.63,
+   0.63,
+   0.061
+  ],
+  "mass_kg": 180,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-10id-8l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-10id-10l",
+  "brand": "fanuc",
+  "family": "M-10",
+  "model": "M-10iD/10L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1636,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   22,
+   22,
+   9.8
+  ],
+  "wrist_inertia_kgm2": [
+   0.65,
+   0.65,
+   0.17
+  ],
+  "mass_kg": 150,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-10id-10l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-10id-12",
+  "brand": "fanuc",
+  "family": "M-10",
+  "model": "M-10iD/12",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1441,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   26,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.9,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 145,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "M-10iD/12 Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-10id-12",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-10id-16s",
+  "brand": "fanuc",
+  "family": "M-10",
+  "model": "M-10iD/16S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 1103,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   26,
+   26,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.9,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 140,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-10id-16s",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "FANUC's product page gives 140 kg robot mass; its overview gives 145."
+ },
+ {
+  "id": "fanuc-m-1000ia",
+  "brand": "fanuc",
+  "family": "M-1000",
+  "model": "M-1000iA",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 1000,
+  "reach_mm": 3253,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "wrist_moment_nm": [
+   8800,
+   8800,
+   5800
+  ],
+  "wrist_inertia_kgm2": [
+   1750,
+   1750,
+   840
+  ],
+  "mass_kg": 5300,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-1000ia",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-2ia-3s",
+  "brand": "fanuc",
+  "family": "M-2",
+  "model": "M-2iA/3S",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 130,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2ia-3s",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-2ia-3sl",
+  "brand": "fanuc",
+  "family": "M-2",
+  "model": "M-2iA/3SL",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 1130,
+  "reach_basis": "not-stated",
+  "mass_kg": 130,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet. FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-2ia-6hl",
+  "brand": "fanuc",
+  "family": "M-2",
+  "model": "M-2iA/6HL",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 1130,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 125,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67",
+   "IP69K"
+  ],
+  "ip_wrist": [
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2ia-6hl",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-20ib-25",
+  "brand": "fanuc",
+  "family": "M-20",
+  "model": "M-20iB/25",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1853,
+  "reach_basis": "not-stated",
+  "mass_kg": 210,
+  "variants": [
+   "M-20iB/25C"
+  ],
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-20ib-35s",
+  "brand": "fanuc",
+  "family": "M-20",
+  "model": "M-20iB/35S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1445,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   51,
+   51,
+   31
+  ],
+  "wrist_inertia_kgm2": [
+   2.2,
+   2.2,
+   1.2
+  ],
+  "mass_kg": 205,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-20ib-35s",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-20id-12l",
+  "brand": "fanuc",
+  "family": "M-20",
+  "model": "M-20iD/12L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2272,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   22,
+   22,
+   9.8
+  ],
+  "wrist_inertia_kgm2": [
+   0.65,
+   0.65,
+   0.17
+  ],
+  "mass_kg": 250,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-20id-12l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-20id-25",
+  "brand": "fanuc",
+  "family": "M-20",
+  "model": "M-20iD/25",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1831,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   52,
+   52,
+   32
+  ],
+  "wrist_inertia_kgm2": [
+   2.4,
+   2.4,
+   1.2
+  ],
+  "mass_kg": 250,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "M-20iD/25 Food"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-20id-25",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-20id-35",
+  "brand": "fanuc",
+  "family": "M-20",
+  "model": "M-20iD/35",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1831,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   110,
+   110,
+   60
+  ],
+  "wrist_inertia_kgm2": [
+   4,
+   4,
+   1.5
+  ],
+  "mass_kg": 250,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-20id-35",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-2000ia-900l",
+  "brand": "fanuc",
+  "family": "M-2000",
+  "model": "M-2000iA/900L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 900,
+  "reach_mm": 4683,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.18,
+  "wrist_moment_nm": [
+   14700,
+   14700,
+   4900
+  ],
+  "wrist_inertia_kgm2": [
+   2989,
+   2989,
+   2195
+  ],
+  "mass_kg": 9600,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2000ia-900l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-2000ia-1200",
+  "brand": "fanuc",
+  "family": "M-2000",
+  "model": "M-2000iA/1200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 1200,
+  "reach_mm": 3734,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.18,
+  "wrist_moment_nm": [
+   14700,
+   14700,
+   4900
+  ],
+  "wrist_inertia_kgm2": [
+   2989,
+   2989,
+   2195
+  ],
+  "mass_kg": 8600,
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2000ia-1200",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-2000ia-1700l",
+  "brand": "fanuc",
+  "family": "M-2000",
+  "model": "M-2000iA/1700L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 1700,
+  "reach_mm": 4683,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.27,
+  "wrist_moment_nm": [
+   29400,
+   29400,
+   8820
+  ],
+  "wrist_inertia_kgm2": [
+   7500,
+   7500,
+   5500
+  ],
+  "mass_kg": 12500,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2000ia-1700l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-2000ia-2300",
+  "brand": "fanuc",
+  "family": "M-2000",
+  "model": "M-2000iA/2300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 2300,
+  "reach_mm": 3734,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.18,
+  "wrist_moment_nm": [
+   29400,
+   29400,
+   8820
+  ],
+  "wrist_inertia_kgm2": [
+   7500,
+   7500,
+   5500
+  ],
+  "mass_kg": 11000,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-2000ia-2300",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-3ia-6a",
+  "brand": "fanuc",
+  "family": "M-3",
+  "model": "M-3iA/6A",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 175,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-3ia-6a",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-3ia-6s",
+  "brand": "fanuc",
+  "family": "M-3",
+  "model": "M-3iA/6S",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 1350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 160,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-3ia-6s",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-3ia-12h",
+  "brand": "fanuc",
+  "family": "M-3",
+  "model": "M-3iA/12H",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 1350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 155,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-3ia-12h",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "FANUC labels the figure 'reach'. For a delta robot check on the drawing whether it is the working diameter."
+ },
+ {
+  "id": "fanuc-m-410-800f-32c",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410/800F-32C",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 800,
+  "reach_mm": 3203,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 2500,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410-800f-32c",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The page gives a single J4 value (830 N·m) that could be a moment or an inertia, so it is left out."
+ },
+ {
+  "id": "fanuc-m-410ib-140h",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410iB/140H",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 140,
+  "reach_mm": 2850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.2,
+  "mass_kg": 1200,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410ib-140h",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-410ib-700",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410iB/700",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 700,
+  "reach_mm": 3143,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.5,
+  "mass_kg": 2700,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410ib-700",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-410ic-110",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410iC/110",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 110,
+  "reach_mm": 2403,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 1030,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP54"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-410ic-110",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-410ic-185",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410iC/185",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 185,
+  "reach_mm": 3143,
+  "reach_basis": "not-stated",
+  "mass_kg": 1600,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-410ic-315",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410iC/315",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 315,
+  "reach_mm": 3143,
+  "reach_basis": "not-stated",
+  "mass_kg": 1600,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-410ic-500",
+  "brand": "fanuc",
+  "family": "M-410",
+  "model": "M-410iC/500",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 500,
+  "reach_mm": 3143,
+  "reach_basis": "not-stated",
+  "mass_kg": 2410,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-710-50-26d",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710/50-26D",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2606,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   215,
+   215,
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   30,
+   30,
+   20
+  ],
+  "mass_kg": 600,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710-50-26d",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-12l",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/12L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 3123,
+  "reach_basis": "not-stated",
+  "mass_kg": 540,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-710ic-20l",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/20L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 3110,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   39.2,
+   39.2,
+   19.6
+  ],
+  "wrist_inertia_kgm2": [
+   0.88,
+   0.88,
+   0.25
+  ],
+  "mass_kg": 540,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-20l",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-20m",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/20M",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 2582,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   39.2,
+   39.2,
+   19.6
+  ],
+  "wrist_inertia_kgm2": [
+   0.88,
+   0.88,
+   0.25
+  ],
+  "mass_kg": 530,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-20m",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-45m",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/45M",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 45,
+  "reach_mm": 2606,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   206,
+   206,
+   127
+  ],
+  "wrist_inertia_kgm2": [
+   28,
+   28,
+   20
+  ],
+  "mass_kg": 570,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-45m",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-50",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/50",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   206,
+   206,
+   127
+  ],
+  "wrist_inertia_kgm2": [
+   21,
+   21,
+   13
+  ],
+  "mass_kg": 560,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-50",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-50h",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/50H",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 50,
+  "reach_mm": 2003,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "wrist_moment_nm": [
+   150,
+   68
+  ],
+  "wrist_inertia_kgm2": [
+   6.3,
+   2.5
+  ],
+  "mass_kg": 540,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-50h",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-50s",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/50S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 1359,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "wrist_moment_nm": [
+   206,
+   206,
+   127
+  ],
+  "wrist_inertia_kgm2": [
+   28,
+   28,
+   11
+  ],
+  "mass_kg": 545,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710ic-50s",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710ic-70",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iC/70",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2050,
+  "reach_basis": "not-stated",
+  "mass_kg": 560,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-710id-50m",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iD/50M",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2606,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   215,
+   215,
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   30,
+   30,
+   20
+  ],
+  "mass_kg": 600,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/m-710id-50m",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-m-710id-70",
+  "brand": "fanuc",
+  "family": "M-710",
+  "model": "M-710iD/70",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2104,
+  "reach_basis": "not-stated",
+  "mass_kg": 580,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-800ib-60",
+  "brand": "fanuc",
+  "family": "M-800",
+  "model": "M-800iB/60",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 2040,
+  "reach_basis": "not-stated",
+  "mass_kg": 820,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-900ib-280",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900iB/280",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "mass_kg": 1700,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-900ib-280l",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900iB/280L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 3103,
+  "reach_basis": "not-stated",
+  "mass_kg": 1600,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-900ib-330l",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900iB/330L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 330,
+  "reach_mm": 3203,
+  "reach_basis": "not-stated",
+  "mass_kg": 1780,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-900ib-400l",
+  "brand": "fanuc",
+  "family": "M-900",
+  "model": "M-900iB/400L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 400,
+  "reach_mm": 3704,
+  "reach_basis": "not-stated",
+  "mass_kg": 3150,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-m-950ia-500",
+  "brand": "fanuc",
+  "family": "M-950",
+  "model": "M-950iA/500",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2830,
+  "reach_basis": "not-stated",
+  "mass_kg": 2500,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-40ia",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-40iA",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "mass_kg": 110,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-50ib-10l",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-50iB/10L",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "mass_kg": 364,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-250ib",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-250iB",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "mass_kg": 530,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-350ia-45",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-350iA/45",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 45,
+  "reach_mm": 2606,
+  "reach_basis": "not-stated",
+  "mass_kg": 590,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-700ib-15",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-700iB",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 15,
+  "reach_mm": 3150,
+  "reach_basis": "not-stated",
+  "mass_kg": 658,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-p-1000ia",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "P-1000iA",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 10,
+  "reach_mm": 2848,
+  "reach_basis": "not-stated",
+  "mass_kg": 700,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "From FANUC's product overview; the product page has not been read yet. FANUC's overview gives 15 kg and 2848 mm."
+ },
+ {
+  "id": "fanuc-paint-mate-200ia-5l",
+  "brand": "fanuc",
+  "family": "Paint",
+  "model": "Paint Mate 200iA/5L",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 892,
+  "reach_basis": "not-stated",
+  "mass_kg": 37,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-1000ia-80f",
+  "brand": "fanuc",
+  "family": "R-1000",
+  "model": "R-1000iA/80F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 80,
+  "reach_mm": 2230,
+  "reach_basis": "not-stated",
+  "mass_kg": 620,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-1000ia-80h",
+  "brand": "fanuc",
+  "family": "R-1000",
+  "model": "R-1000iA/80H",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 80,
+  "reach_mm": 2230,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_inertia_kgm2": [
+   48,
+   25
+  ],
+  "mass_kg": 610,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-80h",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-1000ia-100f",
+  "brand": "fanuc",
+  "family": "R-1000",
+  "model": "R-1000iA/100F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 2230,
+  "reach_basis": "not-stated",
+  "mass_kg": 665,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-1000ia-130f",
+  "brand": "fanuc",
+  "family": "R-1000",
+  "model": "R-1000iA/130F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 2230,
+  "reach_basis": "not-stated",
+  "mass_kg": 675,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000-125f-31e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/125F-31E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 125,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   760,
+   760,
+   415
+  ],
+  "wrist_inertia_kgm2": [
+   100,
+   100,
+   75
+  ],
+  "mass_kg": 1125,
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-125f-31e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000-180f-27e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/180F-27E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 180,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1160,
+   1160,
+   570
+  ],
+  "wrist_inertia_kgm2": [
+   170,
+   170,
+   140
+  ],
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-180f-27e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000-210f-31e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/210F-31E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1700,
+   1700,
+   900
+  ],
+  "wrist_inertia_kgm2": [
+   320,
+   320,
+   230
+  ],
+  "mass_kg": 1390,
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-210f-31e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000-225f-27e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/225F-27E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 225,
+  "payload_max_kg": 240,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1590,
+   1590,
+   800
+  ],
+  "wrist_inertia_kgm2": [
+   250,
+   250,
+   200
+  ],
+  "mass_kg": 1105,
+  "mounting": [
+   "floor"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-225f-27e",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Payload is scalable up to 240 kg; the J4 and J5 moments are then 1400 N·m."
+ },
+ {
+  "id": "fanuc-r-2000-270r-31e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/270R-31E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 3095,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1770,
+   1770,
+   1020
+  ],
+  "wrist_inertia_kgm2": [
+   320,
+   320,
+   230
+  ],
+  "mass_kg": 1570,
+  "mounting": [
+   "rack"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-270r-31e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000-300f-27e",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000/300F-27E",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 300,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   1770,
+   1770,
+   1020
+  ],
+  "wrist_inertia_kgm2": [
+   320,
+   320,
+   230
+  ],
+  "mass_kg": 1365,
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "R-50iA"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000-300f-27e",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000ic-100ph",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/100PH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3540,
+  "reach_basis": "not-stated",
+  "mass_kg": 1495,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-125l",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/125L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 125,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "mass_kg": 1115,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-165f",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/165F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 165,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   940,
+   940,
+   490
+  ],
+  "wrist_inertia_kgm2": [
+   120,
+   120,
+   100
+  ],
+  "mass_kg": 1090,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP56"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-165f",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-r-2000ic-165r",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/165R",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 165,
+  "reach_mm": 3095,
+  "reach_basis": "not-stated",
+  "mass_kg": 1370,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-190s",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/190S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 190,
+  "reach_mm": 2040,
+  "reach_basis": "not-stated",
+  "mass_kg": 1120,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-210f",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/210F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "mass_kg": 1090,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-210l",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/210L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "mass_kg": 1350,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-210r",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/210R",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3095,
+  "reach_basis": "not-stated",
+  "mass_kg": 1370,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-210we",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/210WE",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2450,
+  "reach_basis": "not-stated",
+  "mass_kg": 1180,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-270f",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/270F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 270,
+  "payload_max_kg": 300,
+  "reach_mm": 2655,
+  "reach_basis": "not-stated",
+  "mass_kg": 1320,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The product list shows 300 kg, but the description says 270 kg and the overview gives 300 kg only with an option. From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000ic-270r",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iC/270R",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 3095,
+  "reach_basis": "not-stated",
+  "mass_kg": 1590,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000id-100fh",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iD/100FH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 2605,
+  "reach_basis": "not-stated",
+  "mass_kg": 1150,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000id-165fh",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iD/165FH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 165,
+  "reach_mm": 2605,
+  "reach_basis": "not-stated",
+  "mass_kg": 1150,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-r-2000id-210fh",
+  "brand": "fanuc",
+  "family": "R-2000",
+  "model": "R-2000iD/210FH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2605,
+  "reach_basis": "not-stated",
+  "mass_kg": 1150,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-sr-3ia",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-3iA",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_inertia_kgm2": [
+   0.06
+  ],
+  "mass_kg": 19,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Plus"
+  ],
+  "variants": [
+   "SR-3iA/C Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-3ia",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-sr-3ia-h",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-3iA/H",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "mass_kg": 17,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-sr-3ia-u",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-3iA/U",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 350,
+  "reach_basis": "not-stated",
+  "mass_kg": 27,
+  "variants": [
+   "SR-3iA/U Environmental"
+  ],
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-sr-6ia",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-6iA",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 30,
+  "mounting": [
+   "floor",
+   "wall"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Compact Plus"
+  ],
+  "variants": [
+   "SR-6iA/C Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-6ia",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-sr-6ia-h",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-6iA/H",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 650,
+  "reach_basis": "not-stated",
+  "mass_kg": 28,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-sr-9ia-r",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-9iA/R",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 9,
+  "reach_mm": 620,
+  "reach_basis": "not-stated",
+  "mass_kg": 76,
+  "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/Robot-Product-Overview-Multi-page-R-30.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "From FANUC's product overview; the product page has not been read yet."
+ },
+ {
+  "id": "fanuc-sr-12ia",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-12iA",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 12,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 53,
+  "mounting": [
+   "floor",
+   "wall"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Compact Plus"
+  ],
+  "variants": [
+   "SR-12iA Environmental Option",
+   "SR-12iA/C Food Grade"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-12ia",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "fanuc-sr-20ia",
+  "brand": "fanuc",
+  "family": "SR",
+  "model": "SR-20iA",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mass_kg": 64,
+  "mounting": [
+   "floor",
+   "wall"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "ip_wrist": [
+   "IP20"
+  ],
+  "controller": [
+   "R-30iB Compact Plus"
+  ],
+  "variants": [
+   "SR-20iA Environmental"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/robot/sr-20ia",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "universal-robots-ur3e-540",
+  "brand": "universal-robots",
+  "family": "e-Series",
+  "model": "UR3e-540",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "reach_mm": 540,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 11.2,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CB7",
+   "CB5"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   360,
+   360,
+   360
+  ],
+  "tcp_speed_mms": 3000,
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "variants": [
+   "UR3e on CB5"
+  ],
+  "source_url": "https://www.universal-robots.com/manuals/latest/en/datasheets/ur3e-540/",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Datasheet values are for the CB7 version."
+ },
+ {
+  "id": "universal-robots-ur7e-cb5",
+  "brand": "universal-robots",
+  "family": "e-Series",
+  "model": "UR7e on CB5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 7.5,
+  "reach_mm": 850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 20.6,
+  "controller": [
+   "CB5"
+  ],
+  "tcp_speed_mms": 4000,
+  "source_url": "https://www.universal-robots.com/products/e-series/",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "Universal Robots' product list gives both 850 mm and 920 mm for this version. The product page gives 850 mm."
+ },
+ {
+  "id": "universal-robots-ur7e-920",
+  "brand": "universal-robots",
+  "family": "e-Series",
+  "model": "UR7e-920",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 7.5,
+  "reach_mm": 920,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 20.6,
+  "controller": [
+   "CB7"
+  ],
+  "tcp_speed_mms": 4000,
+  "source_url": "https://www.universal-robots.com/products/e-series/",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "universal-robots-ur12e-1300",
+  "brand": "universal-robots",
+  "family": "e-Series",
+  "model": "UR12e-1300",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 12.5,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 33.5,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CB7",
+   "CB5"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   180,
+   180,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 4000,
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "variants": [
+   "UR12e on CB5"
+  ],
+  "source_url": "https://www.universal-robots.com/manuals/latest/en/datasheets/ur12e-1300/",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Datasheet values are for the CB7 version."
+ },
+ {
+  "id": "universal-robots-ur16e-cb5",
+  "brand": "universal-robots",
+  "family": "e-Series",
+  "model": "UR16e on CB5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 16,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 33.1,
+  "controller": [
+   "CB5"
+  ],
+  "tcp_speed_mms": 3000,
+  "source_url": "https://www.universal-robots.com/products/e-series/",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "universal-robots-ur10g-1750",
+  "brand": "universal-robots",
+  "family": "g-Series",
+  "model": "UR10g-1750",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 8,
+  "payload_max_kg": 10,
+  "reach_mm": 1750,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 47.3,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CB7"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   240,
+   300,
+   300,
+   300
+  ],
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "source_url": "https://www.universal-robots.com/manuals/latest/en/datasheets/ur10g-1750/",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The product page gives 8 kg with 10 kg extended; the datasheet gives only 10 kg. Mass includes the cable."
+ },
+ {
+  "id": "universal-robots-ur17g-1300",
+  "brand": "universal-robots",
+  "family": "g-Series",
+  "model": "UR17g-1300",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 15,
+  "payload_max_kg": 17.5,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 43.4,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CB7"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   240,
+   300,
+   300,
+   300
+  ],
+  "tcp_speed_mms": 5000,
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "source_url": "https://www.universal-robots.com/manuals/latest/en/datasheets/ur17g-1300/",
+  "checked": "2026-12-23",
+  "verify": true,
+  "notes": "The product page gives 15 kg with 17.5 kg extended; the datasheet gives only 17.5 kg. Mass includes the cable."
+ },
+ {
+  "id": "universal-robots-ur18g-950",
+  "brand": "universal-robots",
+  "family": "g-Series",
+  "model": "UR18g-950",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 18,
+  "reach_mm": 950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 42,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CB7"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   240,
+   300,
+   300,
+   300
+  ],
+  "tcp_speed_mms": 4000,
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "source_url": "https://www.universal-robots.com/manuals/latest/en/datasheets/ur18g-950/",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "Mass includes the cable; the product page gives 39.2 kg."
+ },
+ {
+  "id": "universal-robots-ur8-long-cb5",
+  "brand": "universal-robots",
+  "family": "UR Series",
+  "model": "UR8 Long on CB5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 8,
+  "payload_max_kg": 10,
+  "reach_mm": 1750,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 44.7,
+  "controller": [
+   "CB5"
+  ],
+  "tcp_speed_mms": 5000,
+  "source_url": "https://www.universal-robots.com/products/ur-series/",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "universal-robots-ur15-cb5",
+  "brand": "universal-robots",
+  "family": "UR Series",
+  "model": "UR15 on CB5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 15,
+  "payload_max_kg": 17.5,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 40.7,
+  "controller": [
+   "CB5"
+  ],
+  "tcp_speed_mms": 5000,
+  "source_url": "https://www.universal-robots.com/products/ur-series/",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "universal-robots-ur18-cb5",
+  "brand": "universal-robots",
+  "family": "UR Series",
+  "model": "UR18 on CB5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 18,
+  "reach_mm": 950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 39.2,
+  "controller": [
+   "CB5"
+  ],
+  "tcp_speed_mms": 4000,
+  "source_url": "https://www.universal-robots.com/products/ur-series/",
+  "checked": "2026-12-23",
+  "verify": false
+ },
+ {
+  "id": "universal-robots-ur20-1750",
+  "brand": "universal-robots",
+  "family": "UR Series",
+  "model": "UR20-1750",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 20,
+  "payload_max_kg": 25,
+  "reach_mm": 1750,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 64,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CB7",
+   "CB5"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   210,
+   210,
+   210
+  ],
+  "tcp_speed_mms": 5000,
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "variants": [
+   "UR20 on CB5"
+  ],
+  "source_url": "https://www.universal-robots.com/manuals/EN/DataSheets/UR20-1750_techsheet_pdf_online/UR20-1750_techsheet_en.pdf",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The maximum payload applies under conditions given in the manual. Datasheet values are for the CB7 version. Cleanroom class is from the product page."
+ },
+ {
+  "id": "universal-robots-ur30-1300",
+  "brand": "universal-robots",
+  "family": "UR Series",
+  "model": "UR30-1300",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 30,
+  "payload_max_kg": 35,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 63.5,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CB7",
+   "CB5"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   210,
+   210,
+   210
+  ],
+  "tcp_speed_mms": 4000,
+  "safety": "26 configurable safety functions; certified by TÜV Rheinland to EN ISO 13849-1 and EN ISO 10218-1",
+  "variants": [
+   "UR30 on CB5"
+  ],
+  "source_url": "https://www.universal-robots.com/manuals/latest/en/datasheets/ur30-1300/",
+  "checked": "2026-12-23",
+  "verify": false,
+  "notes": "The maximum payload applies under conditions given in the manual. Datasheet values are for the CB7 version."
+ }
+]

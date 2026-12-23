@@ -1,0 +1,4 @@
+id,name,country,website,colour_hex
+fanuc,FANUC,Japan,https://www.fanuc.eu,#FFD100
+universal-robots,Universal Robots,Denmark,https://www.universal-robots.com,#56A0D3
+epson,Epson Robots,Japan,https://epson.com,#003399

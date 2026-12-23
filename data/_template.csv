@@ -1,0 +1,1 @@
+id,brand,family,model,category,cobot,application,status,axes,payload_rated_kg,payload_max_kg,reach_mm,reach_basis,repeat_mm,stroke_mm,wrist_moment_nm,wrist_inertia_kgm2,mass_kg,mounting,ip_body,ip_wrist,cleanroom_iso,controller,joint_speed_dps,tcp_speed_mms,collab_speed_mms,cycle_s,cycle_test,safety,variants,source_url,checked,verify,notes

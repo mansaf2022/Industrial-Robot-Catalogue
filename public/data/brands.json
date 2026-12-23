@@ -1,0 +1,23 @@
+[
+ {
+  "id": "fanuc",
+  "name": "FANUC",
+  "country": "Japan",
+  "website": "https://www.fanuc.eu",
+  "colour_hex": "#FFD100"
+ },
+ {
+  "id": "universal-robots",
+  "name": "Universal Robots",
+  "country": "Denmark",
+  "website": "https://www.universal-robots.com",
+  "colour_hex": "#56A0D3"
+ },
+ {
+  "id": "epson",
+  "name": "Epson Robots",
+  "country": "Japan",
+  "website": "https://epson.com",
+  "colour_hex": "#003399"
+ }
+]

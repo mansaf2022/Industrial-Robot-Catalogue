@@ -1,0 +1,49 @@
+# Industrial Robot Catalogue
+
+A static, read-only website for finding and comparing industrial robots and cobots across brands.
+Plain HTML/CSS/JS, no backend. Built from the code of the Industrial Camera Catalogue.
+
+**Status: private pilot, not published.** Three brands: FANUC, Universal Robots, Epson.
+
+## Commands (Node 18+, no dependencies; Python 3 for `serve`)
+```
+npm run build      # validate data/ and write public/data/ and the static pages
+npm run coverage   # how often each field is filled in, per brand
+npm test
+npm run serve      # http://127.0.0.1:8765
+```
+
+## Folders
+| Path | What |
+|---|---|
+| `data/` | **Source of truth.** `brands.csv` and one `<brand>.csv` per brand. Files starting with `_` are ignored (`_template.csv`). |
+| `schema.json` | Every field, with its rules. |
+| `scripts/` | `validate.mjs`, `build.mjs`, `pages.mjs` |
+| `public/` | The website. `public/data/`, `public/robot/` and `robots.html` are generated: don't hand-edit them. |
+
+## Adding or fixing a robot
+1. Open `data/<brand>.csv`. For a new brand, copy `data/_template.csv` and add the brand to `brands.csv`.
+2. One row per robot. **Leave a cell empty if the maker doesn't publish the value.** Never estimate.
+3. Run `npm run build`. It stops with a message if something is wrong.
+
+### Column rules
+- Units are in the column name. Numbers only in the cells. Lists use `|`.
+- `id`: starts with the brand id and never changes once published.
+- `category`: `articulated` | `scara` | `delta` | `palletiser`. `cobot` is a separate true/false column, because a cobot also has one of these shapes.
+- `payload_rated_kg` / `payload_max_kg`: fill in the one the maker publishes. If it gives a single "maximum payload", use `payload_max_kg` only.
+- `reach_basis`: how the maker measures reach (`wrist-centre`, `flange`, `arm-length`, `working-diameter`). Use `not-stated` when the document doesn't say.
+- `wrist_moment_nm`, `wrist_inertia_kgm2`: one value per wrist axis from J4 outwards (J5, J6). SCARA: J4 only.
+- `cycle_s` needs `cycle_test`, the test move and load it was measured with.
+- `collab_speed_mms`: cobots only, the maximum speed in collaborative mode.
+- `source_url` and `checked` are required. `verify` is `true` when a value is inferred or the maker's documents disagree; say why in `notes`.
+
+## URLs
+`#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`
+
+## Before publishing
+- Set `site.url` and `site.issues_url` in `settings.json`.
+- `.github/workflows/check.yml` only checks the project. There is no publishing workflow yet.
+- Brand colours in `brands.csv` are provisional.
+
+## Licence
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see `LICENSE`.

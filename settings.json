@@ -1,0 +1,8 @@
+{
+  "site": {
+    "name": "Industrial Robot Catalogue",
+    "url": "",
+    "issues_url": "",
+    "_comment": "Fill url and issues_url when the site is published. While url is empty the build leaves out canonical links and sitemap.xml."
+  }
+}
