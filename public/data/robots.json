@@ -6596,10 +6596,6 @@
   "reach_mm": 430,
   "reach_basis": "not-stated",
   "repeat_mm": 0.02,
-  "wrist_inertia_kgm2": [
-   0.04,
-   0.01
-  ],
   "mass_kg": 13,
   "mounting": [
    "floor",
@@ -6620,7 +6616,7 @@
   "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vp-5243-6242/",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. The maximum load is for the wrist pointing down within 45 degrees. Inertia is for axes 5 and 6.",
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. The maximum load is for the wrist pointing down within 45 degrees. Maximum inertia: 0.04 kgm2 on axis 5 and 0.01 kgm2 on axis 6; this robot has no axis 4.",
   "networks": [
    "devicenet",
    "profibus",
@@ -30409,10 +30405,6 @@
   "reach_mm": 2209,
   "reach_basis": "flange",
   "repeat_mm": 0.02,
-  "wrist_inertia_kgm2": [
-   50,
-   20
-  ],
   "mass_kg": 980,
   "mounting": [
    "floor"
@@ -30454,7 +30446,7 @@
   "source_url": "https://www.staubli.com/content/dam/robotics/products/robots/tx2/TX2-200-datasheet-EN.pdf",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Inertia is for axes 5 and 6. Reach is measured from axis 1 to axis 6. Ceiling mounting: ask the maker. IP67 is with the pressurised version. Food-grade and washdown need the HE version.",
+  "notes": "Maximum inertia: 50 kgm2 on axis 5 and 20 kgm2 on axis 6; axis 4 is not given. Reach is measured from axis 1 to axis 6. Ceiling mounting: ask the maker. IP67 is with the pressurised version. Food-grade and washdown need the HE version.",
   "networks": [
    "ethercat",
    "ethernet-ip",
@@ -30480,10 +30472,6 @@
   "reach_mm": 2609,
   "reach_basis": "flange",
   "repeat_mm": 0.02,
-  "wrist_inertia_kgm2": [
-   40,
-   15
-  ],
   "mass_kg": 1000,
   "mounting": [
    "floor"
@@ -30525,7 +30513,7 @@
   "source_url": "https://www.staubli.com/content/dam/robotics/products/robots/tx2/TX2-200-datasheet-EN.pdf",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Inertia is for axes 5 and 6. Reach is measured from axis 1 to axis 6. Ceiling mounting: ask the maker. IP67 is with the pressurised version. Food-grade and washdown need the HE version.",
+  "notes": "Maximum inertia: 40 kgm2 on axis 5 and 15 kgm2 on axis 6; axis 4 is not given. Reach is measured from axis 1 to axis 6. Ceiling mounting: ask the maker. IP67 is with the pressurised version. Food-grade and washdown need the HE version.",
   "networks": [
    "ethercat",
    "ethernet-ip",
