@@ -17,10 +17,10 @@ npm run serve      # http://127.0.0.1:8765
 ## Folders
 | Path | What |
 |---|---|
-| `data/` | **Source of truth.** `brands.csv`, `controllers.csv` and one `<brand>.csv` per brand. Files starting with `_` are ignored (`_template.csv`). |
-| `schema.json`, `controllers.schema.json` | Every robot and controller field, with its rules. |
+| `data/` | **Source of truth.** `brands.csv`, `controllers.csv`, `outside-controllers.csv`, `control-links.csv` and one `<brand>.csv` per brand. Files starting with `_` are ignored (`_template.csv`). |
+| `schema.json`, `controllers.schema.json`, `outside-controllers.schema.json`, `control-links.schema.json` | Every field, with its rules. |
 | `scripts/` | `validate.mjs`, `build.mjs`, `pages.mjs` |
-| `public/` | The website. `public/data/`, `public/robot/` and `robots.html` are generated: don't hand-edit them. |
+| `public/` | The website. `public/data/`, `public/robot/`, `robots.html` and `controllers.html` are generated: don't hand-edit them. |
 
 ## Adding or fixing a robot
 1. Open `data/<brand>.csv`. For a new brand, copy `data/_template.csv` and add the brand to `brands.csv`.
@@ -44,6 +44,13 @@ npm run serve      # http://127.0.0.1:8765
 
 ### Controllers
 One row per controller in `data/controllers.csv`. `name` must match the robots' `controller` column. A value must hold for every robot with that controller; otherwise put it on the robots it applies to.
+
+### Outside controllers and control links
+- `data/outside-controllers.csv`: PLCs, CNCs and motion controllers from other makers. Compare them on ports, networks and lifecycle status. **No prices.**
+- `data/control-links.csv`: one row per published way to use them with a brand's robots. The scope is every robot of the brand that meets all of `controllers`, `families` and `robots` that are filled in.
+- `route`: `commands` (a PLC sends the moves, the maker's controller carries them out), `drives` (the outside controller plans the moves) or `built-in` (a PLC inside the robot controller). `maker_controller_stays` says whether the robot maker's controller is still needed; a `drives` link can still need it.
+- `excluded_families` is for families the maker rules out, with its words in `excluded_note`. A robot with no link means "none recorded", never "not possible".
+- Link only what a document states. When it names a PLC brand but no model, say so in `notes`.
 
 ## Questionnaire
 - `public/js/select/questions.js`: steps, questions, and which industry or task makes a question matter.

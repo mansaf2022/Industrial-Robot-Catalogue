@@ -14,6 +14,7 @@ import { getPinned, togglePin, replacePinned, clearPinned, syncPins, renderTray,
 
 const $ = (s) => document.querySelector(s);
 const state = { cat: "all", sort: null, f: emptyFilters(), open: new Set() };
+let links = [], outside = []; // ways to control a robot from outside, and those controllers
 let robots = [], brands = [], brandMap = new Map(), botMap = new Map();
 let lastList = "#/finder";
 let currentView = "select";
@@ -32,9 +33,9 @@ main().catch((err) => {
 
 async function main() {
   const get = (p) => fetch(p, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`); return r.json(); });
-  const [bots, brs, meta, settings] = await Promise.all(["robots", "brands", "meta", "settings"].map((n) => get(`data/${n}.json`)));
+  const [bots, brs, meta, settings, lks, outs] = await Promise.all(["robots", "brands", "meta", "settings", "control-links", "outside-controllers"].map((n) => get(`data/${n}.json`)));
   feedbackForm = settings.site?.feedback_form || "";
-  robots = bots; brands = brs;
+  robots = bots; brands = brs; links = lks; outside = outs;
   brandMap = new Map(brs.map((b) => [b.id, b]));
   botMap = new Map(bots.map((c) => [c.id, c]));
   $("#updated").textContent = new Date(meta.built).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
@@ -149,7 +150,7 @@ function showRobot(bot) {
   showView("robot");
   const b = brandOf(bot);
   document.title = `${b.name} ${bot.model} · ${SITE}`;
-  renderRobot($("#view-robot"), { bot, brand: b, backHref: lastList });
+  renderRobot($("#view-robot"), { bot, brand: b, backHref: lastList, links, outside });
   scrollTo(0, 0);
 }
 

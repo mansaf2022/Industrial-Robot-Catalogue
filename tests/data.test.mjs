@@ -1,10 +1,11 @@
 // Data rules, finder filters and spec text. Run with: npm test
 import test from "node:test";
 import assert from "node:assert/strict";
-import { loadData, ruleErrors, rangeWarnings, check, coerce, schema, controllerSchema, withController, FROM_CONTROLLER } from "../scripts/validate.mjs";
+import { loadData, ruleErrors, rangeWarnings, check, coerce, schema, controllerSchema, withController, linkErrors, FROM_CONTROLLER } from "../scripts/validate.mjs";
 import { inCategory, maxPayload, payloadText } from "../public/js/util.js";
 import { applyFilters, emptyFilters } from "../public/js/ui/filters.js";
 import { specRows, missing } from "../public/js/ui/detail.js";
+import { controlCard, linkScope } from "../public/js/ui/control.js";
 
 const cells = {
   id: "x-1", brand: "x", family: "F", model: "One", category: "articulated", cobot: "false", status: "current", axes: "6",
@@ -105,4 +106,35 @@ test("robots and controllers use the same words for shared fields", () => {
 test("a temperature range must run from low to high", () => {
   assert.equal(ruleErrors(bot({ temp_min_c: 0, temp_max_c: 45 })).length, 0);
   assert.equal(ruleErrors(bot({ temp_min_c: 45, temp_max_c: 0 })).length, 1);
+});
+
+const link = (over = {}) => ({ id: "l", brand: "x", method: "M", route: "commands", maker_controller_stays: true, controllers: ["C1"], outside_controllers: ["o"], source_url: "https://example.com/l", checked: "2026-12-25", verify: false, ...over });
+const outside = [{ id: "o", maker: "Acme", name: "P1", kind: "plc" }];
+
+test("a control link reaches only the robots that meet every part of its scope", () => {
+  const r = bot({ controller: ["C1"] });
+  assert.equal(linkScope(link(), r), "in");
+  assert.equal(linkScope(link(), bot()), null); // the robot's controller isn't known
+  assert.equal(linkScope(link({ brand: "y" }), r), null);
+  assert.equal(linkScope(link({ families: ["G"] }), r), null);
+  assert.equal(linkScope(link({ robots: ["x-2"] }), r), null);
+  assert.equal(linkScope(link({ excluded_families: ["F"] }), r), "excluded");
+});
+
+test("a control link with an unknown name, no robots or a wrong route fails", () => {
+  const ctx = { brandIds: new Set(["x"]), robots: [bot({ controller: ["C1"] })], outside };
+  assert.deepEqual(linkErrors(link(), ctx), []);
+  assert.ok(linkErrors(link({ controllers: ["C1", "C9"] }), ctx).some((e) => e.includes("C9")));
+  assert.ok(linkErrors(link({ outside_controllers: ["nope"] }), ctx).some((e) => e.includes("nope")));
+  assert.ok(linkErrors(link({ excluded_families: ["F"], excluded_note: "no" }), ctx).some((e) => e.includes("no robot")));
+  assert.ok(linkErrors(link({ maker_controller_stays: false }), ctx).length);
+  assert.ok(linkErrors(link({ route: "built-in" }), ctx).length);
+});
+
+test("the robot page says when the maker's controller is still needed, and never reads no link as impossible", () => {
+  const r = bot({ controller: ["C1"] });
+  assert.match(controlCard(r, [link()], outside), /Still needed: C1/);
+  assert.match(controlCard(r, [link({ route: "drives", maker_controller_stays: false })], outside), /Not needed/);
+  assert.match(controlCard(bot(), [link()], outside), /None recorded yet/);
+  assert.match(controlCard(r, [link({ excluded_families: ["F"], excluded_note: "Not for F." })], outside), /Not for F\./);
 });

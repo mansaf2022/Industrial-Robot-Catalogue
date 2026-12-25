@@ -1,0 +1,598 @@
+[
+ {
+  "id": "fanuc-plc-motion-rockwell",
+  "brand": "fanuc",
+  "method": "PLC Motion Interface",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "R-30iB Plus"
+  ],
+  "outside_controllers": [
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "requirements": "FANUC software on the robot controller and FANUC add-on instructions in the PLC",
+  "source_url": "https://www.fanucamerica.com/products/software/robot/plc-motion-interface",
+  "more_sources": [
+   "https://www.fanucamerica.com/articles/top-reasons-to-consider-fanuc-plc-motion-control"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "FANUC names Rockwell Automation but no PLC model. A separate PLC I/O Motion Interface is for other PLCs over PROFINET or EtherCAT; no makers are named."
+ },
+ {
+  "id": "fanuc-r50ia-codesys",
+  "brand": "fanuc",
+  "method": "Built-in CODESYS software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "R-50iA"
+  ],
+  "requirements": "Ask FANUC which option it needs; the page gives none",
+  "source_url": "https://www.fanucamerica.com/products/software/robot/codesys-powered-software-plc-operator-panel-and-process-axis-control",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The PLC runs inside the FANUC controller, so FANUC says no external PLC is needed."
+ },
+ {
+  "id": "epson-fb-rockwell",
+  "brand": "epson",
+  "method": "Epson function blocks (add-on instructions)",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RC700A",
+   "RC90B",
+   "Built-in"
+  ],
+  "excluded_families": [
+   "N Series"
+  ],
+  "excluded_note": "Epson's manual says the function blocks don't work with the N Series, but its product page lists the N Series. Ask Epson.",
+  "outside_controllers": [
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "networks": [
+   "ethernet-ip"
+  ],
+  "requirements": "Studio 5000, EPSON RC+ 7.5.0 or later, controller firmware 7.5.0.0 (T and VT: 7.5.50.0) or later, and an EtherNet/IP board",
+  "source_url": "https://download.epson.biz/robots/ww/data/pdf/en/PLC_FB.pdf",
+  "more_sources": [
+   "https://epson.com/For-Work/Robots/Software/Epson-Add-On-Instructions/p/R19NZ901JV"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Works with one robot only. To verify: Epson's documents disagree about the N Series, and no Logix model is named."
+ },
+ {
+  "id": "epson-fb-codesys",
+  "brand": "epson",
+  "method": "Epson function blocks",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RC700A",
+   "RC90B",
+   "Built-in"
+  ],
+  "excluded_families": [
+   "N Series"
+  ],
+  "excluded_note": "Epson's manual says the function blocks don't work with the N Series.",
+  "outside_controllers": [
+   "codesys-control"
+  ],
+  "networks": [
+   "ethercat"
+  ],
+  "requirements": "EPSON RC+ 7.5.1 or later, controller firmware 7.5.1.0 (T and VT: 7.5.51.0) or later, and an EtherCAT board",
+  "source_url": "https://download.epson.biz/robots/ww/data/pdf/en/PLC_FB.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Works with one robot only."
+ },
+ {
+  "id": "ur-srci-siemens",
+  "brand": "universal-robots",
+  "method": "SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "families": [
+   "e-Series"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "requirements": "PolyScope 5.15.0 or later, a paid UR licence, S7-1500 firmware 2.8 or later, TIA Portal 16 or later, SIMATIC Robot Integrator 1.0.1 or later and its Siemens licence",
+  "source_url": "https://universal-robots.com/articles/ur/interface-communication/standard-robot-command-interface-srci-how-to-guide",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "PolyScope X is not supported. The guide names the e-Series only, so ask about the UR Series and g-Series."
+ },
+ {
+  "id": "kuka-mxa-siemens",
+  "brand": "kuka",
+  "method": "mxAutomation",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "KR C5"
+  ],
+  "excluded_families": [
+   "KR DELTA"
+  ],
+  "excluded_note": "KUKA says mxAutomation works with all its robots except the KR DELTA.",
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "requirements": "The mxAutomation option on the robot",
+  "source_url": "https://www.kuka.com/plc-mxautomation",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "KUKA lists the S7-1500 with TIA Portal. To verify: the page does not name the KR C5 or a KUKA software version."
+ },
+ {
+  "id": "kuka-mxa-rockwell",
+  "brand": "kuka",
+  "method": "mxAutomation",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "KR C5"
+  ],
+  "excluded_families": [
+   "KR DELTA"
+  ],
+  "excluded_note": "KUKA says mxAutomation works with all its robots except the KR DELTA.",
+  "outside_controllers": [
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "networks": [
+   "ethernet-ip"
+  ],
+  "requirements": "The mxAutomation option on the robot",
+  "source_url": "https://www.kuka.com/plc-mxautomation",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: KUKA names Allen-Bradley/Rockwell but no PLC model, KUKA controller or software version."
+ },
+ {
+  "id": "kuka-mxa-beckhoff",
+  "brand": "kuka",
+  "method": "mxAutomation (TwinCAT TF5120)",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "KR C5",
+   "KR C5-2"
+  ],
+  "excluded_families": [
+   "KR DELTA"
+  ],
+  "excluded_note": "KUKA says mxAutomation works with all its robots except the KR DELTA.",
+  "outside_controllers": [
+   "beckhoff-cx5340",
+   "beckhoff-cx2043"
+  ],
+  "networks": [
+   "ethercat"
+  ],
+  "requirements": "KR C5: mxAutomation 3.2 or 3.3 with KSS 8.6 or 8.7. KR C5-2: mxAutomation 6.0 or 6.1 with iiQKA.OS2 9.2.1 or 9.3.0. EL6695-1001 bridge from KUKA",
+  "source_url": "https://infosys.beckhoff.com/content/1033/tf5120/13091309323.html",
+  "more_sources": [
+   "https://www.kuka.com/plc-mxautomation"
+  ],
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "kuka-mxa-codesys",
+  "brand": "kuka",
+  "method": "mxAutomation",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "KR C5"
+  ],
+  "excluded_families": [
+   "KR DELTA"
+  ],
+  "excluded_note": "KUKA says mxAutomation works with all its robots except the KR DELTA.",
+  "outside_controllers": [
+   "codesys-control"
+  ],
+  "networks": [
+   "ethercat",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "requirements": "KSS 8.7, CODESYS 3.5.10.0, the mxAutomation option and the matching KUKA network option",
+  "source_url": "https://store.codesys.com/en/mxautomation.html",
+  "more_sources": [
+   "https://www.kuka.com/plc-mxautomation"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the page says version 3.3 suits the KR C5 with KSS 8.7, but its requirements table names the KR C4."
+ },
+ {
+  "id": "kuka-iiqka-srci",
+  "brand": "kuka",
+  "method": "iiQKA.mxAutomation with SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "KR C5-2"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "requirements": "iiQKA.OS2",
+  "source_url": "https://silicon-saxony.de/en/kuka-iiqka-mxautomation-srci-in-software-interface-makes-automation-even-easier/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: this is a news item, not a KUKA datasheet. It names the KR C5 for iiQKA.OS2 and joint development with Siemens, but no PLC model."
+ },
+ {
+  "id": "yaskawa-motologix-siemens",
+  "brand": "yaskawa",
+  "method": "MotoLogix",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "DX200",
+   "YRC1000",
+   "YRC1000micro"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "requirements": "The MotoLogix option on the robot controller",
+  "source_url": "https://cz.yaskawa.eu.com/_downloads/download_d10215",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Yaskawa names the S7-1500 with TIA Portal."
+ },
+ {
+  "id": "yaskawa-motologix-rockwell",
+  "brand": "yaskawa",
+  "method": "MotoLogix",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "DX200",
+   "YRC1000",
+   "YRC1000micro"
+  ],
+  "outside_controllers": [
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "networks": [
+   "ethernet-ip"
+  ],
+  "requirements": "The MotoLogix option on the robot controller",
+  "source_url": "https://cz.yaskawa.eu.com/_downloads/download_d10215",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Yaskawa names Rockwell but no PLC model."
+ },
+ {
+  "id": "yaskawa-motologix-beckhoff",
+  "brand": "yaskawa",
+  "method": "MotoLogix",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "DX200",
+   "YRC1000",
+   "YRC1000micro"
+  ],
+  "outside_controllers": [
+   "beckhoff-cx5340",
+   "beckhoff-cx2043"
+  ],
+  "networks": [
+   "ethercat"
+  ],
+  "requirements": "The MotoLogix option on the robot controller",
+  "source_url": "https://cz.yaskawa.eu.com/_downloads/download_d10215",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Yaskawa names Beckhoff but no model."
+ },
+ {
+  "id": "yaskawa-motologix-codesys",
+  "brand": "yaskawa",
+  "method": "MotoLogix",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "DX200",
+   "YRC1000",
+   "YRC1000micro"
+  ],
+  "outside_controllers": [
+   "codesys-control"
+  ],
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet"
+  ],
+  "requirements": "The MotoLogix option on the robot controller",
+  "source_url": "https://cz.yaskawa.eu.com/_downloads/download_d10215",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yaskawa-srci",
+  "brand": "yaskawa",
+  "method": "SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "YRC1000",
+   "YRC1000micro"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "source_url": "https://www.yaskawa.eu.com/products/software/productdetail/product/srci_20153",
+  "more_sources": [
+   "https://universal-robots.com/articles/ur/interface-communication/standard-robot-command-interface-srci-how-to-guide"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: Yaskawa says SRCI works with any PLC brand and names none. Siemens is listed here because Universal Robots says only Siemens supplies the PLC side."
+ },
+ {
+  "id": "staubli-unival-plc",
+  "brand": "staubli",
+  "method": "uniVAL plc",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "CS9 SE",
+   "CS9 LP",
+   "CS9 MP",
+   "CS9 HP"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn",
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580",
+   "beckhoff-cx5340",
+   "beckhoff-cx2043",
+   "codesys-control"
+  ],
+  "source_url": "https://assets.staubli.com/Robotics/Local_content/210326_staubli_brochure_uniVAL_plc_210x297mm_V5_D18165604_EN_design_update_MR.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Stäubli says it works with all CS8 and CS9 robots over a standard fieldbus. It names Siemens SIMATIC, Rockwell Logix, Beckhoff TwinCAT and CODESYS, but no models or network."
+ },
+ {
+  "id": "staubli-unival-drive",
+  "brand": "staubli",
+  "method": "uniVAL drive with CODESYS SoftMotion",
+  "route": "drives",
+  "maker_controller_stays": true,
+  "controllers": [
+   "CS9 SE",
+   "CS9 LP",
+   "CS9 MP",
+   "CS9 HP"
+  ],
+  "families": [
+   "TS2",
+   "TX2"
+  ],
+  "outside_controllers": [
+   "codesys-control"
+  ],
+  "requirements": "CODESYS 3.5.18.50 or later and SoftMotion 4.18.0.0 or later",
+  "source_url": "https://store.codesys.com/media/n98_media_assets/files/c/o/codesys_softmotion_st_ubli_support_en.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "CODESYS plans the moves, but a Stäubli CS9 controller is still listed as required. The page lists exact robot revisions: check yours."
+ },
+ {
+  "id": "comau-sinumerik",
+  "brand": "comau",
+  "method": "Run MyRobot /Direct Control",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "robots": [
+   "comau-racer-7-1-4",
+   "comau-nj-16-3-1",
+   "comau-nj-40-2-5",
+   "comau-nj-60-2-2",
+   "comau-nj-110-3-0",
+   "comau-nj-130-2-0",
+   "comau-nj-130-2-6",
+   "comau-nj-165-3-0",
+   "comau-nj-220-2-7",
+   "comau-nj-290-3-0",
+   "comau-nj-370-2-7",
+   "comau-nj-370-3-0",
+   "comau-nj-420-3-0",
+   "comau-nj-500-2-7",
+   "comau-nj-650-2-7"
+  ],
+  "outside_controllers": [
+   "siemens-sinumerik-one"
+  ],
+  "requirements": "A Siemens robot control cabinet; Comau supplies the arm and its cables",
+  "source_url": "https://www.roboticsbenelux.com/downloads/Siemens_Run-My-Robot-Direct-Control_COMAU-Brochure-Robotics-Benelux-BV.pdf",
+  "more_sources": [
+   "https://cache.industry.siemens.com/dl/files/440/109827440/att_1165993/v1/Applications_Robotics_V2.0_EN.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the brochure lists the arms but not the SINUMERIK version; Siemens names Comau for SINUMERIK ONE without listing arms. The NJ 130 2.05 in the brochure is taken as the NJ-130-2.0."
+ },
+ {
+  "id": "comau-rockwell",
+  "brand": "comau",
+  "method": "Unified robot control",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "robots": [
+   "comau-nj-60-2-2",
+   "comau-pal-180-3-1",
+   "comau-racer-5-0-63"
+  ],
+  "outside_controllers": [
+   "rockwell-controllogix-5580"
+  ],
+  "requirements": "GuardLogix 5580, the safety version, and Kinetix drives",
+  "source_url": "https://www.comau.com/en/2022/11/10/power-automation-efficiency-through-unified-robot-control/",
+  "more_sources": [
+   "https://www.comau.com/wp-content/uploads/2022/10/INTEGRATED-Rockwell_OK.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the page is from 2022 and names the arms as an example. It gives \"NJ-60\" and \"PAL-180\" without the reach."
+ },
+ {
+  "id": "autonox-rockwell",
+  "brand": "autonox",
+  "method": "Unified robot control",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "families": [
+   "DELTA"
+  ],
+  "outside_controllers": [
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "requirements": "Kinetix motors and drives, Studio 5000",
+  "source_url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Announces-Strategic-Partnership-with-autonox-Robotics.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the release names the DELTA mechanics as a group and Logix-based controllers, but no models."
+ },
+ {
+  "id": "codian-open",
+  "brand": "codian",
+  "method": "Open robot mechanics",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn",
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580",
+   "beckhoff-cx5340",
+   "beckhoff-cx2043"
+  ],
+  "requirements": "Motors and drives that match the controller",
+  "source_url": "https://www.br-automation.com/en/products/robotics/open-robot-mechanics/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the page lists Siemens, Rockwell Automation, Beckhoff and others as control platforms in use, but no controller models or arms."
+ },
+ {
+  "id": "denso-command-slave-rockwell",
+  "brand": "denso",
+  "method": "Command Slave",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RC8A"
+  ],
+  "outside_controllers": [
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "networks": [
+   "ethernet-ip"
+  ],
+  "source_url": "https://support.densorobotics.com/support/solutions/articles/60000696705-command-slave-2-0-overview",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "DENSO names Rockwell add-on instructions but no PLC model."
+ },
+ {
+  "id": "denso-command-slave-siemens",
+  "brand": "denso",
+  "method": "Command Slave",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RC8A"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "source_url": "https://support.densorobotics.com/support/solutions/articles/60000696705-command-slave-2-0-overview",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "DENSO names the S7-1500."
+ },
+ {
+  "id": "denso-command-slave-codesys",
+  "brand": "denso",
+  "method": "Command Slave",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RC8A"
+  ],
+  "outside_controllers": [
+   "codesys-control"
+  ],
+  "networks": [
+   "ethercat"
+  ],
+  "source_url": "https://support.densorobotics.com/support/solutions/articles/60000696705-command-slave-2-0-overview",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "jaka-srci",
+  "brand": "jaka",
+  "method": "SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "requirements": "TIA Portal; the manual asks for JAKA controller version 1.7.1_36_rc",
+  "source_url": "https://www.jaka.com/en/newsDetail/448",
+  "more_sources": [
+   "https://www.manualslib.com/manual/3736521/Jaka-Srci.html"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: JAKA says all its cobots connect to Siemens PLCs, but the manual names only the CAB2.1 cabinet and the MiniCab."
+ }
+]

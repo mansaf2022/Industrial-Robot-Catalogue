@@ -29,6 +29,7 @@
     <a href="../index.html#/select">Find a robot</a>
     <a href="../index.html#/finder">All robots</a>
     <a href="../index.html#/compare">Compare</a>
+    <a href="../controllers.html" data-view="controllers">Controllers</a>
     <a href="../about.html" data-view="about">About</a>
   </nav>
   <button type="button" id="theme" class="icon-btn" aria-label="Switch theme">☾</button>
@@ -65,11 +66,23 @@
     <text x="370" y="218" text-anchor="middle" class="small">1.8 m</text></svg></div>
       <h2 class="h3" style="margin-top:16px">Related robots</h2><ul class="related"><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r2700-2-c01.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R2700-2 C01</strong></a><span class="muted small">120 max kg · 2,701 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r2700-2-f.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R2700-2 F</strong></a><span class="muted small">120 max kg · 2,701 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r2700-2-ho.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R2700-2 HO</strong></a><span class="muted small">120 max kg · 2,701 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r3100-2.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R3100-2</strong></a><span class="muted small">120 max kg · 3,100 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r3100-2-c01.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R3100-2 C01</strong></a><span class="muted small">120 max kg · 3,100 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r3500-2-p-c01.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R3500-2 P C01</strong></a><span class="muted small">120 max kg · 3,505 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r3500-2-p-c-c01.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R3500-2 P-C C01</strong></a><span class="muted small">120 max kg · 3,505 mm reach</span></li><li style="--bl:#FF5800;--bd:#FF5800;--bli:#000000;--bdi:#000000;--braw:#FF5800;--brawi:#000000"><a href="kuka-kr-120-r3900-2-k.html"><span class="brand-tag"><i></i>KUKA</span> <strong>KR 120 R3900-2 K</strong></a><span class="muted small">120 max kg · 3,904 mm reach</span></li></ul>
     </section>
+    <section class="card control-card"><h2 class="h3">Other controllers and PLCs</h2>
+    <div class="ctl-group"><h4>A PLC commands the robot</h4><p class="muted small">The PLC sends the moves, and the robot maker&#39;s controller carries them out. You still need that controller.</p>
+      <div class="ctl-link"><strong>mxAutomation (TwinCAT TF5120)</strong>
+        <dl class="kv"><dt>Works with</dt><dd>Beckhoff</dd><dt>Examples listed here</dt><dd>Beckhoff CX5340 with TwinCAT 3; Beckhoff CX2043 with TwinCAT 3</dd><dt>Network</dt><dd>EtherCAT</dd><dt>Maker&#39;s controller</dt><dd>Still needed: KR C5-2</dd><dt>Also needed</dt><dd>KR C5: mxAutomation 3.2 or 3.3 with KSS 8.6 or 8.7. KR C5-2: mxAutomation 6.0 or 6.1 with iiQKA.OS2 9.2.1 or 9.3.0. EL6695-1001 bridge from KUKA</dd></dl>
+        <p class="note">Source: <a href="https://infosys.beckhoff.com/content/1033/tf5120/13091309323.html" target="_blank" rel="noopener noreferrer">infosys.beckhoff.com</a>, <a href="https://www.kuka.com/plc-mxautomation" target="_blank" rel="noopener noreferrer">kuka.com</a> · checked 2026-12-25</p></div><div class="ctl-link"><strong>iiQKA.mxAutomation with SRCI</strong> <span class="verify" title="The sources leave something open. See the note.">verify</span>
+        <dl class="kv"><dt>Works with</dt><dd>Siemens</dd><dt>Examples listed here</dt><dd>Siemens SIMATIC S7-1500, CPU 1515-2 PN; Siemens SIMATIC S7-1500T, CPU 1515T-2 PN</dd><dt>Maker&#39;s controller</dt><dd>Still needed: KR C5-2</dd><dt>Also needed</dt><dd>iiQKA.OS2</dd><dt>Note</dt><dd>To verify: this is a news item, not a KUKA datasheet. It names the KR C5 for iiQKA.OS2 and joint development with Siemens, but no PLC model.</dd></dl>
+        <p class="note">Source: <a href="https://silicon-saxony.de/en/kuka-iiqka-mxautomation-srci-in-software-interface-makes-automation-even-easier/" target="_blank" rel="noopener noreferrer">silicon-saxony.de</a> · checked 2026-12-25</p></div></div>
+    
+    
+    <p class="note">A link is recorded for a controller or a robot family. Confirm it for your exact robot and software version. <a href="../controllers.html">All controllers and how to read this</a></p>
+  </section>
   </div>
 </main>
 <footer class="foot">
   <span>Data last updated: <strong>25 Dec 2026</strong> · 1518 robots · 48 brands</span>
   <a href="../robots.html">All robots</a>
+  <a href="../controllers.html">Controllers</a>
   <a href="../about.html">About, method &amp; reporting errors</a>
   <span class="muted">Independent reference, not affiliated with any manufacturer. Specs may contain errors. Always confirm with the datasheet.</span>
   <span class="muted">© 2026 Industrial Robot Catalogue · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a></span>

@@ -29,6 +29,7 @@
     <a href="../index.html#/select">Find a robot</a>
     <a href="../index.html#/finder">All robots</a>
     <a href="../index.html#/compare">Compare</a>
+    <a href="../controllers.html" data-view="controllers">Controllers</a>
     <a href="../about.html" data-view="about">About</a>
   </nav>
   <button type="button" id="theme" class="icon-btn" aria-label="Switch theme">☾</button>
@@ -65,11 +66,24 @@
     <text x="370" y="218" text-anchor="middle" class="small">1.8 m</text></svg></div>
       <h2 class="h3" style="margin-top:16px">Related robots</h2><ul class="related"><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-40.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-40</strong></a><span class="muted small">2 max kg · 515 mm reach · ±0.02 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-60.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-60</strong></a><span class="muted small">4.5 max kg · 670 mm reach · ±0.02 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-60l.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-60L</strong></a><span class="muted small">3.7 max kg · 920 mm reach · ±0.02 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-90.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-90</strong></a><span class="muted small">14 max kg · 1,000 mm reach · ±0.02 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-90l.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-90L</strong></a><span class="muted small">12 max kg · 1,200 mm reach · ±0.02 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-90xl.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-90XL</strong></a><span class="muted small">7 max kg · 1,450 mm reach · ±0.02 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-140.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-140</strong></a><span class="muted small">40 max kg · 1,510 mm reach · ±0.015 mm</span></li><li style="--bl:#FA6400;--bd:#FF6600;--bli:#000000;--bdi:#000000;--braw:#FF6600;--brawi:#000000"><a href="staubli-tx2-160l.html"><span class="brand-tag"><i></i>Stäubli</span> <strong>TX2-160L</strong></a><span class="muted small">25 max kg · 2,010 mm reach · ±0.03 mm</span></li></ul>
     </section>
+    <section class="card control-card"><h2 class="h3">Other controllers and PLCs</h2>
+    <div class="ctl-group"><h4>An outside controller drives the arm</h4><p class="muted small">The outside controller plans the moves.</p>
+      <div class="ctl-link"><strong>uniVAL drive with CODESYS SoftMotion</strong>
+        <dl class="kv"><dt>Works with</dt><dd>CODESYS</dd><dt>Examples listed here</dt><dd>CODESYS Control with SoftMotion</dd><dt>Maker&#39;s controller</dt><dd>Still needed: CS9 MP</dd><dt>Also needed</dt><dd>CODESYS 3.5.18.50 or later and SoftMotion 4.18.0.0 or later</dd><dt>Note</dt><dd>CODESYS plans the moves, but a Stäubli CS9 controller is still listed as required. The page lists exact robot revisions: check yours.</dd></dl>
+        <p class="note">Source: <a href="https://store.codesys.com/media/n98_media_assets/files/c/o/codesys_softmotion_st_ubli_support_en.pdf" target="_blank" rel="noopener noreferrer">store.codesys.com</a> · checked 2026-12-25</p></div></div><div class="ctl-group"><h4>A PLC commands the robot</h4><p class="muted small">The PLC sends the moves, and the robot maker&#39;s controller carries them out. You still need that controller.</p>
+      <div class="ctl-link"><strong>uniVAL plc</strong>
+        <dl class="kv"><dt>Works with</dt><dd>Siemens, Rockwell Automation, Beckhoff, CODESYS</dd><dt>Examples listed here</dt><dd>Siemens SIMATIC S7-1500, CPU 1515-2 PN; Siemens SIMATIC S7-1500T, CPU 1515T-2 PN; Rockwell Automation CompactLogix 5380, 5069-L320ERM; Rockwell Automation ControlLogix 5580; Beckhoff CX5340 with TwinCAT 3; Beckhoff CX2043 with TwinCAT 3; CODESYS Control with SoftMotion</dd><dt>Maker&#39;s controller</dt><dd>Still needed: CS9 MP</dd><dt>Note</dt><dd>Stäubli says it works with all CS8 and CS9 robots over a standard fieldbus. It names Siemens SIMATIC, Rockwell Logix, Beckhoff TwinCAT and CODESYS, but no models or network.</dd></dl>
+        <p class="note">Source: <a href="https://assets.staubli.com/Robotics/Local_content/210326_staubli_brochure_uniVAL_plc_210x297mm_V5_D18165604_EN_design_update_MR.pdf" target="_blank" rel="noopener noreferrer">assets.staubli.com</a> · checked 2026-12-25</p></div></div>
+    
+    <p class="note">The robot's own controller offers EtherCAT, EtherNet/IP, PROFINET, Modbus TCP, as standard or as an option. A PLC on the same network can normally start programs and exchange signals. That is not the same as the PLC controlling the moves.</p>
+    <p class="note">A link is recorded for a controller or a robot family. Confirm it for your exact robot and software version. <a href="../controllers.html">All controllers and how to read this</a></p>
+  </section>
   </div>
 </main>
 <footer class="foot">
   <span>Data last updated: <strong>25 Dec 2026</strong> · 1518 robots · 48 brands</span>
   <a href="../robots.html">All robots</a>
+  <a href="../controllers.html">Controllers</a>
   <a href="../about.html">About, method &amp; reporting errors</a>
   <span class="muted">Independent reference, not affiliated with any manufacturer. Specs may contain errors. Always confirm with the datasheet.</span>
   <span class="muted">© 2026 Industrial Robot Catalogue · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a></span>

@@ -1,6 +1,7 @@
 // Robot page: every published spec, what the source did not give, and a simple reach drawing.
 import { esc, num, typeLabel, payloadText, brandStyle, REACH_BASIS } from "../util.js";
 import { pinButton } from "./compare.js";
+import { controlCard } from "./control.js";
 import { TASKS, INDUSTRIES, question } from "../select/questions.js";
 
 // Data values as the questionnaire names them. A value it doesn't ask about is shown as words: "laser-processing" -> "Laser processing".
@@ -83,7 +84,7 @@ export function reachDrawing(c) {
     <text x="370" y="${floor + 18}" text-anchor="middle" class="small">1.8 m</text></svg>`;
 }
 
-export function renderRobot(root, { bot: c, brand: b, backHref }) {
+export function renderRobot(root, { bot: c, brand: b, backHref, links, outside }) {
   const host = (() => { try { return new URL(c.source_url).hostname; } catch { return c.source_url; } })();
   const gaps = missing(c), drawing = reachDrawing(c);
   root.innerHTML = `
@@ -111,6 +112,7 @@ export function renderRobot(root, { bot: c, brand: b, backHref }) {
         ${gaps.length ? `<p><strong>Not found in the source:</strong> ${esc(gaps.join(", "))}.</p>` : ""}
         ${drawing ? `<div class="diagrams" style="${brandStyle(b)}">${drawing}</div><p class="note">Published reach to scale next to a 1.8 m person. This is not the working envelope: see the maker's drawing for that.</p>` : ""}
       </section>
+      ${controlCard(c, links, outside)}
     </div>`;
   root.querySelector("[data-print]").addEventListener("click", () => print());
 }

@@ -548,3 +548,20 @@ fieldset .q-help { margin: 0 0 8px; }
 .feedback > .q-help { margin: -8px 0 14px; }
 .fb-copy summary { cursor: pointer; } .fb-copy .fb { margin-top: 16px; }
 .card p, .card dd, .gone-list li { overflow-wrap: anywhere; }
+
+/* ---------- other controllers and PLCs ---------- */
+.control-card { grid-column: 1 / -1; }
+.control-card h4, .controllers h4 { margin: 14px 0 2px; font-size: 14px; }
+.ctl-group > p { margin: 0 0 8px; }
+.ctl-link { border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin: 0 0 8px; min-width: 0; scroll-margin-top: 12px; }
+.ctl-link h3 { font-size: 14px; margin: 0 0 8px; }
+.ctl-link .kv { margin-top: 6px; }
+.ctl-link summary { cursor: pointer; }
+.ctl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 10px; }
+.ctl-grid .ctl-link { margin: 0; }
+.ctl-brands { margin: 10px 0 0; overflow-wrap: anywhere; }
+@media screen and (max-width: 560px) {
+  .nav a { padding: 6px 5px; font-size: 13px; }
+  .ctl-link .kv, .controllers .kv { grid-template-columns: 1fr; gap: 0; }
+  .ctl-link .kv dd, .controllers .kv dd { margin-bottom: 6px; }
+}

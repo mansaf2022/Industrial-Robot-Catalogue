@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "outside-controllers.schema.json",
+  "title": "Outside controller record",
+  "description": "One row of data/outside-controllers.csv: a PLC, CNC or motion controller that is not made by a robot maker in this catalogue. No prices.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "maker", "name", "kind", "source_url", "checked", "verify"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "maker": {"type": "string", "minLength": 1, "description": "Company name"},
+    "name": {"type": "string", "minLength": 1, "description": "Product or family, as the maker writes it"},
+    "kind": {"enum": ["plc", "cnc", "pc-based", "software"]},
+    "ports": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Physical ports as standard, as published"},
+    "networks": {"type": "array", "items": {"enum": ["profinet", "ethernet-ip", "ethercat", "modbus-tcp", "cc-link", "cc-link-ie", "devicenet", "profibus"]}, "minItems": 1, "description": "Standard or optional"},
+    "robot_support": {"type": "string", "description": "What the maker says it can do for robot arms"},
+    "supply": {"type": "string", "description": "Power supply as published"},
+    "temp_min_c": {"type": "number"},
+    "temp_max_c": {"type": "number"},
+    "ip": {"type": "string", "pattern": "^IP[0-9]{2}K?$"},
+    "lifecycle": {"type": "string", "description": "Product status in the maker's words"},
+    "source_url": {"type": "string", "format": "uri"},
+    "more_sources": {"type": "array", "items": {"type": "string", "format": "uri"}, "minItems": 1, "description": "Other pages the row uses"},
+    "checked": {"type": "string", "format": "date"},
+    "verify": {"type": "boolean"},
+    "notes": {"type": "string"}
+  }
+}

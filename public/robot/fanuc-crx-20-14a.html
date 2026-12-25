@@ -29,6 +29,7 @@
     <a href="../index.html#/select">Find a robot</a>
     <a href="../index.html#/finder">All robots</a>
     <a href="../index.html#/compare">Compare</a>
+    <a href="../controllers.html" data-view="controllers">Controllers</a>
     <a href="../about.html" data-view="about">About</a>
   </nav>
   <button type="button" id="theme" class="icon-btn" aria-label="Switch theme">☾</button>
@@ -65,11 +66,21 @@
     <text x="370" y="218" text-anchor="middle" class="small">1.8 m</text></svg></div>
       <h2 class="h3" style="margin-top:16px">Related robots</h2><ul class="related"><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-3ia.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX-3iA</strong></a><span class="muted small">3 max kg · 692 mm reach · ±0.02 mm</span></li><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-5ia.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX-5iA</strong></a><span class="muted small">5 max kg · 994 mm reach · ±0.03 mm</span></li><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-10ia.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX-10iA</strong></a><span class="muted small">10 max kg · 1,249 mm reach · ±0.05 mm</span></li><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-10ia-l.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX-10iA/L</strong></a><span class="muted small">10 max kg · 1,418 mm reach · ±0.05 mm</span></li><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-20ia-l.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX-20iA/L</strong></a><span class="muted small">20 max kg · 1,418 mm reach · ±0.04 mm</span></li><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-30ia.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX-30iA</strong></a><span class="muted small">30 max kg · 1,889 mm reach · ±0.05 mm</span></li><li style="--bl:#AD8E00;--bd:#FFD100;--bli:#000000;--bdi:#000000;--braw:#FFD100;--brawi:#000000"><a href="fanuc-crx-30-18a.html"><span class="brand-tag"><i></i>FANUC</span> <strong>CRX/30-18A</strong></a><span class="muted small">30 max kg · 1,756 mm reach · ±0.05 mm</span></li><li style="--bl:#FF000F;--bd:#FF000F;--bli:#000000;--bdi:#000000;--braw:#FF000F;--brawi:#000000"><a href="abb-crb-15000-5-0-95-gofa.html"><span class="brand-tag"><i></i>ABB Robotics</span> <strong>CRB 15000-5/0.95 GoFa</strong></a><span class="muted small">5 rated, 6 max kg · 950 mm reach · ±0.02 mm</span></li></ul>
     </section>
+    <section class="card control-card"><h2 class="h3">Other controllers and PLCs</h2>
+    <div class="ctl-group"><h4>A PLC inside the robot controller</h4><p class="muted small">The PLC program runs in the robot maker&#39;s own controller.</p>
+      <div class="ctl-link"><strong>Built-in CODESYS software PLC</strong>
+        <dl class="kv"><dt>Maker&#39;s controller</dt><dd>Still needed: R-50iA</dd><dt>Also needed</dt><dd>Ask FANUC which option it needs; the page gives none</dd><dt>Note</dt><dd>The PLC runs inside the FANUC controller, so FANUC says no external PLC is needed.</dd></dl>
+        <p class="note">Source: <a href="https://www.fanucamerica.com/products/software/robot/codesys-powered-software-plc-operator-panel-and-process-axis-control" target="_blank" rel="noopener noreferrer">fanucamerica.com</a> · checked 2026-12-25</p></div></div>
+    
+    <p class="note">The robot's own controller offers PROFINET, EtherNet/IP, EtherCAT, DeviceNet, CC-Link, CC-Link IE, as standard or as an option. A PLC on the same network can normally start programs and exchange signals. That is not the same as the PLC controlling the moves.</p>
+    <p class="note">A link is recorded for a controller or a robot family. Confirm it for your exact robot and software version. <a href="../controllers.html">All controllers and how to read this</a></p>
+  </section>
   </div>
 </main>
 <footer class="foot">
   <span>Data last updated: <strong>25 Dec 2026</strong> · 1518 robots · 48 brands</span>
   <a href="../robots.html">All robots</a>
+  <a href="../controllers.html">Controllers</a>
   <a href="../about.html">About, method &amp; reporting errors</a>
   <span class="muted">Independent reference, not affiliated with any manufacturer. Specs may contain errors. Always confirm with the datasheet.</span>
   <span class="muted">© 2026 Industrial Robot Catalogue · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a></span>
