@@ -594,5 +594,118 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "To verify: JAKA says all its cobots connect to Siemens PLCs, but the manual names only the CAB2.1 cabinet and the MiniCab."
+ },
+ {
+  "id": "kawasaki-software-plc-f",
+  "brand": "kawasaki",
+  "method": "Software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "F01",
+   "F02",
+   "F03",
+   "F04",
+   "F60"
+  ],
+  "requirements": "The Software PLC option",
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/F0x-E-1-1.pdf",
+  "more_sources": [
+   "https://robotics.kawasaki.com/userAssets1/productPDF/F60_specification_en.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Listed as an option in the controller data sheets, without details. Ask Kawasaki what it can control."
+ },
+ {
+  "id": "kawasaki-software-plc-e",
+  "brand": "kawasaki",
+  "method": "Software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "E02",
+   "E03"
+  ],
+  "requirements": "The Software PLC option",
+  "source_url": "https://robotics.kawasaki.com/userAssets1/productPDF/E01-04_90152-0080DEA.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the option is in the data sheet for E01 to E04, but the table could not be read by controller."
+ },
+ {
+  "id": "kawasaki-srci",
+  "brand": "kawasaki",
+  "method": "SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "source_url": "https://automationspraxis.industrie.de/news/angebot-um-roboterprogrammierung-mit-srci-legt-zu/",
+  "more_sources": [
+   "https://www.profibus.com/technologies/robotics-srci-standard-robot-command-interface/vendor-map"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: a trade article (in German) and the PROFIBUS vendor map say Kawasaki has SRCI on the market. No Kawasaki document was found that names the robots or controllers."
+ },
+ {
+  "id": "mitsubishi-iqr-direct",
+  "brand": "mitsubishi",
+  "method": "Direct execution from the PLC",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "CR800-R",
+   "CR860-R"
+  ],
+  "outside_controllers": [
+   "mitsubishi-r08cpu"
+  ],
+  "requirements": "The robot CPU module R16RTCPU on the PLC rack",
+  "source_url": "https://eu-assets.contentstack.com/v3/assets/blt5412ff9af9aef77f/blt5022be0ded6691fa/6ad08f83e4c11a66ceadef3f/MELFA_Family_203684-Q_9.10.26_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: the brochure shows a programmable controller with a robot CPU, but does not mark which robot controllers the function covers. The CR800-R and CR860-R are the types that use the R16RTCPU."
+ },
+ {
+  "id": "mitsubishi-iqf-fb",
+  "brand": "mitsubishi",
+  "method": "MELFA function block library for iQ-F",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "CR800-D"
+  ],
+  "outside_controllers": [
+   "mitsubishi-fx5u"
+  ],
+  "requirements": "An FX5S, FX5UJ, FX5U or FX5UC CPU and an Ethernet connection",
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/manual/plcf/sh082672eng/sh082672enga.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The manual names the CR800-D controller and the FR and CR series, so ask about the CR800-CVD and CR800-CHD."
+ },
+ {
+  "id": "abb-br-machine-centric",
+  "brand": "abb",
+  "method": "Machine-Centric Robotics (B&R)",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "br-x20cp3686x"
+  ],
+  "requirements": "The ABB arm bought through B&R, with B&R drives",
+  "source_url": "https://www.br-automation.com/en-us/products/robotics/machine-centric-robotics/",
+  "more_sources": [
+   "https://www.br-automation.com/en-in/about-us/press-room/abb-and-br-launch-first-fully-integrated-machine-centric-robotics-solution-26-11-2019/"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: B&R names articulated, SCARA, delta and palletiser robots from ABB, but no models and no B&R controller. The launch was in 2019, so ask which current arms it covers."
  }
 ]

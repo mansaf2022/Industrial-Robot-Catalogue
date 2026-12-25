@@ -180,12 +180,13 @@ const KINDS = { plc: "PLC", cnc: "CNC", "pc-based": "PC-based controller", softw
 function controllersPage(ctx) {
   const { meta, base, image, robots, brandMap, controllers, outside, links } = ctx;
   const title = `Robot controllers and PLCs: ports, networks and compatible robots | ${SITE}`;
-  const desc = clip(`PLCs and controllers from Siemens, Rockwell Automation, Beckhoff and CODESYS, with ports and networks, and the industrial robots they can work with. Every link has a source.`, 158);
+  const desc = clip(`PLCs and controllers from Siemens, Rockwell Automation, Beckhoff, CODESYS, Mitsubishi and B&R, with ports and networks, and the industrial robots they can work with. Every link has a source.`, 158);
   const byName = (a, b) => a.name.localeCompare(b.name);
   const kv = (rows) => `<dl class="kv">${rows.filter(([, v]) => v).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   const temp = (c) => (c.temp_min_c != null && c.temp_max_c != null ? `${c.temp_min_c} to ${c.temp_max_c} °C` : "");
   const notStated = (o) => [!o.ports && "ports", !o.networks && "networks", !o.supply && "supply", o.temp_min_c == null && "temperature", !o.lifecycle && "lifecycle status"].filter(Boolean).join(", ");
   const scope = (l) => {
+    if (l.robots_not_stated) return "robots not stated";
     const n = robots.filter((r) => linkScope(l, r) === "in").length;
     const by = [l.controllers && `controller ${l.controllers.join(", ")}`, l.families && `family ${l.families.join(", ")}`, l.excluded_families && `not ${l.excluded_families.join(", ")}`].filter(Boolean).join("; ");
     return `${n} robot${n === 1 ? "" : "s"}${by ? ` (${by})` : ""}`;
@@ -201,7 +202,7 @@ function controllersPage(ctx) {
   const linkCards = linkBrands.map((b) => `<div id="links-${b.id}"><h3 class="brand-h" style="${brandStyle(b)}"><i></i>${esc(b.name)}</h3>
     ${links.filter((l) => l.brand === b.id).map((l) => `<details class="ctl-link"><summary><strong>${esc(l.method)}</strong>${verifyTag(l)} <span class="muted small">${esc([...new Set((l.outside_controllers || []).map((id) => outside.find((o) => o.id === id).maker))].join(", ") || "Built in")} · ${esc(scope(l))}</span></summary>
       ${kv([["How", ROUTES[l.route].title], ...linkFacts(l, outside, l.controllers)])}
-      <p class="ctl-brands">Robots: ${robots.filter((r) => linkScope(l, r) === "in").map((r) => `<a href="robot/${r.id}.html">${esc(r.model)}</a>`).join(", ")}</p>
+      <p class="ctl-brands">${l.robots_not_stated ? "The source doesn't say which robots this covers. Ask the maker." : `Robots: ${robots.filter((r) => linkScope(l, r) === "in").map((r) => `<a href="robot/${r.id}.html">${esc(r.model)}</a>`).join(", ")}`}</p>
       ${l.excluded_note ? `<p class="note">${esc(l.excluded_note)}</p>` : ""}
       <p class="note">${sources(l)}</p></details>`).join("")}</div>`).join("");
   const own = [...new Set(controllers.map((c) => c.brand))].map((id) => brandMap.get(id)).sort(byName).map((b) => {
@@ -215,7 +216,7 @@ function controllersPage(ctx) {
       }).join("")}</details>`;
   }).join("");
   const body = `<main id="main" class="page about controllers" tabindex="-1">
-  <div class="page-head"><h1>Controllers and PLCs</h1><p class="muted">Controllers from other makers, the robots they can work with, and the robot makers' own controllers.</p></div>
+  <div class="page-head"><h1>Controllers and PLCs</h1><p class="muted">PLCs and controllers sold separately, the robots they can work with, and the robot makers' own controllers.</p></div>
   <section class="card"><h2 class="h3">How to read this page</h2>
     <dl class="kv">${Object.values(ROUTES).map((r) => `<dt>${esc(r.title)}</dt><dd>${esc(r.text)}</dd>`).join("")}</dl>
     <p>This is a first list. A robot or controller that isn't here is <strong>not ruled out</strong>: ask the maker. Networks include options that cost extra. Lifecycle status is from the date checked, so look again before you order. Most robot makers name a PLC maker or family, not a model. The models here are examples: confirm the exact one.</p>

@@ -129,6 +129,11 @@ test("a control link with an unknown name, no robots or a wrong route fails", ()
   assert.ok(linkErrors(link({ excluded_families: ["F"], excluded_note: "no" }), ctx).some((e) => e.includes("no robot")));
   assert.ok(linkErrors(link({ maker_controller_stays: false }), ctx).length);
   assert.ok(linkErrors(link({ route: "built-in" }), ctx).length);
+  const { controllers, ...open } = link({ robots_not_stated: true, verify: true, notes: "why" });
+  assert.deepEqual(linkErrors(open, ctx), []);
+  assert.ok(linkErrors({ ...open, verify: false }, ctx).length);
+  assert.equal(linkScope(open, bot()), "ask");
+  assert.match(controlCard(bot(), [open], outside), /None recorded yet[\s\S]*Ask about: M/);
 });
 
 test("the robot page says when the maker's controller is still needed, and never reads no link as impossible", () => {

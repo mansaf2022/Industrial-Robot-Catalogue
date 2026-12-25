@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "outside-controllers.schema.json",
   "title": "Outside controller record",
-  "description": "One row of data/outside-controllers.csv: a PLC, CNC or motion controller that is not made by a robot maker in this catalogue. No prices.",
+  "description": "One row of data/outside-controllers.csv: a PLC, CNC or motion controller that is sold separately from the robots. No prices.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "maker", "name", "kind", "source_url", "checked", "verify"],
