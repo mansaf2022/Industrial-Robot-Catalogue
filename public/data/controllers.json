@@ -184,8 +184,8 @@
   "temp_max_c": 40,
   "source_url": "https://epson.com/For-Work/Robots/Controllers/RC700D-Controller/p/RRC700DCONT",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "Networks need an option board. Epson's catalogue also lists PROFINET and EtherCAT boards, but not clearly for this controller."
+  "verify": true,
+  "notes": "Networks need an option board. Epson's catalogue also lists PROFINET and EtherCAT boards, but not clearly for this controller. Epson's GX page now names a newer RC700E controller with safety-rated speed and position monitoring; ask Epson which one is supplied."
  },
  {
   "brand": "epson",
@@ -255,6 +255,11 @@
    "ethernet-ip",
    "profinet"
   ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
+  ],
   "safety_standards": [
    "ISO 13849-1",
    "ISO 10218-1"
@@ -271,6 +276,6 @@
   "source_url": "https://www.universal-robots.com/media/1809365/05_2021_e-series_brochure_english_web_rgb_din-a4.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "Networks, I/O, supply and standards are from the 2021 e-Series brochure. Size, mass (12 kg) and IP44 match today's CB5 page, but the page does not repeat the rest."
+  "notes": "Networks, I/O, supply and standards are from the 2021 e-Series brochure. Size, mass (12 kg) and IP44 match today's CB5 page, but the page does not repeat the rest. Safety functions are from the UR20 manual (PL d, Cat. 3): joint and tool speed limits, safety planes, safety inputs and outputs."
  }
 ]

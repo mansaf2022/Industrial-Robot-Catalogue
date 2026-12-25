@@ -607,10 +607,19 @@
   "controller": [
    "RC700A"
   ],
+  "industries": [
+   "automotive",
+   "medical",
+   "pharma",
+   "electronics",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -661,10 +670,19 @@
   "controller": [
    "RC700A"
   ],
+  "industries": [
+   "automotive",
+   "medical",
+   "pharma",
+   "electronics",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -715,10 +733,19 @@
   "controller": [
    "RC700A"
   ],
+  "industries": [
+   "automotive",
+   "medical",
+   "pharma",
+   "electronics",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -777,10 +804,27 @@
   ],
   "cycle_s": 0.33,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly",
+   "pick-place",
+   "dispensing",
+   "packing"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -793,7 +837,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -839,10 +883,27 @@
   ],
   "cycle_s": 0.36,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly",
+   "pick-place",
+   "dispensing",
+   "packing"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -855,7 +916,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -901,10 +962,27 @@
   ],
   "cycle_s": 0.38,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly",
+   "pick-place",
+   "dispensing",
+   "packing"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -917,7 +995,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 27-29.5 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -963,10 +1041,26 @@
   ],
   "cycle_s": 0.34,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "pick-place",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -1025,10 +1119,26 @@
   ],
   "cycle_s": 0.37,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "pick-place",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -1371,7 +1481,8 @@
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
   "options": [
    "force-sensing",
@@ -1385,7 +1496,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "devicenet",
@@ -1430,7 +1541,8 @@
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
   "options": [
    "force-sensing",
@@ -1444,7 +1556,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "devicenet",
@@ -1489,7 +1601,8 @@
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg, tabletop model in boost mode",
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
   "options": [
    "force-sensing",
@@ -1503,7 +1616,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 33-37 kg. IP65 is the protected version. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "devicenet",
@@ -2188,10 +2301,19 @@
   ],
   "cycle_s": 0.34,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -2404,6 +2526,8 @@
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
   "uses": [
    "machine-tending",
+   "pick-place",
+   "dispensing",
    "packing",
    "assembly"
   ],
@@ -7713,6 +7837,11 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "spot-welding",
+   "material-handling",
+   "palletising"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-900-330f-32b",
   "checked": "2026-12-23",
   "verify": false,
@@ -7776,9 +7905,19 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "screwdriving"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-280",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC names flow drill screwing and roller hemming.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -7787,11 +7926,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -7842,6 +7976,17 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling",
+   "palletising",
+   "spot-welding"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-280l",
   "checked": "2026-12-23",
   "verify": false,
@@ -7853,11 +7998,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -7906,6 +8046,17 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding",
+   "material-handling",
+   "palletising"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-330l",
   "checked": "2026-12-23",
   "verify": false,
@@ -7917,11 +8068,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -7972,6 +8118,17 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "assembly",
+   "material-handling",
+   "machine-tending"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "variants": [
    "M-900iB/360E"
   ],
@@ -7986,11 +8143,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -8039,9 +8191,15 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling",
+   "palletising",
+   "spot-welding"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-400l",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC also names press transfer.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8103,12 +8261,24 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "machine-tending",
+   "finishing",
+   "machining"
+  ],
+  "industries": [
+   "metal",
+   "automotive",
+   "plastics",
+   "aerospace"
+  ],
   "variants": [
    "M-900iB/700E"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-900ib-700",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC also names foundries as customers, but no foundry version.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8168,6 +8338,9 @@
   ],
   "controller": [
    "R-50iA"
+  ],
+  "uses": [
+   "material-handling"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-950-500f-28a",
   "checked": "2026-12-23",
@@ -8229,9 +8402,13 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/m-950ia-500",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC also shows friction stir welding.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8297,9 +8474,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-40ia",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8359,9 +8543,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-50ib-10l",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8422,9 +8613,19 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "painting"
+  ],
+  "industries": [
+   "automotive"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-55-15-21a",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "profinet",
    "ethernet-ip",
@@ -8484,9 +8685,13 @@
   "uses": [
    "painting"
   ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-250ib",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8546,9 +8751,21 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "painting",
+   "dispensing"
+  ],
+  "industries": [
+   "aerospace"
+  ],
+  "environments": [
+   "washdown",
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-350ia-45",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC names wash-down operations as a job for this robot. Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8606,9 +8823,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-700ib-15",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8666,10 +8890,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/p-1000ia",
   "checked": "2026-12-23",
   "verify": true,
-  "notes": "FANUC's overview gives 15 kg and 2848 mm.",
+  "notes": "FANUC's overview gives 15 kg and 2848 mm. Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8730,9 +8960,18 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "painting",
+   "assembly",
+   "material-handling"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/paint-mate-200ia-5l",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC names hazardous environments, without a rating on this page. Explosion protection: FANUC states Zone 1 use (protection level Gb) for its paint robots as a range (https://www.fanuc.co.jp/en/product/robot/f_r_paint.html). Confirm it for this model and country.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8795,9 +9034,20 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling",
+   "palletising"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-80f",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC also says welding, without the type.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8806,11 +9056,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -8854,9 +9099,20 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling",
+   "palletising"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-80h",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC also says welding, without the type.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -8865,11 +9121,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -8919,6 +9170,15 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-100f",
   "checked": "2026-12-23",
   "verify": false,
@@ -8930,11 +9190,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -8984,6 +9239,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling",
+   "spot-welding"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-120f-7b",
   "checked": "2026-12-23",
   "verify": false,
@@ -8996,11 +9261,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9050,6 +9310,18 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding",
+   "palletising",
+   "machine-tending",
+   "material-handling"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-1000ia-130f",
   "checked": "2026-12-23",
   "verify": false,
@@ -9061,11 +9333,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9106,6 +9373,13 @@
   ],
   "controller": [
    "R-50iA"
+  ],
+  "uses": [
+   "palletising",
+   "material-handling"
+  ],
+  "industries": [
+   "logistics"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-120r-39e",
   "checked": "2026-12-23",
@@ -9161,6 +9435,17 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "spot-welding",
+   "material-handling",
+   "assembly"
+  ],
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-125f-31e",
   "checked": "2026-12-23",
   "verify": false,
@@ -9171,11 +9456,6 @@
    "devicenet",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "conveyor-tracking",
-   "extra-axes"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9214,6 +9494,20 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "spot-welding",
+   "machine-tending",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive"
+  ],
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-180f-27e",
   "checked": "2026-12-23",
   "verify": false,
@@ -9224,11 +9518,6 @@
    "devicenet",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "conveyor-tracking",
-   "extra-axes"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9267,6 +9556,13 @@
   ],
   "controller": [
    "R-50iA"
+  ],
+  "uses": [
+   "spot-welding",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-210f-31e",
   "checked": "2026-12-23",
@@ -9384,10 +9680,19 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "material-handling"
+  ],
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-225f-27e",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "Payload is scalable up to 240 kg; the J4 and J5 moments are then 1400 N·m.",
+  "notes": "Payload is scalable up to 240 kg; the J4 and J5 moments are then 1400 N·m. FANUC also says welding, without the type.",
   "networks": [
    "profinet",
    "ethernet-ip",
@@ -9395,11 +9700,6 @@
    "devicenet",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "conveyor-tracking",
-   "extra-axes"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9439,6 +9739,16 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "material-handling",
+   "spot-welding"
+  ],
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-270r-31e",
   "checked": "2026-12-23",
   "verify": false,
@@ -9449,11 +9759,6 @@
    "devicenet",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "conveyor-tracking",
-   "extra-axes"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9493,6 +9798,17 @@
   "controller": [
    "R-50iA"
   ],
+  "uses": [
+   "material-handling",
+   "assembly",
+   "spot-welding"
+  ],
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000-300f-27e",
   "checked": "2026-12-23",
   "verify": false,
@@ -9503,11 +9819,6 @@
    "devicenet",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "conveyor-tracking",
-   "extra-axes"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9554,9 +9865,22 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling"
+  ],
+  "industries": [
+   "automotive"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-100p",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC names press-to-press transfer.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -9565,11 +9889,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9617,10 +9936,22 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling"
+  ],
+  "industries": [
+   "automotive"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-100ph",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "FANUC's product page gives 1470 kg robot mass; its overview gives 1495.",
+  "notes": "FANUC's product page gives 1470 kg robot mass; its overview gives 1495. FANUC names press-to-press transfer.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -9629,11 +9960,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9682,6 +10008,19 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "assembly",
+   "material-handling",
+   "finishing",
+   "dispensing",
+   "spot-welding"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-125l",
   "checked": "2026-12-23",
   "verify": false,
@@ -9693,11 +10032,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9746,6 +10080,19 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling",
+   "spot-welding"
+  ],
+  "industries": [
+   "automotive"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-165f",
   "checked": "2026-12-23",
   "verify": false,
@@ -9757,11 +10104,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9810,6 +10152,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "machine-tending",
+   "spot-welding"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-165r",
   "checked": "2026-12-23",
   "verify": false,
@@ -9821,11 +10173,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -9875,9 +10222,20 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "machining",
+   "assembly"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-190s",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC names drilling.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -9886,11 +10244,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10015,6 +10368,18 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding"
+  ],
+  "industries": [
+   "automotive"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-210l",
   "checked": "2026-12-23",
   "verify": false,
@@ -10026,11 +10391,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10079,6 +10439,15 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-210r",
   "checked": "2026-12-23",
   "verify": false,
@@ -10090,11 +10459,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10142,9 +10506,19 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "environments": [
+   "washdown"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-210we",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "FANUC's target job is high-pressure washing.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -10153,11 +10527,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10207,6 +10576,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding",
+   "palletising"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-270f",
   "checked": "2026-12-23",
   "verify": true,
@@ -10219,11 +10598,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10272,6 +10646,12 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000ic-270r",
   "checked": "2026-12-23",
   "verify": false,
@@ -10283,11 +10663,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10335,6 +10710,15 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000id-100fh",
   "checked": "2026-12-23",
   "verify": false,
@@ -10346,11 +10730,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10398,6 +10777,16 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "spot-welding",
+   "material-handling"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000id-165fh",
   "checked": "2026-12-23",
   "verify": false,
@@ -10409,11 +10798,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10461,6 +10845,15 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling"
+  ],
+  "options": [
+   "extra-axes",
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/r-2000id-210fh",
   "checked": "2026-12-23",
   "verify": false,
@@ -10472,11 +10865,6 @@
    "profibus",
    "cc-link",
    "cc-link-ie"
-  ],
-  "options": [
-   "vision",
-   "force-sensing",
-   "conveyor-tracking"
   ],
   "safety_functions": [
    "safe-speed",
@@ -10517,12 +10905,22 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "assembly",
+   "pick-place",
+   "inspection",
+   "packing"
+  ],
+  "environments": [
+   "food-grade"
+  ],
   "variants": [
    "SR-3iA/C Food Grade"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/sr-3ia",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Food grade is a separate version.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -10573,6 +10971,12 @@
   ],
   "controller": [
    "R-30iB Compact Plus"
+  ],
+  "uses": [
+   "assembly",
+   "pick-place",
+   "inspection",
+   "packing"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/sr-3ia-h",
   "checked": "2026-12-23",
@@ -10660,12 +11064,22 @@
   "controller": [
    "R-30iB Compact Plus"
   ],
+  "uses": [
+   "assembly",
+   "pick-place",
+   "inspection",
+   "packing"
+  ],
+  "environments": [
+   "food-grade"
+  ],
   "variants": [
    "SR-6iA/C Food Grade"
   ],
   "source_url": "https://www.fanucamerica.com/products/robot/sr-6ia",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Food grade is a separate version.",
   "options": [
    "vision",
    "force-sensing",
@@ -10743,6 +11157,13 @@
   "controller": [
    "R-30iB Plus"
   ],
+  "uses": [
+   "material-handling"
+  ],
+  "industries": [
+   "solar",
+   "electronics"
+  ],
   "source_url": "https://www.fanucamerica.com/products/robot/sr-9ia-r",
   "checked": "2026-12-23",
   "verify": false,
@@ -10801,6 +11222,14 @@
   "controller": [
    "R-30iB Compact Plus"
   ],
+  "uses": [
+   "assembly",
+   "packing"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
   "variants": [
    "SR-12iA Environmental Option",
    "SR-12iA/C Food Grade"
@@ -10808,6 +11237,7 @@
   "source_url": "https://www.fanucamerica.com/products/robot/sr-12ia",
   "checked": "2026-12-23",
   "verify": false,
+  "notes": "Food-grade and washdown are options.",
   "options": [
    "vision",
    "force-sensing",
@@ -10843,6 +11273,10 @@
   ],
   "controller": [
    "R-30iB Compact Plus"
+  ],
+  "uses": [
+   "assembly",
+   "packing"
   ],
   "variants": [
    "SR-20iA Environmental"
@@ -10916,7 +11350,9 @@
   ],
   "safety_functions": [
    "safe-io",
-   "safety-network"
+   "safety-network",
+   "safe-speed",
+   "safe-zone"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
@@ -10960,6 +11396,11 @@
    "modbus-tcp",
    "ethernet-ip",
    "profinet"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
   ],
   "safety_standards": [
    "ISO 13849-1",
@@ -11070,7 +11511,9 @@
   ],
   "safety_functions": [
    "safe-io",
-   "safety-network"
+   "safety-network",
+   "safe-speed",
+   "safe-zone"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
@@ -11113,6 +11556,11 @@
    "modbus-tcp",
    "ethernet-ip",
    "profinet"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
   ],
   "safety_standards": [
    "ISO 13849-1",
@@ -11329,6 +11777,11 @@
    "ethernet-ip",
    "profinet"
   ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
+  ],
   "safety_standards": [
    "ISO 13849-1",
    "ISO 10218-1"
@@ -11366,6 +11819,11 @@
    "ethernet-ip",
    "profinet"
   ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
+  ],
   "safety_standards": [
    "ISO 13849-1",
    "ISO 10218-1"
@@ -11401,6 +11859,11 @@
    "modbus-tcp",
    "ethernet-ip",
    "profinet"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
   ],
   "safety_standards": [
    "ISO 13849-1",
@@ -11454,13 +11917,18 @@
   "environments": [
    "cleanroom"
   ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing"
+  ],
   "variants": [
    "UR20 on CB5"
   ],
   "source_url": "https://www.universal-robots.com/manuals/EN/DataSheets/UR20-1750_techsheet_pdf_online/UR20-1750_techsheet_en.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The maximum payload applies under conditions given in the manual. Datasheet values are for the CB7 version. Cleanroom class is from the product page.",
+  "notes": "The maximum payload applies under conditions given in the manual. Datasheet values are for the CB7 version. Cleanroom class is from the product page. Reduced performance from 35 °C.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -11468,7 +11936,9 @@
   ],
   "safety_functions": [
    "safe-io",
-   "safety-network"
+   "safety-network",
+   "safe-speed",
+   "safe-zone"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
@@ -11534,7 +12004,9 @@
   ],
   "safety_functions": [
    "safe-io",
-   "safety-network"
+   "safety-network",
+   "safe-speed",
+   "safe-zone"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
