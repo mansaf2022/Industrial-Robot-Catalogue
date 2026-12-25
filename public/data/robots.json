@@ -5815,6 +5815,1092 @@
   ]
  },
  {
+  "id": "comau-aura-170-2-8",
+  "brand": "comau",
+  "family": "AURA",
+  "model": "AURA-170-2.8",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 2790,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "wrist_moment_nm": [
+   1010,
+   804,
+   412
+  ],
+  "mass_kg": 1615,
+  "mounting": [
+   "floor"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-myco-3-0-59",
+  "brand": "comau",
+  "family": "MyCo",
+  "model": "MyCo-3-0.59",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 590,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 18,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   200,
+   200
+  ],
+  "tcp_speed_mms": 2000,
+  "variants": [
+   "IP66"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP66 is an option."
+ },
+ {
+  "id": "comau-myco-3-5-0-95",
+  "brand": "comau",
+  "family": "MyCo",
+  "model": "MyCo-3.5-0.95",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3.5,
+  "reach_mm": 950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 26,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   200,
+   200
+  ],
+  "tcp_speed_mms": 3000,
+  "variants": [
+   "IP66"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP66 is an option."
+ },
+ {
+  "id": "comau-myco-5-0-80",
+  "brand": "comau",
+  "family": "MyCo",
+  "model": "MyCo-5-0.80",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   200,
+   200
+  ],
+  "tcp_speed_mms": 3000,
+  "variants": [
+   "IP66"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP66 is an option."
+ },
+ {
+  "id": "comau-myco-8-1-30",
+  "brand": "comau",
+  "family": "MyCo",
+  "model": "MyCo-8-1.30",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 45,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   100,
+   100,
+   150,
+   150,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 2500,
+  "variants": [
+   "IP66"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP66 is an option."
+ },
+ {
+  "id": "comau-myco-10-1-00",
+  "brand": "comau",
+  "family": "MyCo",
+  "model": "MyCo-10-1.00",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 43,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   100,
+   100,
+   150,
+   150,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 2000,
+  "variants": [
+   "IP66"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP66 is an option."
+ },
+ {
+  "id": "comau-myco-15-1-30",
+  "brand": "comau",
+  "family": "MyCo",
+  "model": "MyCo-15-1.30",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 60,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   80,
+   80,
+   120,
+   120,
+   150,
+   150
+  ],
+  "tcp_speed_mms": 2000,
+  "variants": [
+   "IP66"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP66 is an option."
+ },
+ {
+  "id": "comau-n-170-2-9-ceiling",
+  "brand": "comau",
+  "family": "N",
+  "model": "N-170-2.9 CEILING",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 2927,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 1277,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout was unclear for this series; confirm payload and reach."
+ },
+ {
+  "id": "comau-n-170-3-0",
+  "brand": "comau",
+  "family": "N",
+  "model": "N-170-3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 1277,
+  "mounting": [
+   "floor",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout was unclear for this series; confirm payload and reach."
+ },
+ {
+  "id": "comau-n-220-2-6-ceiling",
+  "brand": "comau",
+  "family": "N",
+  "model": "N-220-2.6 CEILING",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2670,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 1250,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout was unclear for this series; confirm payload and reach."
+ },
+ {
+  "id": "comau-n-220-2-7",
+  "brand": "comau",
+  "family": "N",
+  "model": "N-220-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2670,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 1250,
+  "mounting": [
+   "floor",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout was unclear for this series; confirm payload and reach."
+ },
+ {
+  "id": "comau-nj-16-3-1",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-16-3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 3108,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 680,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-40-2-5",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-40-2.5",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 40,
+  "reach_mm": 2503,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 655,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-60-2-2",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-60-2.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 2258,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 645,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-100-3-2-press",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-100-3.2 PRESS",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3209,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.17,
+  "mass_kg": 1250,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP44"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "uses": [
+   "material-handling"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Made for tending presses, by its name."
+ },
+ {
+  "id": "comau-nj-110-3-0",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-110-3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 110,
+  "reach_mm": 2980,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 1070,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-130-2-0",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-130-2.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 2050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 740,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-130-2-6",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-130-2.6",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 2616,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 1050,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-130-3-7-sh-press",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-130-3.7 SH PRESS",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 3741,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.2,
+  "mass_kg": 1520,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP44"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "uses": [
+   "material-handling"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Made for tending presses, by its name."
+ },
+ {
+  "id": "comau-nj-165-3-0",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-165-3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 165,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "mass_kg": 1240,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-165-3-4-sh",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-165-3.4 SH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 165,
+  "reach_mm": 3450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 1430,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-210-3-1-sh",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-210-3.1 SH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3151,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 1415,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-220-2-7",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-220-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2701,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 1220,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-290-3-0",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-290-3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 290,
+  "reach_mm": 2997,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2150,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-370-2-7",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-370-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 370,
+  "reach_mm": 2703,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2100,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-370-3-0",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-370-3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 370,
+  "reach_mm": 2997,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2450,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-420-3-0",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-420-3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 420,
+  "reach_mm": 2997,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2450,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-450-2-7",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-450-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 450,
+  "reach_mm": 2703,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2400,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-500-2-7",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-500-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2703,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2400,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj-650-2-7",
+  "brand": "comau",
+  "family": "NJ",
+  "model": "NJ-650-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 650,
+  "reach_mm": 2703,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2450,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj4-110-2-2",
+  "brand": "comau",
+  "family": "NJ4",
+  "model": "NJ4-110-2.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 110,
+  "reach_mm": 2210,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 685,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj4-165-3-4-sh",
+  "brand": "comau",
+  "family": "NJ4",
+  "model": "NJ4-165-3.4 SH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 165,
+  "reach_mm": 3377,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 1430,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj4-210-3-1-sh",
+  "brand": "comau",
+  "family": "NJ4",
+  "model": "NJ4-210-3.1 SH",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3188,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 1460,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-nj4-270-2-7",
+  "brand": "comau",
+  "family": "NJ4",
+  "model": "NJ4-270-2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 2703,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 1975,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-pal-180-3-1",
+  "brand": "comau",
+  "family": "PAL",
+  "model": "PAL-180-3.1",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 180,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 1213,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-pal-260-3-1",
+  "brand": "comau",
+  "family": "PAL",
+  "model": "PAL-260-3.1",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 260,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 1213,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "joint_speed_dps": [
+   120,
+   90,
+   110,
+   260
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-pal-470-3-1",
+  "brand": "comau",
+  "family": "PAL",
+  "model": "PAL-470-3.1",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 470,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 2310,
+  "mounting": [
+   "floor",
+   "rack"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
   "id": "comau-racer-3-0-63",
   "brand": "comau",
   "family": "Racer",
@@ -5827,10 +6913,89 @@
   "reach_mm": 630,
   "reach_basis": "not-stated",
   "repeat_mm": 0.02,
-  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "mass_kg": 30,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "R1C-6"
+  ],
+  "joint_speed_dps": [
+   430,
+   450,
+   500,
+   600,
+   600,
+   900
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "The page gives no mass or protection class."
+  "verify": false
+ },
+ {
+  "id": "comau-racer-5-cobot",
+  "brand": "comau",
+  "family": "Racer",
+  "model": "Racer-5 Cobot",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 809,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 34,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "R1C-6"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-racer-5-se",
+  "brand": "comau",
+  "family": "Racer",
+  "model": "Racer-5 SE",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 809,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 35,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 6,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "For sensitive environments. The catalogue gives ranges for two versions: reach 630 to 809 mm and mass 33 to 35 kg; the larger values are stored."
  },
  {
   "id": "comau-racer-5-0-63",
@@ -5845,10 +7010,29 @@
   "reach_mm": 630,
   "reach_basis": "not-stated",
   "repeat_mm": 0.03,
-  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "mass_kg": 30,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "R1C-6"
+  ],
+  "joint_speed_dps": [
+   400,
+   360,
+   400,
+   500,
+   500,
+   800
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "The page gives no mass or protection class."
+  "verify": false
  },
  {
   "id": "comau-racer-5-0-80",
@@ -5863,10 +7047,29 @@
   "reach_mm": 809,
   "reach_basis": "not-stated",
   "repeat_mm": 0.03,
-  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "mass_kg": 32,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "R1C-6"
+  ],
+  "joint_speed_dps": [
+   360,
+   300,
+   330,
+   500,
+   500,
+   800
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "The page gives no mass or protection class."
+  "verify": false
  },
  {
   "id": "comau-racer-7-1-4",
@@ -5880,11 +7083,246 @@
   "payload_max_kg": 7,
   "reach_mm": 1436,
   "reach_basis": "not-stated",
-  "repeat_mm": 0.05,
-  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "repeat_mm": 0.03,
+  "mass_kg": 180,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   220,
+   250,
+   300,
+   600,
+   600,
+   650
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "The page gives no mass or protection class."
+  "verify": true,
+  "notes": "Repeatability is 0.03 mm in the catalogue and 0.05 mm on the web page."
+ },
+ {
+  "id": "comau-rebel-s6-0-45",
+  "brand": "comau",
+  "family": "REBEL-S",
+  "model": "REBEL-S6-0.45",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20,
+  "mounting": [
+   "floor",
+   "wall"
+  ],
+  "ip_body": [
+   "IP10",
+   "IP54"
+  ],
+  "controller": [
+   "R1C-4"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue does not state the number of axes; four is usual for a SCARA. IP54 is an option."
+ },
+ {
+  "id": "comau-rebel-s6-0-60",
+  "brand": "comau",
+  "family": "REBEL-S",
+  "model": "REBEL-S6-0.60",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20,
+  "mounting": [
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP10",
+   "IP54"
+  ],
+  "controller": [
+   "R1C-4"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue does not state the number of axes; four is usual for a SCARA. IP54 is an option."
+ },
+ {
+  "id": "comau-rebel-s6-0-60c",
+  "brand": "comau",
+  "family": "REBEL-S",
+  "model": "REBEL-S6-0.60C",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20,
+  "ip_body": [
+   "IP10",
+   "IP54"
+  ],
+  "controller": [
+   "R1C-4"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue does not state the number of axes; four is usual for a SCARA. IP54 is an option."
+ },
+ {
+  "id": "comau-rebel-s6-0-75",
+  "brand": "comau",
+  "family": "REBEL-S",
+  "model": "REBEL-S6-0.75",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 750,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP10",
+   "IP54"
+  ],
+  "controller": [
+   "R1C-4"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue does not state the number of axes; four is usual for a SCARA. IP54 is an option."
+ },
+ {
+  "id": "comau-rebel-s6-0-75c",
+  "brand": "comau",
+  "family": "REBEL-S",
+  "model": "REBEL-S6-0.75C",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 750,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20,
+  "ip_body": [
+   "IP10",
+   "IP54"
+  ],
+  "controller": [
+   "R1C-4"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue does not state the number of axes; four is usual for a SCARA. IP54 is an option."
+ },
+ {
+  "id": "comau-s-13",
+  "brand": "comau",
+  "family": "S",
+  "model": "S-13",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 13,
+  "reach_mm": 1960,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 270,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP68"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "comau-s-18",
+  "brand": "comau",
+  "family": "S",
+  "model": "S-18",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 18,
+  "reach_mm": 1730,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 265,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP68"
+  ],
+  "source_url": "https://www.comau.com/wp-content/uploads/2025/07/Comau_Robotics_CompactCatalogue2025_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false
  },
  {
   "id": "delta-drs30l3",
@@ -45842,6 +47280,300 @@
   "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
  },
  {
+  "id": "siasun-sa4a-4-0-40",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA4A-4/0.40",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa7a-7-0-50",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA7A-7/0.50",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 7,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa7a-7-0-60",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA7A-7/0.60",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 7,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "ip_body": [
+   "IP20"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly",
+   "dispensing"
+  ],
+  "industries": [
+   "electronics",
+   "solar",
+   "automotive"
+  ],
+  "source_url": "https://en.siasun.com/sa7a-7-0-60.html",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "siasun-sa7a-7-0-70",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA7A-7/0.70",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 7,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa10a-10-0-60",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA10A-10/0.60",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa10a-10-0-70",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA10A-10/0.70",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa10a-10-0-80",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA10A-10/0.80",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa20a-20-0-80",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA20A-20/0.80",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sa20a-20-1-00",
+  "brand": "siasun",
+  "family": "SA",
+  "model": "SA20A-20/1.00",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; type and axes are taken from the SA7A-7/0.60 page."
+ },
+ {
+  "id": "siasun-sn4a-4-0-58",
+  "brand": "siasun",
+  "family": "SN",
+  "model": "SN4A-4/0.58",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 580,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sn7b-7-0-90",
+  "brand": "siasun",
+  "family": "SN",
+  "model": "SN7B-7/0.90",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 906,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "ip_wrist": [
+   "IP67"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly",
+   "machine-tending"
+  ],
+  "source_url": "https://en.siasun.com/sn7b-7-0-90.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page also names welding."
+ },
+ {
+  "id": "siasun-sn10a-10-1-15",
+  "brand": "siasun",
+  "family": "SN",
+  "model": "SN10A-10/1.15",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1152,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sn10a-12-0-90",
+  "brand": "siasun",
+  "family": "SN",
+  "model": "SN10A-12/0.90",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 907,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr12a-12-1-46",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR12A-12/1.46",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1465,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr25a-12-2-01",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR25A-12/2.01",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2010,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr25a-25-1-80",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR25A-25/1.80",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1803,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
   "id": "siasun-sr25a-35-1-80",
   "brand": "siasun",
   "family": "SR",
@@ -45867,6 +47599,221 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "The page also names welding and cutting."
+ },
+ {
+  "id": "siasun-sr50a-50-2-15",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR50A-50/2.15",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2158,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr50a-70-2-15",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR50A-70/2.15",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2158,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr210a-210-2-65",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR210A-210/2.65",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2658,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "ip_wrist": [
+   "IP67"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly",
+   "dispensing",
+   "screwdriving",
+   "machine-tending",
+   "spot-welding"
+  ],
+  "source_url": "https://en.siasun.com/sr210a-210-2-65.html",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "siasun-sr210a-210-3-05-dw",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR210A-210/3.05-DW",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3053,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr220a-125-3-10",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR220A-125/3.10",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 125,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr220a-220-2-66",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR220A-220/2.66",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2600,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr270a-220-3-21",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR270A-220/3.21",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 3218,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr270a-270-2-70",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR270A-270/2.70",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr360a-280-3-20",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR360A-280/3.20",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr360a-360-2-83",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR360A-360/2.83",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 2830,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr500a-360-2-83",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR500A-360/2.83",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 2833,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "siasun-sr500a-500-2-52",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR500A-500/2.52",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2525,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/industrial-robot.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
  },
  {
   "id": "staubli-ts2-40",
