@@ -14,9 +14,10 @@ export const ROUTES = {
   "built-in": { title: "A PLC inside the robot controller", text: "The PLC program runs in the robot maker's own controller." },
 };
 
-/** "in", "excluded" (the maker rules this family out) or null (the link says nothing about this robot). */
+/** "in", "ask" (the source doesn't say which robots), "excluded" (the maker rules this family out) or null (the link says nothing about this robot). */
 export function linkScope(link, robot) {
   if (link.brand !== robot.brand) return null;
+  if (link.robots_not_stated) return "ask";
   if (link.controllers && !link.controllers.some((n) => robot.controller?.includes(n))) return null;
   if (link.families && !link.families.includes(robot.family)) return null;
   if (link.robots && !link.robots.includes(robot.id)) return null;
@@ -56,10 +57,15 @@ export function controlCard(robot, links, outside, { up = "", h = "h3" } = {}) {
         ${kv(linkFacts(l, outside, l.controllers?.filter((n) => robot.controller?.includes(n)) ?? robot.controller))}
         <p class="note">${sources(l)}</p></div>`).join("")}</div>` : "";
   }).join("");
+  const ask = links.filter((l) => linkScope(l, robot) === "ask");
   const nets = robot.controller && robot.networks;
   return `<section class="card control-card"><${h} class="h3">Other controllers and PLCs</${h}>
     ${groups || `<p><strong>None recorded yet.</strong> That doesn't mean there is none. Ask the robot maker.</p>`}
     ${out.map((l) => `<p><strong>${esc(l.method)}:</strong> ${esc(l.excluded_note)} <span class="muted small">${sources(l)}</span></p>`).join("")}
+    ${ask.map((l) => `<div class="ctl-link"><strong>Ask about: ${esc(l.method)}</strong>${verifyTag(l)}
+      <p class="small">The source names the brand but not the robots, so this one may not be covered.</p>
+      ${kv([["How", ROUTES[l.route].title], ...linkFacts(l, outside)])}
+      <p class="note">${sources(l)}</p></div>`).join("")}
     ${nets ? `<p class="note">The robot's own controller offers ${esc(networkNames(nets))}, as standard or as an option. A PLC on the same network can normally start programs and exchange signals. That is not the same as the PLC controlling the moves.</p>` : ""}
     <p class="note">${groups ? "A link is recorded for a controller or a robot family. Confirm it for your exact robot and software version. " : ""}<a href="${up}controllers.html">All controllers and how to read this</a></p>
   </section>`;

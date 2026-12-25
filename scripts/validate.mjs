@@ -211,7 +211,10 @@ export function linkErrors(link, { brandIds, robots, outside }) {
   if (link.route === "built-in" ? link.outside_controllers : !link.outside_controllers) e.push("outside_controllers: needed for every route except built-in");
   if (link.route !== "drives" && link.maker_controller_stays === false) e.push(`route ${link.route} always needs the maker's controller`);
   if (link.excluded_families && !link.excluded_note) e.push("excluded_families needs excluded_note");
-  if (!mine.some((r) => linkScope(link, r) === "in")) e.push("no robot is in its scope");
+  if (link.robots_not_stated) {
+    if (link.controllers || link.families || link.robots || link.excluded_families) e.push("robots_not_stated can't be used with a scope");
+    if (!link.verify) e.push("robots_not_stated needs verify=true");
+  } else if (!mine.some((r) => linkScope(link, r) === "in")) e.push("no robot is in its scope");
   return e;
 }
 
