@@ -1253,16 +1253,16 @@
   ],
   "io_in": 24,
   "io_out": 24,
-  "supply": "AC 100-240 V or DC 30-60 V",
+  "supply": "AC 100-240 V, or DC 30-60 V (CC262) and DC 40-60 V (CC263)",
   "cabinets": [
    "CC262: 345 x 345 x 145",
    "CC263: 400 x 400 x 175"
   ],
   "ip": "IP20",
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "24 inputs and 24 outputs are confirmed by the brochure for the CC262; the supply line there was unclear. IP54 is an option. The smaller CC262 also has a DC version. Also 2 analogue inputs and 2 analogue outputs."
+  "verify": false,
+  "notes": "CC262 is for the 3-16 kg robots and CC263 for the 20-30 kg robots. IP54 is an option. Also 2 analogue inputs and 2 analogue outputs."
  },
  {
   "brand": "dobot",

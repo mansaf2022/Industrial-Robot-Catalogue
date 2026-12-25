@@ -12177,6 +12177,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   180,
+   180,
+   223,
+   223,
+   223,
+   223
+  ],
   "tcp_speed_mms": 3000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12196,7 +12204,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12232,6 +12240,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   223,
+   223,
+   223
+  ],
   "tcp_speed_mms": 4000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12251,7 +12267,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12287,6 +12303,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
   "tcp_speed_mms": 5000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12306,10 +12330,10 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Repeatability differs between the series page (0.02 mm) and the June 2026 brochure (0.05 mm); the larger value is shown.",
+  "notes": "Uses and industries are stated for the series, welding included. Repeatability is from the June 2026 brochure; the series page prints 0.02 mm, as if CR7A and CR6AL were swapped there.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12328,7 +12352,7 @@
   "payload_max_kg": 7,
   "reach_mm": 800,
   "reach_basis": "not-stated",
-  "repeat_mm": 0.05,
+  "repeat_mm": 0.02,
   "mass_kg": 24.5,
   "mounting": [
    "floor",
@@ -12341,6 +12365,14 @@
   ],
   "controller": [
    "Dobot CRA controller"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   223,
+   223,
+   223
   ],
   "tcp_speed_mms": 4000,
   "safety": "PL d Category 3, more than 20 safety functions",
@@ -12361,10 +12393,10 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Repeatability differs between the series page (0.05 mm) and the June 2026 brochure (0.02 mm); the larger value is shown.",
+  "notes": "Uses and industries are stated for the series, welding included. Repeatability is from the June 2026 brochure; the series page prints 0.05 mm, as if CR7A and CR6AL were swapped there.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12397,6 +12429,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
   "tcp_speed_mms": 5000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12416,7 +12456,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12452,6 +12492,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
   "tcp_speed_mms": 5000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12471,7 +12519,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12507,6 +12555,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
   "tcp_speed_mms": 4000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12526,7 +12582,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12562,6 +12618,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   110,
+   110,
+   110,
+   180,
+   180,
+   180
+  ],
   "tcp_speed_mms": 4000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12581,7 +12645,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12644,7 +12708,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
   "notes": "Uses and industries are stated for the series, welding included. The brochure allows 25 kg for palletising. The CR20A page gives 2 m/s and upright mounting only, but the series page and brochure give 5.5 m/s; confirm both.",
@@ -12680,6 +12744,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   180,
+   180,
+   180
+  ],
   "tcp_speed_mms": 4000,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12699,7 +12771,7 @@
    "ISO 10218-1",
    "ISO/TS 15066"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
@@ -12726,7 +12798,15 @@
   "ip_body": [
    "IP68"
   ],
-  "tcp_speed_mms": 2000,
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   223,
+   223,
+   223
+  ],
+  "tcp_speed_mms": 4000,
   "uses": [
    "machine-tending",
    "dispensing",
@@ -12734,10 +12814,10 @@
   ],
   "temp_min_c": 0,
   "temp_max_c": 50,
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-ip68-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The speed is the series maximum. Repeatability, mass and temperature are from the June 2026 brochure. Six axes are taken from the CRA series."
+  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The series page gives a maximum speed of 2 m/s; the value shown is from the June 2026 brochure."
  },
  {
   "id": "dobot-cr10ap",
@@ -12756,7 +12836,15 @@
   "ip_body": [
    "IP68"
   ],
-  "tcp_speed_mms": 2000,
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
+  "tcp_speed_mms": 5000,
   "uses": [
    "machine-tending",
    "dispensing",
@@ -12764,10 +12852,10 @@
   ],
   "temp_min_c": 0,
   "temp_max_c": 50,
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-ip68-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The speed is the series maximum. Repeatability, mass and temperature are from the June 2026 brochure. Six axes are taken from the CRA series."
+  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The series page gives a maximum speed of 2 m/s; the value shown is from the June 2026 brochure."
  },
  {
   "id": "dobot-cr20ap",
@@ -12786,7 +12874,15 @@
   "ip_body": [
    "IP68"
   ],
-  "tcp_speed_mms": 2000,
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   180,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 5500,
   "uses": [
    "machine-tending",
    "dispensing",
@@ -12794,10 +12890,10 @@
   ],
   "temp_min_c": 0,
   "temp_max_c": 50,
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-ip68-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The speed is the series maximum. Repeatability, mass and temperature are from the June 2026 brochure. Six axes are taken from the CRA series."
+  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The series page gives a maximum speed of 2 m/s; the value shown is from the June 2026 brochure."
  },
  {
   "id": "dobot-cr5af",
@@ -12813,11 +12909,16 @@
   "reach_basis": "not-stated",
   "repeat_mm": 0.02,
   "mass_kg": 25.5,
-  "mounting": [
-   "floor"
-  ],
   "ip_body": [
    "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   223,
+   223,
+   223
   ],
   "temp_min_c": 0,
   "temp_max_c": 50,
@@ -12826,8 +12927,8 @@
   ],
   "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "CRA robot with a six-axis force sensor at the flange. Six axes are taken from the CRA series. \"Forward installation\" in the brochure is read as floor mounting."
+  "verify": false,
+  "notes": "CRA robot with a six-axis force sensor at the flange. The brochure gives the mounting only as \"Forward Installation\"."
  },
  {
   "id": "dobot-cr10af",
@@ -12843,11 +12944,16 @@
   "reach_basis": "not-stated",
   "repeat_mm": 0.03,
   "mass_kg": 40.5,
-  "mounting": [
-   "floor"
-  ],
   "ip_body": [
    "IP54"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
   ],
   "temp_min_c": 0,
   "temp_max_c": 50,
@@ -12856,8 +12962,8 @@
   ],
   "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "CRA robot with a six-axis force sensor at the flange. Six axes are taken from the CRA series. \"Forward installation\" in the brochure is read as floor mounting."
+  "verify": false,
+  "notes": "CRA robot with a six-axis force sensor at the flange. The brochure gives the mounting only as \"Forward Installation\"."
  },
  {
   "id": "dobot-cr20af",
@@ -12873,11 +12979,16 @@
   "reach_basis": "not-stated",
   "repeat_mm": 0.05,
   "mass_kg": 74,
-  "mounting": [
-   "floor"
-  ],
   "ip_body": [
    "IP54"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   180,
+   180,
+   180
   ],
   "temp_min_c": 0,
   "temp_max_c": 50,
@@ -12886,8 +12997,8 @@
   ],
   "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "CRA robot with a six-axis force sensor at the flange. Six axes are taken from the CRA series. \"Forward installation\" in the brochure is read as floor mounting."
+  "verify": false,
+  "notes": "CRA robot with a six-axis force sensor at the flange. The brochure gives the mounting only as \"Forward Installation\"."
  },
  {
   "id": "dobot-cr-30h",
@@ -13153,10 +13264,18 @@
   "payload_max_kg": 7,
   "reach_mm": 800,
   "reach_basis": "not-stated",
-  "repeat_mm": 0.05,
+  "repeat_mm": 0.02,
   "mass_kg": 24.5,
   "ip_body": [
    "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   223,
+   223,
+   223
   ],
   "safety": "Skin that senses people before contact",
   "temp_min_c": 0,
@@ -13164,7 +13283,7 @@
   "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The brochure lists this as the SafeSkin version of the CR7A in the same table row; the values, mass included, are those of that robot. The series page gives 0.05 mm repeatability and the brochure 0.02; the larger value is shown."
+  "notes": "The brochure lists this as the SafeSkin version of the CR7A in the same table row; the values, mass included, are those of that robot. The series page prints 0.05 mm repeatability for the CR7A; the brochure value is shown."
  },
  {
   "id": "dobot-cr10as",
@@ -13229,12 +13348,20 @@
   "ip_body": [
    "IP54"
   ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
   "safety": "Skin that senses people before contact",
   "temp_min_c": 0,
   "temp_max_c": 50,
   "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
-  "verify": true,
+  "verify": false,
   "notes": "The brochure lists this as the SafeSkin version of the CR12A in the same table row; the values, mass included, are those of that robot."
  },
  {
@@ -13254,12 +13381,20 @@
   "ip_body": [
    "IP54"
   ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   223,
+   223,
+   223
+  ],
   "safety": "Skin that senses people before contact",
   "temp_min_c": 0,
   "temp_max_c": 50,
   "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
-  "verify": true,
+  "verify": false,
   "notes": "The brochure lists this as the SafeSkin version of the CR16A in the same table row; the values, mass included, are those of that robot."
  },
  {

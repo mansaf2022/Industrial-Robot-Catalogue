@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T14:56:12.956Z",
+ "built": "2026-12-25T14:57:52.332Z",
  "count": 1534,
  "brands": 48,
  "byCategory": {
@@ -9,7 +9,7 @@
   "scara": 281
  },
  "cobots": 282,
- "verifyCount": 572,
+ "verifyCount": 567,
  "columns": [
   "id",
   "brand",
