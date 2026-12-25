@@ -1152,5 +1152,209 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "1 additional axis. I/O boards are extra: up to 8/8 or 64/64 points. Safety circuit PL d Category 3."
+ },
+ {
+  "brand": "jaka",
+  "name": "JAKA StandardCab",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V",
+  "cabinets": [
+   "410 x 235 x 307"
+  ],
+  "ip": "IP44",
+  "source_url": "https://www.jaka.com/en/productDetails/JAKA_Zu30",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 18 kg. Values are from the Zu 30 page."
+ },
+ {
+  "brand": "jaka",
+  "name": "MiniCab",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "supply": "DC 30-60 V (20-60 V is also printed)",
+  "ip": "IP20",
+  "source_url": "https://machexhibition.com/wp-content/uploads/2026/03/Product-Catalogue_English-2026.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "180 x 128 x 47 mm; the order of the size figures is not stated. Networks are stated for all JAKA series."
+ },
+ {
+  "brand": "dobot",
+  "name": "Dobot CRA controller",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "io_in": 24,
+  "io_out": 24,
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page says 24 DI/DO; whether that is 24 of each is not clear."
+ },
+ {
+  "brand": "dobot",
+  "name": "Dobot Nova controller",
+  "networks": [
+   "modbus-tcp"
+  ],
+  "io_in": 8,
+  "io_out": 8,
+  "supply": "DC 30-60 V",
+  "cabinets": [
+   "200 x 120 x 55"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP20",
+  "source_url": "https://www.dobot-robots.com/products/nova-series/dobot-nova-series.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 1.3 kg. The order of the size figures is not stated."
+ },
+ {
+  "brand": "elite",
+  "name": "Elite CS controller",
+  "networks": [
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp",
+   "cc-link"
+  ],
+  "io_in": 24,
+  "io_out": 24,
+  "source_url": "https://www.eliterobots.com/series/cs",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Size 505 x 462 x 257 mm; the page does not say which figure is the height. A smaller AC/DC controller of 495 x 200 x 170 mm is an option."
+ },
+ {
+  "brand": "fairino",
+  "name": "FAIRINO Mini Controller 2KW",
+  "networks": [
+   "modbus-tcp",
+   "cc-link",
+   "profinet",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "DC 30-60 V; an AC version exists",
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://www.fairino.com/FR/4.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "245 x 180 x 44.5 mm. Modbus TCP is standard, the other networks are options."
+ },
+ {
+  "brand": "fairino",
+  "name": "FAIRINO Mini Controller 5KW",
+  "networks": [
+   "modbus-tcp",
+   "cc-link",
+   "profinet",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "DC 30-60 V; an AC version exists",
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://www.fairino.com/FR/8.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "245 x 180 x 44.5 mm. Modbus TCP is standard, the other networks are options."
+ },
+ {
+  "brand": "huayan",
+  "name": "Huayan standard controller",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-240 V; 110-240 V as an option",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP20",
+  "source_url": "https://www.huayan-robotics.com/elfin",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 18 kg. PROFINET and EtherNet/IP are options."
+ },
+ {
+  "brand": "rainbow",
+  "name": "CB04 to CB07",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V",
+  "cabinets": [
+   "454 x 416.2 x 240",
+   "443 x 260 x 371",
+   "457 x 232 x 173.5"
+  ],
+  "source_url": "https://rainbowrobotics.github.io/rb_cobot_docs/manual/appendix/system_specifications",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Sizes are for CB04/CB05, CB06 and CB07 in that order. CB08 is a 48 V DC version."
+ },
+ {
+  "brand": "hanwha",
+  "name": "HCR-A controller",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V",
+  "cabinets": [
+   "450 x 470 x 223"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/HCR-Advanced_8P_EN_147dba42.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "PROFINET and EtherNet/IP need a gateway. The order of the size figures is not stated."
+ },
+ {
+  "brand": "kassow",
+  "name": "Kassow KR controller",
+  "networks": [
+   "profinet"
+  ],
+  "io_in": 16,
+  "io_out": 8,
+  "supply": "AC 100-120 V or 200-240 V, 16 A",
+  "source_url": "https://www.albeco.com.pl/en/catalog/preview/Broszura_Kassow_Robots_KR_Series_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Also 4 relay outputs and 4 dedicated stop inputs. The brochure says Modbus without naming the type."
  }
 ]

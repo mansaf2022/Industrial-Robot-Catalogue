@@ -3,7 +3,7 @@
 A static, read-only website for finding and comparing industrial robots and cobots across brands.
 Plain HTML/CSS/JS, no backend. Built from the code of the Industrial Camera Catalogue.
 
-**Status: private pilot, not published.** Three brands: FANUC, Universal Robots, Epson.
+**Status: private pilot, not published.** Brands so far: FANUC, Universal Robots and Epson (pilot), and ABB, KUKA, Yaskawa, Kawasaki, Nachi, Mitsubishi Electric, DENSO and Stäubli (set 1).
 
 ## Commands (Node 18+, no dependencies; Python 3 for `serve`)
 ```

@@ -75,5 +75,82 @@
   "country": "Japan",
   "website": "https://www.nachirobotics.com",
   "colour_hex": "#005BAC"
+ },
+ {
+  "id": "doosan",
+  "name": "Doosan Robotics",
+  "country": "South Korea",
+  "website": "https://www.doosanrobotics.com",
+  "colour_hex": "#0066B3"
+ },
+ {
+  "id": "techman",
+  "name": "Techman Robot",
+  "country": "Taiwan",
+  "website": "https://www.tm-robot.com",
+  "colour_hex": "#00A19A"
+ },
+ {
+  "id": "jaka",
+  "name": "JAKA",
+  "country": "China",
+  "website": "https://www.jaka.com",
+  "colour_hex": "#D7000F"
+ },
+ {
+  "id": "dobot",
+  "name": "Dobot",
+  "country": "China",
+  "website": "https://www.dobot-robots.com",
+  "colour_hex": "#0052D9"
+ },
+ {
+  "id": "elite",
+  "name": "Elite Robots",
+  "country": "China",
+  "website": "https://www.eliterobots.com",
+  "colour_hex": "#1D4F91"
+ },
+ {
+  "id": "fairino",
+  "name": "FAIRINO",
+  "country": "China",
+  "website": "https://www.fairino.com",
+  "colour_hex": "#E8730C"
+ },
+ {
+  "id": "huayan",
+  "name": "Huayan Robotics",
+  "country": "China",
+  "website": "https://www.huayan-robotics.com",
+  "colour_hex": "#2A6EBB"
+ },
+ {
+  "id": "rainbow",
+  "name": "Rainbow Robotics",
+  "country": "South Korea",
+  "website": "https://rainbow-robotics.com",
+  "colour_hex": "#7A3E9D"
+ },
+ {
+  "id": "hanwha",
+  "name": "Hanwha Robotics",
+  "country": "South Korea",
+  "website": "https://hanwharobotics.com",
+  "colour_hex": "#F37321"
+ },
+ {
+  "id": "kassow",
+  "name": "Kassow Robots",
+  "country": "Denmark",
+  "website": "https://www.kassowrobots.com",
+  "colour_hex": "#3C3C3B"
+ },
+ {
+  "id": "neura",
+  "name": "NEURA Robotics",
+  "country": "Germany",
+  "website": "https://neura-robotics.com",
+  "colour_hex": "#5B2C83"
  }
 ]
