@@ -1539,5 +1539,170 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "445 x 575 x 276 mm, 30 kg. PROFINET and CC-Link are options."
+ },
+ {
+  "brand": "otc-daihen",
+  "name": "FD21",
+  "networks": [
+   "ethercat"
+  ],
+  "options": [
+   "vision",
+   "extra-axes"
+  ],
+  "source_url": "https://www.daihen-usa.com/robot-controllers/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Also OPC UA. The page gives no size, supply or input/output count."
+ },
+ {
+  "brand": "franka",
+  "name": "CONTROL v5.1",
+  "networks": [
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
+  ],
+  "supply": "AC 100-240 V, 50-60 Hz",
+  "ip": "IP20",
+  "source_url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf?hsLang=en",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "355 x 483 x 89 mm, about 7 kg. Also OPC UA and a 1 kHz control interface; \"fieldbuses\" are not named. The safety certification is listed as ongoing."
+ },
+ {
+  "brand": "flexiv",
+  "name": "Flexiv control box",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V, 50-60 Hz (DC 42-72 V optional)",
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://www.flexiv.com/uploaded/en/resource/file/2024/05/21/vqqzk5tuiz.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "423 x 230 x 230 mm, 11 kg. PROFINET, EtherNet/IP and CC-Link are options. Safety functions: PL d, Cat. 3."
+ },
+ {
+  "brand": "neuromeka",
+  "name": "STEP",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/00_Neuromeka_INDY%20Data%20Sheet_afd2b196.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "STEP2 is the default; STEP3 is used for Indy-RP2. Also OPC UA and 2 analogue channels each way. Some networks may need programming with the SDK. The sheet says Modbus without saying TCP."
+ },
+ {
+  "brand": "agile-robots",
+  "name": "Diana 7 control box",
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 110-240 V, 50/60 Hz",
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Diana_7/AR-Diana7-Productflyer-RGB-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "483 x 377 x 192 mm, 16 kg. PL d, Cat. 3. Also 2 analogue inputs and 2 analogue outputs. No fieldbus is named."
+ },
+ {
+  "brand": "agile-robots",
+  "name": "RCB2.1.1T-0.3KW",
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-240 V",
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "20 kg. Up to 48 inputs and 48 outputs as an option. The flyer names no fieldbus or safety standard."
+ },
+ {
+  "brand": "agile-robots",
+  "name": "CB-FS-3.2T-0.6KW",
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 110-240 V",
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "16 kg. Up to 48 inputs and 48 outputs as an option. The flyer names no fieldbus or safety standard."
+ },
+ {
+  "brand": "agile-robots",
+  "name": "CB-FS-3.2T-1KW",
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 110-240 V",
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "16 kg. Up to 48 inputs and 48 outputs as an option. The flyer names no fieldbus or safety standard."
+ },
+ {
+  "brand": "standard-bots",
+  "name": "Core control box",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 90-264 V, 47-63 Hz",
+  "temp_min_c": 0,
+  "temp_max_c": 55,
+  "ip": "IP54",
+  "source_url": "https://corehelp.standardbots.com/2-hardware-overview.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "18.5 kg."
+ },
+ {
+  "brand": "standard-bots",
+  "name": "Thor control box",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 90-264 V, 47-63 Hz",
+  "temp_min_c": 0,
+  "temp_max_c": 55,
+  "ip": "IP44",
+  "source_url": "https://thorhelp.standardbots.com/2-hardware-overview.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "455 x 308 x 380 mm, 27 kg."
+ },
+ {
+  "brand": "brooks",
+  "name": "PreciseFlex built-in controller",
+  "io_in": 12,
+  "io_out": 8,
+  "supply": "AC 100-120 V or 200-240 V class, auto-selecting",
+  "source_url": "https://www.brooks.com/getmedia/88e7b5f4-d910-4a97-84e0-cf54da0913b7/PreciseFlex-3400.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Built into the robot base. The accepted voltage range differs slightly by model. Networks are listed on each robot."
  }
 ]

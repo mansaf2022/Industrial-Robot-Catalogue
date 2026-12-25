@@ -243,5 +243,96 @@
   "country": "Taiwan",
   "website": "https://www.deltaww.com",
   "colour_hex": "#0087DC"
+ },
+ {
+  "id": "panasonic",
+  "name": "Panasonic Connect",
+  "country": "Japan",
+  "website": "https://connect.panasonic.com",
+  "colour_hex": "#0041C0"
+ },
+ {
+  "id": "otc-daihen",
+  "name": "OTC Daihen",
+  "country": "Japan",
+  "website": "https://www.daihen-usa.com",
+  "colour_hex": "#E4002B"
+ },
+ {
+  "id": "franka",
+  "name": "Franka Robotics",
+  "country": "Germany",
+  "website": "https://franka.de",
+  "colour_hex": "#1A1A1A"
+ },
+ {
+  "id": "flexiv",
+  "name": "Flexiv",
+  "country": "China",
+  "website": "https://www.flexiv.com",
+  "colour_hex": "#1F6FEB"
+ },
+ {
+  "id": "neuromeka",
+  "name": "Neuromeka",
+  "country": "South Korea",
+  "website": "https://www.neuromeka.com",
+  "colour_hex": "#E8501E"
+ },
+ {
+  "id": "agile-robots",
+  "name": "Agile Robots",
+  "country": "Germany",
+  "website": "https://www.agile-robots.com",
+  "colour_hex": "#00B3A4"
+ },
+ {
+  "id": "ufactory",
+  "name": "UFACTORY",
+  "country": "China",
+  "website": "https://www.ufactory.cc",
+  "colour_hex": "#3A3F47"
+ },
+ {
+  "id": "standard-bots",
+  "name": "Standard Bots",
+  "country": "United States",
+  "website": "https://standardbots.com",
+  "colour_hex": "#5B4BDB"
+ },
+ {
+  "id": "brooks",
+  "name": "Brooks PreciseFlex",
+  "country": "United States",
+  "website": "https://www.brooks.com",
+  "colour_hex": "#00539B"
+ },
+ {
+  "id": "igus",
+  "name": "igus",
+  "country": "Germany",
+  "website": "https://www.igus.com",
+  "colour_hex": "#F07D00"
+ },
+ {
+  "id": "codian",
+  "name": "Codian (B&R)",
+  "country": "Netherlands",
+  "website": "https://www.br-automation.com",
+  "colour_hex": "#FF8800"
+ },
+ {
+  "id": "autonox",
+  "name": "autonox Robotics",
+  "country": "Germany",
+  "website": "https://www.autonox.com",
+  "colour_hex": "#7A9A01"
+ },
+ {
+  "id": "schneider",
+  "name": "Schneider Electric",
+  "country": "France",
+  "website": "https://www.se.com",
+  "colour_hex": "#3DCD58"
  }
 ]

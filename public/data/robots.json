@@ -5354,6 +5354,300 @@
   ]
  },
  {
+  "id": "agile-robots-diana-7",
+  "brand": "agile-robots",
+  "family": "Diana",
+  "model": "Diana 7",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 7,
+  "reach_mm": 923,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 28,
+  "ip_body": [
+   "IP50"
+  ],
+  "controller": [
+   "Diana 7 control box"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   210,
+   210,
+   270,
+   270,
+   270
+  ],
+  "tcp_speed_mms": 2400,
+  "uses": [
+   "assembly"
+  ],
+  "industries": [
+   "electronics",
+   "automotive",
+   "pharma"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Diana_7/AR-Diana7-Productflyer-RGB-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Torque sensors in all seven axes.",
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1"
+  ]
+ },
+ {
+  "id": "agile-robots-thor-3",
+  "brand": "agile-robots",
+  "family": "Thor",
+  "model": "Thor 3",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 14,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "RCB2.1.1T-0.3KW"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   360,
+   400,
+   400,
+   400
+  ],
+  "tcp_speed_mms": 1800,
+  "uses": [
+   "assembly"
+  ],
+  "industries": [
+   "automotive",
+   "electronics",
+   "metal",
+   "medical",
+   "plastics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker says it \"can operate safely alongside humans\", with collision detection, but does not call it a cobot or name a safety standard."
+ },
+ {
+  "id": "agile-robots-thor-7",
+  "brand": "agile-robots",
+  "family": "Thor",
+  "model": "Thor 7",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 32,
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CB-FS-3.2T-0.6KW"
+  ],
+  "joint_speed_dps": [
+   240,
+   240,
+   250,
+   325,
+   440,
+   440
+  ],
+  "tcp_speed_mms": 3100,
+  "uses": [
+   "assembly",
+   "inspection",
+   "dispensing",
+   "machine-tending",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "electronics",
+   "metal",
+   "medical",
+   "plastics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker says it \"can operate safely alongside humans\", with collision detection, but does not call it a cobot or name a safety standard."
+ },
+ {
+  "id": "agile-robots-thor-7-pro",
+  "brand": "agile-robots",
+  "family": "Thor",
+  "model": "Thor 7 Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 38,
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CB-FS-3.2T-0.6KW"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   320,
+   320,
+   320
+  ],
+  "tcp_speed_mms": 2500,
+  "uses": [
+   "assembly",
+   "inspection",
+   "dispensing",
+   "machine-tending",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "electronics",
+   "metal",
+   "medical",
+   "plastics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker says it \"can operate safely alongside humans\", with collision detection, but does not call it a cobot or name a safety standard."
+ },
+ {
+  "id": "agile-robots-thor-12",
+  "brand": "agile-robots",
+  "family": "Thor",
+  "model": "Thor 12",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 35,
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CB-FS-3.2T-0.6KW"
+  ],
+  "joint_speed_dps": [
+   200,
+   150,
+   215,
+   325,
+   410,
+   440
+  ],
+  "tcp_speed_mms": 3700,
+  "uses": [
+   "assembly",
+   "machine-tending",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "electronics",
+   "metal",
+   "medical",
+   "plastics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker says it \"can operate safely alongside humans\", with collision detection, but does not call it a cobot or name a safety standard."
+ },
+ {
+  "id": "agile-robots-thor-20",
+  "brand": "agile-robots",
+  "family": "Thor",
+  "model": "Thor 20",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 72,
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CB-FS-3.2T-1KW"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   210,
+   210,
+   210
+  ],
+  "tcp_speed_mms": 2800,
+  "uses": [
+   "machine-tending",
+   "material-handling",
+   "palletising"
+  ],
+  "industries": [
+   "automotive",
+   "electronics",
+   "metal",
+   "medical",
+   "plastics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.agile-robots.com/media/files/New_website/Solutions/Thor_series/AR-ThorSeries-Productflyer-SCREEN-en-20260320.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker says it \"can operate safely alongside humans\", with collision detection, but does not call it a cobot or name a safety standard."
+ },
+ {
   "id": "aubo-aubo-c3",
   "brand": "aubo",
   "family": "C series",
@@ -5813,6 +6107,2229 @@
    "profinet",
    "ethernet-ip"
   ]
+ },
+ {
+  "id": "autonox-articc-h6-1682-15kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.h6-1682-15kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1682,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00012. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-m6-1665-30kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.m6-1665-30kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1665,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00026. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-m6-2390-150kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.m6-2390-150kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 2390,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00016.01. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-m6-2838-90kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.m6-2838-90kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 90,
+  "reach_mm": 2838,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00035.01. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-o6-1720-20kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.o6-1720-20kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1720,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00031. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-p6-1959-60kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.p6-1959-60kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 1959,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00005-01. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-p6-2118-45kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.p6-2118-45kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 45,
+  "reach_mm": 2118,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00010-01. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc-p6-2257-30kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc.p6-2257-30kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 2257,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00006-01. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc3-1015-15kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc3-1015-15kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 15,
+  "reach_mm": 1015,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00017. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc3-1035-30kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc3-1035-30kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 30,
+  "reach_mm": 1035,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_00003. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc3-1155-8kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc3-1155-8kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 8,
+  "reach_mm": 1155,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_30025.02. The reach is the maker's \"working range\". Launch was announced for 15 October 2026."
+ },
+ {
+  "id": "autonox-articc3-1646-60kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc3-1646-60kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 60,
+  "reach_mm": 1646,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_30005. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc3-1804-45kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc3-1804-45kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 45,
+  "reach_mm": 1804,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_30010. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc3-1943-30kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc3-1943-30kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 30,
+  "reach_mm": 1943,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_30006. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc4-1165-8kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc4-1165-8kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 1165,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_40025.02. The reach is the maker's \"working range\". Launch was announced for 15 October 2026."
+ },
+ {
+  "id": "autonox-articc4-1681-60kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc4-1681-60kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 60,
+  "reach_mm": 1681,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_40005. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-articc4-1839-45kg",
+  "brand": "autonox",
+  "family": "articc",
+  "model": "articc4-1839-45kg",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 45,
+  "reach_mm": 1839,
+  "reach_basis": "not-stated",
+  "source_url": "https://autonoxfinder.com/en/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Article AT_40010. The reach is the maker's \"working range\"."
+ },
+ {
+  "id": "autonox-delta-rl4-1200-1kg",
+  "brand": "autonox",
+  "family": "DELTA",
+  "model": "DELTA RL4-1200-1kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "source_url": "https://autonoxfinder.com/en/A_00042-04",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 200 mm at the edge and 400 mm in the centre."
+ },
+ {
+  "id": "autonox-delta-rl4-1200-3kg",
+  "brand": "autonox",
+  "family": "DELTA",
+  "model": "DELTA RL4-1200-3kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "mass_kg": 40,
+  "source_url": "https://autonoxfinder.com/en/A_00036",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 200 mm at the edge and 386 mm in the centre. The mass is without motors."
+ },
+ {
+  "id": "autonox-delta-rl4-1200-6kg",
+  "brand": "autonox",
+  "family": "DELTA",
+  "model": "DELTA RL4-1200-6kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "source_url": "https://autonoxfinder.com/en/AL_00016",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 250 mm at the edge and 400 mm in the centre."
+ },
+ {
+  "id": "autonox-delta-rl4-1200-12kg",
+  "brand": "autonox",
+  "family": "DELTA",
+  "model": "DELTA RL4-1200-12kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 12,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "mass_kg": 93,
+  "source_url": "https://autonoxfinder.com/en/A_00832-01",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 300 mm at the edge and 453 mm in the centre. The mass is without motors."
+ },
+ {
+  "id": "autonox-delta-rl4-1200-20kg",
+  "brand": "autonox",
+  "family": "DELTA",
+  "model": "DELTA RL4-1200-20kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "source_url": "https://autonoxfinder.com/en/A_00852",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 300 mm at the edge and 453 mm in the centre."
+ },
+ {
+  "id": "autonox-hhd-delta-rl4-1200-1kg",
+  "brand": "autonox",
+  "family": "HHD DELTA",
+  "model": "HHD DELTA RL4-1200-1kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "mass_kg": 87,
+  "ip_body": [
+   "IP69K"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://autonoxfinder.com/en/A_00708",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 330 mm at the edge and 487 mm in the centre. The mass is without motors."
+ },
+ {
+  "id": "autonox-hhd-delta-rl4-1200-6kg",
+  "brand": "autonox",
+  "family": "HHD DELTA",
+  "model": "HHD DELTA RL4-1200-6kg",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "ip_body": [
+   "IP69K"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://autonoxfinder.com/en/A_00710",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics without motors or controller. Working height 330 mm at the edge and 487 mm in the centre."
+ },
+ {
+  "id": "brooks-preciseflex-400",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex 400",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 0.5,
+  "reach_mm": 579,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "stroke_mm": [
+   400,
+   750,
+   1160
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "industries": [
+   "pharma"
+  ],
+  "networks": [
+   "ethernet-ip"
+  ],
+  "source_url": "https://www.brooks.com/getmedia/3dd476e9-9925-41b4-b17f-0336f29e8bfa/PreciseFlex-400.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Payload is with the servo gripper. 20-65 kg by version. The datasheet calls PreciseFlex robots cobots in general, not this model by name."
+ },
+ {
+  "id": "brooks-preciseflex-400-extended-reach",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex 400 extended reach",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 0.5,
+  "reach_mm": 734,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "stroke_mm": [
+   400,
+   750,
+   1160
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "industries": [
+   "pharma"
+  ],
+  "networks": [
+   "ethernet-ip"
+  ],
+  "source_url": "https://www.brooks.com/getmedia/3dd476e9-9925-41b4-b17f-0336f29e8bfa/PreciseFlex-400.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Payload is with the servo gripper. 25-35 kg by version. The datasheet calls PreciseFlex robots cobots in general, not this model by name."
+ },
+ {
+  "id": "brooks-preciseflex-3400",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex 3400",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 588,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "stroke_mm": [
+   400,
+   750,
+   1160
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "tcp_speed_mms": 1500,
+  "uses": [
+   "material-handling",
+   "machine-tending",
+   "inspection"
+  ],
+  "industries": [
+   "electronics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ],
+  "source_url": "https://www.brooks.com/getmedia/88e7b5f4-d910-4a97-84e0-cf54da0913b7/PreciseFlex-3400.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "EtherNet/IP is an option. Reach is 666 mm with the servo gripper. 25, 30 or 35 kg by vertical travel."
+ },
+ {
+  "id": "brooks-preciseflex-c3",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex c3",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1.2,
+  "payload_max_kg": 3,
+  "reach_mm": 432.6,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   400,
+   750,
+   1160
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "tcp_speed_mms": 500,
+  "uses": [
+   "material-handling"
+  ],
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ],
+  "safety_standards": [
+   "ISO 10218",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://brooksautomation.com/getmedia/5cf9d3e9-c995-4cd1-a493-37898aedbea2/PreciseFlex-c3-datasheet,-prelim,-rev-x2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The datasheet is marked preliminary (June 2024). 22, 27 or 32 kg by vertical travel, without gripper."
+ },
+ {
+  "id": "brooks-preciseflex-c3x",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex c3X",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1.2,
+  "payload_max_kg": 3,
+  "reach_mm": 587.8,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   400,
+   750,
+   1160
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "tcp_speed_mms": 500,
+  "uses": [
+   "material-handling"
+  ],
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ],
+  "safety_standards": [
+   "ISO 10218",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://brooksautomation.com/getmedia/5cf9d3e9-c995-4cd1-a493-37898aedbea2/PreciseFlex-c3-datasheet,-prelim,-rev-x2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The datasheet is marked preliminary (June 2024). 27, 32 or 37 kg by vertical travel, without gripper."
+ },
+ {
+  "id": "brooks-preciseflex-c5",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex c5",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 5,
+  "reach_mm": 721.2,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   400,
+   750,
+   1160
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "tcp_speed_mms": 1500,
+  "uses": [
+   "material-handling",
+   "machine-tending",
+   "inspection"
+  ],
+  "industries": [
+   "electronics"
+  ],
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ],
+  "safety_standards": [
+   "ISO 10218",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.brooks.com/getmedia/ed5e0f83-4705-48a8-9d53-62ac173d243b/PreciseFlex-c5,-644626-EN-US.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "28.8, 34.5 or 41.9 kg by vertical travel, without gripper."
+ },
+ {
+  "id": "brooks-preciseflex-c10",
+  "brand": "brooks",
+  "family": "PreciseFlex",
+  "model": "PreciseFlex c10",
+  "category": "scara",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 896,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   500,
+   1000,
+   1420
+  ],
+  "controller": [
+   "PreciseFlex built-in controller"
+  ],
+  "tcp_speed_mms": 500,
+  "uses": [
+   "material-handling",
+   "machine-tending"
+  ],
+  "networks": [
+   "modbus-tcp"
+  ],
+  "safety_standards": [
+   "ISO 10218",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://brooks.com/getmedia/1944be4b-b49e-4edf-8360-86438007e8c9/PreciseFlex-c10,-629854-EN-US.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "44, 53 or 63 kg by vertical travel."
+ },
+ {
+  "id": "codian-d2-500-duo021",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-500-DUO021",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 3,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 326 mm. Up to 140 picks per minute. Hygienic version. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-500-os070",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-500-OS070",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 3,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 326 mm. Up to 200 picks per minute. Hygienic version. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-500-s020",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-500-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 5,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 326 mm. Up to 210 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-500-s020-r100",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-500-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 5,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 208 mm. Up to 210 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-800-os070",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-800-OS070",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 3,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 477 mm. Up to 200 picks per minute. Hygienic version. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-800-s020",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-800-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 5,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 477 mm. Up to 210 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-800-s020-r100",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-800-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 5,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 320 mm. Up to 210 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-800-s040",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-800-S040",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 233 mm. Up to 90 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1000-s030",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1000-S030",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 35,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1000 x 597 mm. Up to 50 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1000-s060",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1000-S060",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 125,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1000 x 595 mm. Up to 45 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1000-tw030",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1000-TW030",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 40,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1000 x 596 mm. Up to 40 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1000-tw061w",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1000-TW061W",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 125,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP65"
+  ],
+  "uses": [
+   "packing"
+  ],
+  "environments": [
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1000 x 595 mm. Up to 45 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1500-s030",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1500-S030",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 35,
+  "reach_mm": 1500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1500 x 797 mm. Up to 45 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1500-s060",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1500-S060",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 100,
+  "reach_mm": 1500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1500 x 777 mm. Up to 45 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1500-tw030",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1500-TW030",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 40,
+  "reach_mm": 1500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1500 x 754 mm. Up to 40 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d2-1500-tw061w",
+  "brand": "codian",
+  "family": "D2",
+  "model": "D2-1500-TW061W",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 100,
+  "reach_mm": 1500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP65"
+  ],
+  "uses": [
+   "packing"
+  ],
+  "environments": [
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1500 x 777 mm. Up to 45 picks per minute. Moves in one vertical plane; the reach shown is the width of that area."
+ },
+ {
+  "id": "codian-d4-500-s010",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-500-S010",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 2,
+  "reach_mm": 500,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 200 mm. Up to 200 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-500-s010-r109",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-500-S010-R109",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 2,
+  "reach_mm": 500,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 175 mm. Up to 200 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-650-hd021",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-650-HD021",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 650,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 650 x 270 mm. Up to 200 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-650-os070",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-650-OS070",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 650,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 650 x 270 mm. Up to 200 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-650-s020",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-650-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 650,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 650 x 270 mm. Up to 200 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-800-hd021",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-800-HD021",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 350 mm. Up to 200 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-800-os070",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-800-OS070",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 350 mm. Up to 200 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-800-s020",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-800-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 350 mm. Up to 200 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1100-hd021",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1100-HD021",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 150 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1100-hd041",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1100-HD041",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 20,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 120 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1100-os070",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1100-OS070",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 150 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1100-s020",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1100-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 180 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1100-s040",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1100-S040",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 20,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 110 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1300-hd021",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1300-HD021",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 400 mm. Up to 150 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1300-hd041",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1300-HD041",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 20,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 120 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1300-os070",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1300-OS070",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 400 mm. Up to 150 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1300-s020",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1300-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 400 mm. Up to 180 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1300-s040",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1300-S040",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 20,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 110 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1300-s050",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1300-S050",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 35,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 110 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1600-hd021",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1600-HD021",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 2.5,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 350 mm. Up to 120 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1600-hd041",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1600-HD041",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 20,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP69K"
+  ],
+  "uses": [
+   "pick-place",
+   "packing"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 90 picks per minute. Hygienic version. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1600-s020",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1600-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 2.5,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 150 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1600-s040",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1600-S040",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 20,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 110 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-1600-s050",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-1600-S050",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 35,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 110 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d4-2100-s050",
+  "brand": "codian",
+  "family": "D4",
+  "model": "D4-2100-S050",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 30,
+  "reach_mm": 2100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.2,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 2100 x 700 mm. Up to 100 picks per minute. Three axes, or four with the optional rotation axis (stated for D4-1100, taken as valid for the series)."
+ },
+ {
+  "id": "codian-d5-650-s020-r100",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-650-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 650,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 650 x 270 mm. Up to 150 picks per minute. The fifth axis sets the gripper angle."
+ },
+ {
+  "id": "codian-d5-800-s020-r100",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-800-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 350 mm. Up to 150 picks per minute. The fifth axis sets the gripper angle."
+ },
+ {
+  "id": "codian-d5-1100-s020-r100",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1100-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 130 picks per minute. The fifth axis sets the gripper angle."
+ },
+ {
+  "id": "codian-d5-1300-s020-r100",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1300-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 400 mm. Up to 130 picks per minute. The fifth axis sets the gripper angle."
+ },
+ {
+  "id": "codian-d5-1300-s040g-r300",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1300-S040G-R300",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 25,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 110 picks per minute. The fifth axis sets the gripper angle. Payload and pick rate were matched in an untidy table; confirm them."
+ },
+ {
+  "id": "codian-d5-1300-s050-r750",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1300-S050-R750",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 15,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 110 picks per minute. The fifth axis sets the gripper angle."
+ },
+ {
+  "id": "codian-d5-1300-s050g-r750",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1300-S050G-R750",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 35,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 100 picks per minute. The fifth axis sets the gripper angle. Payload and pick rate were matched in an untidy table; confirm them."
+ },
+ {
+  "id": "codian-d5-1600-s040g-r300",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1600-S040G-R300",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 25,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 110 picks per minute. The fifth axis sets the gripper angle. Payload and pick rate were matched in an untidy table; confirm them."
+ },
+ {
+  "id": "codian-d5-1600-s050-r750",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1600-S050-R750",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 15,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 110 picks per minute. The fifth axis sets the gripper angle."
+ },
+ {
+  "id": "codian-d5-1600-s050g-r750",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-1600-S050G-R750",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 35,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 100 picks per minute. The fifth axis sets the gripper angle. Payload and pick rate were matched in an untidy table; confirm them."
+ },
+ {
+  "id": "codian-d5-2100-s050g-r750",
+  "brand": "codian",
+  "family": "D5",
+  "model": "D5-2100-S050G-R750",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 35,
+  "reach_mm": 2100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 2100 x 700 mm. Up to 100 picks per minute. The fifth axis sets the gripper angle. Payload and pick rate were matched in an untidy table; confirm them."
+ },
+ {
+  "id": "codian-td4-500-s010",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-500-S010",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 2,
+  "reach_mm": 500,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 200 mm. Up to 200 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-500-s010-r109",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-500-S010-R109",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 2,
+  "reach_mm": 500,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 500 x 175 mm. Up to 200 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-650-s020",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-650-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 650,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 650 x 270 mm. Up to 200 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-800-s020",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-800-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 350 mm. Up to 200 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-1100-s020",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-1100-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 180 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-1300-s020",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-1300-S020",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 3,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 400 mm. Up to 150 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-1300-s040",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-1300-S040",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 450 mm. Up to 100 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td4-1600-s040",
+  "brand": "codian",
+  "family": "TD4",
+  "model": "TD4-1600-S040",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1600 x 550 mm. Up to 100 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td5-650-s020-r100",
+  "brand": "codian",
+  "family": "TD5",
+  "model": "TD5-650-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 650,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 650 x 270 mm. Up to 150 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td5-800-s020-r100",
+  "brand": "codian",
+  "family": "TD5",
+  "model": "TD5-800-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 800 x 350 mm. Up to 130 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td5-1100-s020-r100",
+  "brand": "codian",
+  "family": "TD5",
+  "model": "TD5-1100-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 1100,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1100 x 400 mm. Up to 150 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
+ },
+ {
+  "id": "codian-td5-1300-s020-r100",
+  "brand": "codian",
+  "family": "TD5",
+  "model": "TD5-1300-S020-R100",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 1.5,
+  "reach_mm": 1300,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "uses": [
+   "packing",
+   "assembly"
+  ],
+  "source_url": "https://disk.cpilot.cz/amtek/2026/02/B%26R_Codian_Product%20catalogue_final_interactive%20%281%29@AZx1hRN3eJDR97gWkY6H.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Robot mechanics only; it can be combined with any control platform. Working area 1300 x 400 mm. Up to 120 picks per minute. The number of axes is taken from the similar D4 or D5 series; the page only says that rotation and tilt are options."
  },
  {
   "id": "comau-aura-170-2-8",
@@ -26431,6 +28948,219 @@
   ]
  },
  {
+  "id": "flexiv-rizon-4",
+  "brand": "flexiv",
+  "family": "Rizon",
+  "model": "Rizon 4",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 4,
+  "reach_mm": 916,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 20,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "Flexiv control box"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   140,
+   140,
+   280,
+   280,
+   280
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.flexiv.com/uploaded/en/resource/file/2024/05/21/vqqzk5tuiz.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The typical speed at the tool is 1 m/s.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ]
+ },
+ {
+  "id": "flexiv-rizon-4s",
+  "brand": "flexiv",
+  "family": "Rizon",
+  "model": "Rizon 4s",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 4,
+  "reach_mm": 959,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 21,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "Flexiv control box"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   140,
+   140,
+   280,
+   280,
+   280
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.flexiv.com/uploaded/en/resource/file/2024/05/21/vqqzk5tuiz.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The typical speed at the tool is 1 m/s. The payload includes the 0.5 kg force sensor.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ]
+ },
+ {
+  "id": "flexiv-rizon-10",
+  "brand": "flexiv",
+  "family": "Rizon",
+  "model": "Rizon 10",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 10,
+  "reach_mm": 941,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 38,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "Flexiv control box"
+  ],
+  "joint_speed_dps": [
+   100,
+   100,
+   120,
+   120,
+   220,
+   220,
+   220
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.flexiv.com/uploaded/en/resource/file/2024/05/21/vqqzk5tuiz.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The typical speed at the tool is 1 m/s.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ]
+ },
+ {
+  "id": "franka-franka-research-3",
+  "brand": "franka",
+  "family": "Research",
+  "model": "Franka Research 3",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 3,
+  "reach_mm": 855,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 18.3,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP40"
+  ],
+  "controller": [
+   "CONTROL v5.1"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   150,
+   150,
+   301,
+   301,
+   301
+  ],
+  "tcp_speed_mms": 2000,
+  "temp_min_c": 5,
+  "temp_max_c": 45,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf?hsLang=en",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Torque sensors in all seven axes. The datasheet lists the safety certification as ongoing. With the direct control interface, axis 6 is limited to 239 deg/s.",
+  "networks": [
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safe-io"
+  ]
+ },
+ {
   "id": "hanwha-hcr-3a",
   "brand": "hanwha",
   "family": "HCR",
@@ -28194,6 +30924,50 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "High-speed type. From the maker catalogue on a dealer site. Mass is given for the family, not for this stroke."
+ },
+ {
+  "id": "igus-rebel-4-axis",
+  "brand": "igus",
+  "family": "ReBeL",
+  "model": "ReBeL 4-axis",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 495,
+  "reach_basis": "not-stated",
+  "repeat_mm": 1,
+  "mass_kg": 6.2,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://www.igus.com/product/20962",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The nominal reach is 350 mm. At least 7 picks per minute with 500 g. The controller is in the robot base."
+ },
+ {
+  "id": "igus-rebel-6-axis",
+  "brand": "igus",
+  "family": "ReBeL",
+  "model": "ReBeL 6-axis",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 2,
+  "reach_mm": 664,
+  "reach_basis": "not-stated",
+  "repeat_mm": 1,
+  "mass_kg": 8.2,
+  "uses": [
+   "pick-place"
+  ],
+  "source_url": "https://www.igus.com/product/21465",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The nominal reach is 400 mm. At least 7 picks per minute with 500 g. The controller is in the robot base. Another igus page says up to 3 kg."
  },
  {
   "id": "inovance-ir-gs60-120z40s-int",
@@ -47452,6 +50226,920 @@
   "notes": "Payload is given as a range; the lower figure is stored as rated. Repeatability, speeds, mounting and temperature are from a preliminary 2022 data sheet."
  },
  {
+  "id": "neuromeka-indy-rp2",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy-RP2",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 5,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 30.5,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   150,
+   150,
+   180,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1300 and 800 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "neuromeka-indy3",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy3",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 17,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   90,
+   90,
+   90,
+   90,
+   90,
+   90
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1000 and 600 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "neuromeka-indy5",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 25,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   90,
+   90,
+   90,
+   90,
+   90,
+   90
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1200 and 800 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "neuromeka-indy7",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy7",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 28,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   150,
+   180,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1300 and 800 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "neuromeka-indy7-pro",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy7 Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 28,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   150,
+   150,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1300 and 800 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "neuromeka-indy10",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy10",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 40,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   60,
+   60,
+   90,
+   90,
+   90,
+   90
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1500 and 1000 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "neuromeka-indy12",
+  "brand": "neuromeka",
+  "family": "Indy",
+  "model": "Indy12",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 55,
+  "controller": [
+   "STEP"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   150,
+   150,
+   150
+  ],
+  "tcp_speed_mms": 1000,
+  "source_url": "https://s3.ap-northeast-2.amazonaws.com/landing.neuromeka.com/upload/Neuromeka_catalog_CN(%E7%B9%81).pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue gives two distances, 1800 and 1200 mm, without clear labels. The smaller is shown because a dealer page reads it (for Indy7) as the reach at full payload. The catalogue is older; check that the model is still sold.",
+  "networks": [
+   "ethercat",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "otc-daihen-fd-b4ls",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-B4LS",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 4,
+  "reach_mm": 2008,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/7-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-b4s",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-B4S",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 4,
+  "reach_mm": 1435,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/7-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-b6",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-B6",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1445,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/6-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-b6l-series-ii",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-B6L series II",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 2008,
+  "reach_basis": "not-stated",
+  "controller": [
+   "FD21"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/6-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass.",
+  "networks": [
+   "ethercat"
+  ],
+  "options": [
+   "vision",
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "otc-daihen-fd-b100",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-B100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 2100,
+  "reach_basis": "not-stated",
+  "uses": [
+   "spot-welding",
+   "pick-place",
+   "assembly"
+  ],
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-h5",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-H5",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 866,
+  "reach_basis": "not-stated",
+  "mounting": [
+   "wall",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/6-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page gives no repeatability or mass. The page says vertical or ceiling mounting; vertical is read as wall mounting."
+ },
+ {
+  "id": "otc-daihen-fd-v6ls",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V6LS",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 6,
+  "reach_mm": 2006,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/7-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-v6s",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V6S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 6,
+  "reach_mm": 1427,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding",
+   "material-handling"
+  ],
+  "source_url": "https://www.daihen-usa.com/7-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-v8",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V8",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 1437,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding",
+   "material-handling"
+  ],
+  "source_url": "https://www.daihen-usa.com/6-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-v8l-series-ii",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V8L series II",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 2006,
+  "reach_basis": "not-stated",
+  "controller": [
+   "FD21"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.daihen-usa.com/6-axis-robots/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass.",
+  "networks": [
+   "ethercat"
+  ],
+  "options": [
+   "vision",
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "otc-daihen-fd-v20s",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V20S",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 20,
+  "reach_mm": 1710,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding",
+   "material-handling"
+  ],
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-v25-series-ii",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V25 series II",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1710,
+  "reach_basis": "not-stated",
+  "controller": [
+   "FD21"
+  ],
+  "uses": [
+   "arc-welding",
+   "material-handling"
+  ],
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass.",
+  "networks": [
+   "ethercat"
+  ],
+  "options": [
+   "vision",
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "otc-daihen-fd-v25l",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V25L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page does not state the number of axes; six is taken from the FD series."
+ },
+ {
+  "id": "otc-daihen-fd-v80",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V80",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 80,
+  "reach_mm": 2500,
+  "reach_basis": "not-stated",
+  "uses": [
+   "material-handling"
+  ],
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-v100",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 2236,
+  "reach_basis": "not-stated",
+  "uses": [
+   "pick-place",
+   "machine-tending",
+   "assembly",
+   "finishing"
+  ],
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "otc-daihen-fd-v130",
+  "brand": "otc-daihen",
+  "family": "FD",
+  "model": "FD-V130",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 2139,
+  "reach_basis": "not-stated",
+  "uses": [
+   "pick-place",
+   "machine-tending",
+   "assembly",
+   "finishing"
+  ],
+  "source_url": "https://www.daihen-usa.com/material-handling/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no repeatability or mass."
+ },
+ {
+  "id": "panasonic-la-1800",
+  "brand": "panasonic",
+  "family": "LA",
+  "model": "LA-1800",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 26,
+  "reach_mm": 1801,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 320,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate."
+ },
+ {
+  "id": "panasonic-tl-1800",
+  "brand": "panasonic",
+  "family": "TL",
+  "model": "TL-1800",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 1801,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 215,
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate."
+ },
+ {
+  "id": "panasonic-tl-2000",
+  "brand": "panasonic",
+  "family": "TL",
+  "model": "TL-2000",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1999,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mass_kg": 216,
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate."
+ },
+ {
+  "id": "panasonic-tm-1100",
+  "brand": "panasonic",
+  "family": "TM",
+  "model": "TM-1100",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1163,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 156,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate. Payload and repeatability were matched by column in a merged table; confirm them."
+ },
+ {
+  "id": "panasonic-tm-1400",
+  "brand": "panasonic",
+  "family": "TM",
+  "model": "TM-1400",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1437,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 170,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate. Payload and repeatability were matched by column in a merged table; confirm them."
+ },
+ {
+  "id": "panasonic-tm-1600",
+  "brand": "panasonic",
+  "family": "TM",
+  "model": "TM-1600",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 1639,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 180,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate. Payload and repeatability were matched by column in a merged table; confirm them."
+ },
+ {
+  "id": "panasonic-tm-1800",
+  "brand": "panasonic",
+  "family": "TM",
+  "model": "TM-1800",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1809,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 215,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate. Payload and repeatability were matched by column in a merged table; confirm them."
+ },
+ {
+  "id": "panasonic-tm-2000",
+  "brand": "panasonic",
+  "family": "TM",
+  "model": "TM-2000",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 2011,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 217,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate. Payload and repeatability were matched by column in a merged table; confirm them."
+ },
+ {
+  "id": "panasonic-ts-800",
+  "brand": "panasonic",
+  "family": "TS",
+  "model": "TS-800",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 841,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 55,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate."
+ },
+ {
+  "id": "panasonic-ts-950",
+  "brand": "panasonic",
+  "family": "TS",
+  "model": "TS-950",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 971,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 56,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://connect.panasonic.com/en/products-services_welding/products/arc-welding-robot/manipulator",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling mounting is a factory option; the mass is approximate."
+ },
+ {
   "id": "rainbow-rb3-730",
   "brand": "rainbow",
   "family": "RB",
@@ -48593,6 +52281,247 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate."
+ },
+ {
+  "id": "schneider-lexium-p0",
+  "brand": "schneider",
+  "family": "Lexium P",
+  "model": "Lexium P0",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 1.5,
+  "payload_max_kg": 10,
+  "reach_mm": 400,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "tcp_speed_mms": 6000,
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qAbRCpkQ--/v1/documents/1887/EIO0000002173.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Three axes, or four with the rotational axis. Working height 100-120 mm (160-180 mm in the E00 version), by diameter. Moving parts are IP69K. 27.6-60 kg by version. The guide gives 10 to 15 kg by model; the lower figure is shown."
+ },
+ {
+  "id": "schneider-lexium-p1",
+  "brand": "schneider",
+  "family": "Lexium P",
+  "model": "Lexium P1",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 1.5,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "tcp_speed_mms": 6000,
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qAbRCpkQ--/v1/documents/1887/EIO0000002173.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Three axes, or four with the rotational axis. Working height 125-160 mm (190-220 mm in the E00 version), by diameter. Moving parts are IP69K. 27.9-60.8 kg by version. The guide gives 10 to 15 kg by model; the lower figure is shown."
+ },
+ {
+  "id": "schneider-lexium-p2",
+  "brand": "schneider",
+  "family": "Lexium P",
+  "model": "Lexium P2",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 1.5,
+  "payload_max_kg": 15,
+  "reach_mm": 800,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "tcp_speed_mms": 10000,
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qAbRCpkQ--/v1/documents/1887/EIO0000002173.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Three axes, or four with the rotational axis. Working height 155-230 mm, by diameter. Moving parts are IP69K. About 70-110 kg by version."
+ },
+ {
+  "id": "schneider-lexium-p4",
+  "brand": "schneider",
+  "family": "Lexium P",
+  "model": "Lexium P4",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 1.5,
+  "payload_max_kg": 15,
+  "reach_mm": 1200,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "tcp_speed_mms": 10000,
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qAbRCpkQ--/v1/documents/1887/EIO0000002173.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Three axes, or four with the rotational axis. Working height 225-350 mm, by diameter. Moving parts are IP69K. About 75-120 kg by version. The open version is IP22."
+ },
+ {
+  "id": "schneider-lexium-p5",
+  "brand": "schneider",
+  "family": "Lexium P",
+  "model": "Lexium P5",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 1.5,
+  "payload_max_kg": 10,
+  "reach_mm": 1400,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "tcp_speed_mms": 10000,
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qAbRCpkQ--/v1/documents/1887/EIO0000002173.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Three axes, or four with the rotational axis. Working height 225-400 mm, by diameter. Moving parts are IP69K. About 80-115 kg by version. The guide gives 10 to 15 kg by model; the lower figure is shown."
+ },
+ {
+  "id": "schneider-lexium-p6",
+  "brand": "schneider",
+  "family": "Lexium P",
+  "model": "Lexium P6",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_rated_kg": 1.5,
+  "payload_max_kg": 15,
+  "reach_mm": 1600,
+  "reach_basis": "working-diameter",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qAbRCpkQ--/v1/documents/1887/EIO0000002173.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Three axes, or four with the rotational axis. Working height 275-450 mm (400-550 mm in the E00 version), by diameter. Moving parts are IP69K. About 80-115 kg by version. 10-15 kg only with restrictions."
+ },
+ {
+  "id": "schneider-lexium-t2-vrkt2l0",
+  "brand": "schneider",
+  "family": "Lexium T",
+  "model": "Lexium T2 (VRKT2L0)",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 40,
+  "reach_mm": 1290,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 64,
+  "source_url": "https://www.directindustry.com/prod/schneider-electric/product-4594464-2621793.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Two axes, or three with an added axis. Moves in one vertical plane. Figures come from a trade directory, not from Schneider's own page."
+ },
+ {
+  "id": "schneider-lexium-t2-vrkt2m0",
+  "brand": "schneider",
+  "family": "Lexium T",
+  "model": "Lexium T2 (VRKT2M0)",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 40,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 56,
+  "source_url": "https://www.directindustry.com/prod/schneider-electric/product-4594464-2621797.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Two axes, or three with an added axis. Moves in one vertical plane. Figures come from a trade directory, not from Schneider's own page."
+ },
+ {
+  "id": "schneider-lexium-t3-vrkt3m0",
+  "brand": "schneider",
+  "family": "Lexium T",
+  "model": "Lexium T3 (VRKT3M0)",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 35,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "source_url": "https://www.se.com/us/en/product/VRKT3M0FNC00000/delta-2-robot-t3-23-axis-35-kg-permissible-load-01000-mm-working-envelop",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Two axes, or three with an added axis. Moves in one vertical plane."
+ },
+ {
+  "id": "schneider-lexium-t3-vrkt3m1",
+  "brand": "schneider",
+  "family": "Lexium T",
+  "model": "Lexium T3 (VRKT3M1)",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 2,
+  "payload_max_kg": 45,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 65,
+  "source_url": "https://directindustry.com/prod/schneider-electric/product-4594464-2621817.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Two axes, or three with an added axis. Moves in one vertical plane. Figures come from a trade directory, not from Schneider's own page. The same page also says 50 kg."
  },
  {
   "id": "shibaura-th650a",
@@ -49878,6 +53807,120 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "The list gives payload and reach only; six axes are taken from other models of the same series."
+ },
+ {
+  "id": "standard-bots-core",
+  "brand": "standard-bots",
+  "family": "Core",
+  "model": "Core",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 16,
+  "payload_max_kg": 18,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "mass_kg": 32.5,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "Core control box"
+  ],
+  "joint_speed_dps": [
+   287,
+   287,
+   335,
+   435,
+   435,
+   435
+  ],
+  "tcp_speed_mms": 3000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "safety_standards": [
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://corehelp.standardbots.com/2-hardware-overview.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Above 16 kg the maximum speed falls to 25%. 3 m/s is without payload. The manual gives 0-55 C, the website 0-50 C; the lower figure is shown.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "standard-bots-spark",
+  "brand": "standard-bots",
+  "family": "Spark",
+  "model": "Spark",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "mass_kg": 21,
+  "ip_body": [
+   "IP65"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://standardbots.com/products/spark",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page does not state the number of axes; six is taken from the Core and Thor manuals."
+ },
+ {
+  "id": "standard-bots-thor",
+  "brand": "standard-bots",
+  "family": "Thor",
+  "model": "Thor",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 2000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "mass_kg": 79,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "Thor control box"
+  ],
+  "joint_speed_dps": [
+   125,
+   125,
+   154,
+   238,
+   238,
+   238
+  ],
+  "tcp_speed_mms": 4000,
+  "temp_min_c": 0,
+  "temp_max_c": 55,
+  "source_url": "https://thorhelp.standardbots.com/2-hardware-overview.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is a design target that the maker has not yet validated. The maker says Thor \"blurs the line\" between industrial and collaborative, so it is not marked as a cobot; ask. 4 m/s is without payload.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip"
+  ]
  },
  {
   "id": "staubli-ts2-40",
@@ -51723,6 +55766,106 @@
    "ethercat",
    "cc-link"
   ]
+ },
+ {
+  "id": "ufactory-850",
+  "brand": "ufactory",
+  "family": "850",
+  "model": "850",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 20,
+  "tcp_speed_mms": 1000,
+  "source_url": "https://www.ufactory.cc/en-us/products/ufactory-xarm-series",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no protection class or safety standard."
+ },
+ {
+  "id": "ufactory-lite-6",
+  "brand": "ufactory",
+  "family": "Lite",
+  "model": "Lite 6",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 0.6,
+  "reach_mm": 440,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.5,
+  "mass_kg": 8,
+  "tcp_speed_mms": 500,
+  "source_url": "https://www.ufactory.cc/lite-6-collaborative-robot",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no protection class or operating temperature."
+ },
+ {
+  "id": "ufactory-xarm-5",
+  "brand": "ufactory",
+  "family": "xArm",
+  "model": "xArm 5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 3,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 11.3,
+  "tcp_speed_mms": 1000,
+  "source_url": "https://www.ufactory.cc/en-us/products/ufactory-xarm-series",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no protection class or safety standard."
+ },
+ {
+  "id": "ufactory-xarm-6",
+  "brand": "ufactory",
+  "family": "xArm",
+  "model": "xArm 6",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 12.5,
+  "tcp_speed_mms": 1000,
+  "source_url": "https://www.ufactory.cc/en-us/products/ufactory-xarm-series",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no protection class or safety standard."
+ },
+ {
+  "id": "ufactory-xarm-7",
+  "brand": "ufactory",
+  "family": "xArm",
+  "model": "xArm 7",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 3.5,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 14.3,
+  "tcp_speed_mms": 1000,
+  "source_url": "https://www.ufactory.cc/en-us/products/ufactory-xarm-series",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no protection class or safety standard."
  },
  {
   "id": "universal-robots-ur3e-540",
