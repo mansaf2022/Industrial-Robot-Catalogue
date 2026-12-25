@@ -73,6 +73,8 @@ Address: https://mansaf2022.github.io/Industrial-Robot-Catalogue/ (`site.url` in
 2. Settings, Pages, Source: "GitHub Actions".
 3. Actions, "Publish to GitHub Pages", Run workflow.
 
+Before publishing, `scripts/stamp.mjs` adds a version to every link to our own css, js and font files. GitHub Pages lets browsers keep files for a while, and without the version a returning visitor can get the new page with the old styling. The version is only in the published copy, not in the repository.
+
 `.github/workflows/check.yml` checks pull requests, and `main`. Brand colours in `brands.csv` are provisional.
 
 ## Look
