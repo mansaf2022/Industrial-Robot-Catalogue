@@ -121,9 +121,15 @@ test("industry never changes the result", () => {
 
 test("people nearby keeps cobots only", () => assert.ok(shortlist(robots, { people: "yes" }).fits.every((x) => x.bot.cobot)));
 
-test("order: fewer points to check, then fewer to ask, then smaller", () => {
+test("order: fewer open points, then fewer to check, then smaller", () => {
   const bots = [bot({ id: "x-big", payload_max_kg: 20, repeat_mm: 0.02 }), bot({ id: "x-ask" }), bot({ id: "x-tight", payload_max_kg: 5, repeat_mm: 0.02 }), bot({ id: "x-small", repeat_mm: 0.02 })];
   assert.deepEqual(shortlist(bots, { part: 5, rep: 0.05 }).fits.map((x) => x.bot.id), ["x-small", "x-big", "x-ask", "x-tight"]);
+});
+
+test("a robot with little published data does not lead over one with a single point to check", () => {
+  const full = { repeat_mm: 0.02, mounting: ["floor"], ip_body: ["IP67"], wrist_moment_nm: [30, 30, 10], wrist_inertia_kgm2: [2, 2, 1] };
+  const s = shortlist([bot({ id: "x-thin" }), bot({ id: "x-full", ...full })], { part: 5, dist: 50, rep: 0.05, mount: "floor", wet: "jets" });
+  assert.deepEqual(s.fits.map((x) => [x.bot.id, x.warn, x.unknown]), [["x-full", 1, 0], ["x-thin", 0, 5]]);
 });
 
 test("with equal open points, a robot the maker names for the task comes first", () => {

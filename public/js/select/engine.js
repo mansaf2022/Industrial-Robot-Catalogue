@@ -226,7 +226,8 @@ export function evaluate(c, a, r = derive(a)) {
 
 /**
  * Sort all robots against the answers.
- *  fits      not ruled out, best first: fewest cautions, then fewest unknowns, then those the maker names for the task, then the smallest
+ *  fits      not ruled out, best first: fewest open points (cautions plus unknowns, so a robot
+ *           with little published data can't lead), then fewest cautions, then those the maker names for the task, then the smallest
  *  removed   ruled out by at least one published value
  *  gaps      things asked for that no fitting robot has a value for. Shown once, not on every robot
  *  reasons   per rule: how many robots it removed, and how many it alone removed
@@ -241,7 +242,8 @@ export function shortlist(robots, a) {
   const fits = all.filter((x) => !x.fail), removed = all.filter((x) => x.fail);
   const stated = (x) => (x.bot.uses?.includes(a.task) ? 1 : 0);
   const size = (x) => maxPayload(x.bot) ?? Infinity;
-  fits.sort((x, y) => x.warn - y.warn || x.unknown - y.unknown || stated(y) - stated(x) || size(x) - size(y) || x.bot.reach_mm - y.bot.reach_mm || x.bot.id.localeCompare(y.bot.id));
+  const open = (x) => x.warn + x.unknown;
+  fits.sort((x, y) => open(x) - open(y) || x.warn - y.warn || stated(y) - stated(x) || size(x) - size(y) || x.bot.reach_mm - y.bot.reach_mm || x.bot.id.localeCompare(y.bot.id));
 
   const seen = new Map();
   for (const { checks } of fits) for (const k of checks) {
