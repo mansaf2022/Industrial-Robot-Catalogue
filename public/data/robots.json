@@ -1,5 +1,1826 @@
 [
  {
+  "id": "denso-cobotta",
+  "brand": "denso",
+  "family": "COBOTTA",
+  "model": "COBOTTA",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 0.5,
+  "payload_max_kg": 0.7,
+  "reach_mm": 342.5,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.05,
+  "mass_kg": 4,
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "COBOTTA built-in"
+  ],
+  "safety": "Monitoring on all axes and power and force limiting; PL d, Category 3",
+  "uses": [
+   "pick-place",
+   "screwdriving",
+   "dispensing",
+   "education"
+  ],
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 10218-1",
+   "ISO/TS 15066",
+   "ISO 13849-1"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/collaborative-robots/cobotta/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "0.7 kg only with the wrist pointing down within 10 degrees. IP30 is from the older grand catalogue. The controller is inside the robot.",
+  "networks": [
+   "ethercat",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "denso-cobotta-pro-900",
+  "brand": "denso",
+  "family": "COBOTTA PRO",
+  "model": "COBOTTA PRO 900",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 908,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.03,
+  "mass_kg": 28.5,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CRC9"
+  ],
+  "tcp_speed_mms": 2100,
+  "safety": "Torque, speed and area monitoring; optional touch-sensing soft cover",
+  "uses": [
+   "assembly",
+   "inspection",
+   "pick-place"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "EN ISO 10218-1:2011",
+   "EN ISO 13849-1:2015",
+   "ISO/TS 15066:2016"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/collaborative-robots/cobotta-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Cleanroom class ISO 5 is an option."
+ },
+ {
+  "id": "denso-cobotta-pro-1300",
+  "brand": "denso",
+  "family": "COBOTTA PRO",
+  "model": "COBOTTA PRO 1300",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1303,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.04,
+  "mass_kg": 38,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CRC9"
+  ],
+  "tcp_speed_mms": 2500,
+  "safety": "Torque, speed and area monitoring; optional touch-sensing soft cover",
+  "uses": [
+   "assembly",
+   "inspection",
+   "pick-place"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "EN ISO 10218-1:2011",
+   "EN ISO 13849-1:2015",
+   "ISO/TS 15066:2016"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/collaborative-robots/cobotta-pro",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Cleanroom class ISO 5 is an option. The page prints IP54, ISO 5 and the standards next to the 900; confirm them for the 1300."
+ },
+ {
+  "id": "denso-hm-4a60",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4A60",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-4a70",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4A70",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-4a85",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4A85",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-4aa0",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4AA0",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.45
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-40a0",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-40A0",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 1000,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.25
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-4060",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4060",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.25
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-4070",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4070",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.25
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hm-4085",
+  "brand": "denso",
+  "family": "HM",
+  "model": "HM-4085",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300,
+   400
+  ],
+  "wrist_inertia_kgm2": [
+   0.25
+  ],
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "material-handling"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hm-40-4a/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the splash-proof version. The page prints one value for all arm lengths, so confirm repeatability and cycle time for this length. Inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hs-035a1",
+  "brand": "denso",
+  "family": "HS-A1",
+  "model": "HS-035A1",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   100,
+   150,
+   200,
+   320
+  ],
+  "wrist_inertia_kgm2": [
+   0.1
+  ],
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hs-035-045-055a1/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Splash-proof (IP65) and cleanroom are separate versions. Mass (about 25 kg for the series), inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hs-045a1",
+  "brand": "denso",
+  "family": "HS-A1",
+  "model": "HS-045A1",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 450,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   100,
+   150,
+   200,
+   320
+  ],
+  "wrist_inertia_kgm2": [
+   0.1
+  ],
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hs-035-045-055a1/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Splash-proof (IP65) and cleanroom are separate versions. Mass (about 25 kg for the series), inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hs-055a1",
+  "brand": "denso",
+  "family": "HS-A1",
+  "model": "HS-055A1",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   100,
+   150,
+   200,
+   320
+  ],
+  "wrist_inertia_kgm2": [
+   0.1
+  ],
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hs-035-045-055a1/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Splash-proof (IP65) and cleanroom are separate versions. Mass (about 25 kg for the series), inertia, mounting and test load are from the older grand catalogue.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hsr-048",
+  "brand": "denso",
+  "family": "HSR",
+  "model": "HSR-048",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 480,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   100,
+   200,
+   320,
+   510
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 31,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.28,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hsr-048-055-065/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Splash-proof (IP65) and cleanroom are separate versions. Mass, inertia and test load are from the older grand catalogue. Strokes with bellows: 170 or 290 mm.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hsr-055",
+  "brand": "denso",
+  "family": "HSR",
+  "model": "HSR-055",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.012,
+  "stroke_mm": [
+   100,
+   200,
+   320,
+   510
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 31.5,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.28,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hsr-048-055-065/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Splash-proof (IP65) and cleanroom are separate versions. Mass, inertia and test load are from the older grand catalogue. Strokes with bellows: 170 or 290 mm. The product page leaves some cells empty for this size, so confirm repeatability and cycle time.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-hsr-065",
+  "brand": "denso",
+  "family": "HSR",
+  "model": "HSR-065",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 650,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.012,
+  "stroke_mm": [
+   100,
+   200,
+   320,
+   510
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 32,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/4-axis-robots/hsr-048-055-065/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Splash-proof (IP65) and cleanroom are separate versions. Mass, inertia and test load are from the older grand catalogue. Strokes with bellows: 170 or 290 mm. The product page leaves some cells empty for this size, so confirm repeatability and cycle time.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vla-4025",
+  "brand": "denso",
+  "family": "VLA",
+  "model": "VLA-4025",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 40,
+  "reach_mm": 2503,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "RC9"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vl-2500/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Sloping mounting up to 45 degrees. The page gives 0.06 mm repeatability in its table and 0.02 mm in its text."
+ },
+ {
+  "id": "denso-vla-6022",
+  "brand": "denso",
+  "family": "VLA",
+  "model": "VLA-6022",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 2257,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "RC9"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vl-2500/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Sloping mounting up to 45 degrees. The page gives 0.06 mm repeatability in its table and 0.02 mm in its text."
+ },
+ {
+  "id": "denso-vm-60b1",
+  "brand": "denso",
+  "family": "VM",
+  "model": "VM-60B1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 13,
+  "reach_mm": 1298,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "wrist_inertia_kgm2": [
+   0.36,
+   0.36,
+   0.064
+  ],
+  "mass_kg": 82,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.95,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 5 kg",
+  "uses": [
+   "inspection"
+  ],
+  "industries": [
+   "aerospace",
+   "automotive",
+   "plastics"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vm-6083-60b1/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. The splash-proof version has body IP54 and wrist IP65. The cleanroom version is floor mounted only. Above 11 kg the wrist must point down within 10 degrees.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vm-6083",
+  "brand": "denso",
+  "family": "VM",
+  "model": "VM-6083",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 13,
+  "reach_mm": 1021,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_inertia_kgm2": [
+   0.36,
+   0.36,
+   0.064
+  ],
+  "mass_kg": 82,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.89,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 5 kg",
+  "uses": [
+   "inspection"
+  ],
+  "industries": [
+   "aerospace",
+   "automotive",
+   "plastics"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vm-6083-60b1/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. The splash-proof version has body IP54 and wrist IP65. The cleanroom version is floor mounted only. Above 11 kg the wrist must point down within 10 degrees.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vmb-2515",
+  "brand": "denso",
+  "family": "VMB",
+  "model": "VMB-2515",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1506,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "RC9"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vm-1500-1800/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall and sloping mounting limit the motion. IP67 and cleanroom are separate versions. The page prints payload and repeatability once for both sizes."
+ },
+ {
+  "id": "denso-vmb-2518",
+  "brand": "denso",
+  "family": "VMB",
+  "model": "VMB-2518",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1804,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "RC9"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vm-1500-1800/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Wall and sloping mounting limit the motion. IP67 and cleanroom are separate versions. The page prints payload and repeatability once, next to the VMB-2515; confirm them for this size."
+ },
+ {
+  "id": "denso-vp-5243",
+  "brand": "denso",
+  "family": "VP",
+  "model": "VP-5243",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 3,
+  "reach_mm": 430,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.04,
+   0.01
+  ],
+  "mass_kg": 13,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.99,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "industries": [
+   "medical",
+   "pharma"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vp-5243-6242/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. The maximum load is for the wrist pointing down within 45 degrees. Inertia is for axes 5 and 6.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vp-6242",
+  "brand": "denso",
+  "family": "VP",
+  "model": "VP-6242",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 2.5,
+  "reach_mm": 432,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.03,
+   0.03,
+   0.007
+  ],
+  "mass_kg": 15,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.99,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "industries": [
+   "medical",
+   "pharma"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vp-5243-6242/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. The maximum load is for the wrist pointing down within 45 degrees.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-050",
+  "brand": "denso",
+  "family": "VS",
+  "model": "VS-050",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 505,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   6.66,
+   6.66,
+   3.13
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.05
+  ],
+  "mass_kg": 27,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "environments": [
+   "cleanroom",
+   "esd",
+   "explosion-proof"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vs-050-060/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. Splash-proof version: body IP54, wrist IP65; protected version: IP67. Cleanroom needs the matching version. ESD and ATEX versions are named without a class. Wall mounting limits the motion range.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-050s2",
+  "brand": "denso",
+  "family": "VS",
+  "model": "VS-050S2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 520,
+  "reach_basis": "not-stated",
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "Not stated on the page",
+  "uses": [
+   "assembly",
+   "palletising",
+   "material-handling"
+  ],
+  "industries": [
+   "pharma",
+   "medical"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/pharmaceutical-medical-robots/vs-050s2/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Made for pharmaceutical use: withstands hydrogen peroxide vapour (35%) and UV, GMP design. The page gives no repeatability or cleanroom class. The controller is taken from the VS series.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-060",
+  "brand": "denso",
+  "family": "VS",
+  "model": "VS-060",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 605,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   6.66,
+   6.66,
+   3.13
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.05
+  ],
+  "mass_kg": 28,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "environments": [
+   "cleanroom",
+   "esd",
+   "explosion-proof"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vs-050-060/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. Splash-proof version: body IP54, wrist IP65; protected version: IP67. Cleanroom needs the matching version. ESD and ATEX versions are named without a class. Wall mounting limits the motion range.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-068",
+  "brand": "denso",
+  "family": "VS",
+  "model": "VS-068",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 710,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   16.2,
+   16.2,
+   6.86
+  ],
+  "wrist_inertia_kgm2": [
+   0.45,
+   0.45,
+   0.1
+  ],
+  "mass_kg": 49,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly",
+   "inspection",
+   "material-handling",
+   "machine-tending",
+   "packing",
+   "palletising"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "explosion-proof"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vs-068-087/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. Splash-proof version: body IP54, wrist IP65; protected version: IP67. Cleanroom needs the matching version. ESD and ATEX versions are named without a class. Wall mounting limits the motion range.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-087",
+  "brand": "denso",
+  "family": "VS",
+  "model": "VS-087",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 905,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_moment_nm": [
+   16.2,
+   16.2,
+   6.86
+  ],
+  "wrist_inertia_kgm2": [
+   0.45,
+   0.45,
+   0.1
+  ],
+  "mass_kg": 51,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.34,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly",
+   "inspection",
+   "material-handling",
+   "machine-tending",
+   "packing",
+   "palletising"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "explosion-proof"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vs-068-087/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. Splash-proof version: body IP54, wrist IP65; protected version: IP67. Cleanroom needs the matching version. ESD and ATEX versions are named without a class. Wall mounting limits the motion range.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-6556",
+  "brand": "denso",
+  "family": "VS-6",
+  "model": "VS-6556",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 653,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   0.413,
+   0.413,
+   0.063
+  ],
+  "mass_kg": 35,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "inspection",
+   "assembly"
+  ],
+  "industries": [
+   "automotive",
+   "plastics"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vs-6556-6577/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. Splash-proof version: body IP54, wrist IP65; protected version: IP67. Cleanroom needs the matching version. 7 kg is for the wrist pointing down within 45 degrees, otherwise 6 kg.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "denso-vs-6577",
+  "brand": "denso",
+  "family": "VS-6",
+  "model": "VS-6577",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 854,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "wrist_inertia_kgm2": [
+   0.413,
+   0.413,
+   0.063
+  ],
+  "mass_kg": 36,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP54",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "RC8A"
+  ],
+  "cycle_s": 0.59,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "inspection",
+   "assembly"
+  ],
+  "industries": [
+   "automotive",
+   "plastics"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/5-and-6-axis-robots/vs-6556-6577/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Mass and wrist limits are from the older DENSO grand catalogue. Splash-proof version: body IP54, wrist IP65; protected version: IP67. Cleanroom needs the matching version. 7 kg is for the wrist pointing down within 45 degrees, otherwise 6 kg. The product page shows 0.02 mm repeatability; two DENSO catalogues show 0.03 mm.",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ]
+ },
+ {
   "id": "epson-ax6-a901",
   "brand": "epson",
   "family": "AX Series",

@@ -573,5 +573,72 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Mass 86 kg. PROFIBUS and CC-Link client are options, but the page does not say on which versions. Safe speed, stop, tool and zone are modular options (SIL 3 / PL e). An industrial chassis gives IP54; it is not on every version."
+ },
+ {
+  "brand": "denso",
+  "name": "RC8A",
+  "networks": [
+   "devicenet",
+   "profibus",
+   "profinet",
+   "cc-link",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-zone"
+  ],
+  "io_in": 16,
+  "io_out": 15,
+  "cabinets": [
+   "357 x 320 x 94"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://www.densorobotics-europe.com/fileadmin/Brochures/DENSO_Robotics_Europe_Brochure_2026.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks need an expansion board. Mass about 10 kg. The Safety Motion version is 411 x 320 x 94 mm and about 11 kg; the position limit function (SLP) belongs to it."
+ },
+ {
+  "brand": "denso",
+  "name": "RC9",
+  "io_in": 20,
+  "io_out": 20,
+  "source_url": "https://www.densorobotics-europe.com/fileadmin/Brochures/DENSO_Robotics_Europe_Brochure_2026.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Built on Beckhoff TwinCAT. The brochure says fieldbus and industrial Ethernet without naming them here. Controls up to 4 arms or 32 axes."
+ },
+ {
+  "brand": "denso",
+  "name": "CRC9",
+  "options": [
+   "vision"
+  ],
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/collaborative-robots/cobotta-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Compact controller for COBOTTA PRO, based on the RC9."
+ },
+ {
+  "brand": "denso",
+  "name": "COBOTTA built-in",
+  "networks": [
+   "ethercat",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "io_in": 20,
+  "io_out": 20,
+  "source_url": "https://www.densorobotics-europe.com/product-overview/products/collaborative-robots/cobotta/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The controller is inside the robot. Networks need the optional fieldbus adapter."
  }
 ]

@@ -33,5 +33,12 @@
   "country": "Switzerland",
   "website": "https://www.staubli.com",
   "colour_hex": "#FF6600"
+ },
+ {
+  "id": "denso",
+  "name": "DENSO",
+  "country": "Japan",
+  "website": "https://www.densorobotics-europe.com",
+  "colour_hex": "#DC0032"
  }
 ]
