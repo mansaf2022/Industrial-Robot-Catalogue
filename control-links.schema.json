@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "control-links.schema.json",
+  "title": "Control link record",
+  "description": "One row of data/control-links.csv: a published way to control some robots of one brand from outside, or from a PLC built into the robot controller. The scope is every robot of the brand that meets all of controllers, families and robots that are filled in. No prices.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "brand", "method", "route", "maker_controller_stays", "source_url", "checked", "verify"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "brand": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "Brand id from data/brands.csv"},
+    "method": {"type": "string", "minLength": 1, "description": "Name the maker gives it"},
+    "route": {"enum": ["commands", "drives", "built-in"], "description": "commands: the robot controller plans the moves that a PLC asks for. drives: the outside controller plans the moves. built-in: a PLC runs inside the robot controller"},
+    "maker_controller_stays": {"type": "boolean", "description": "Is the robot maker's controller still needed?"},
+    "controllers": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Robot controllers in scope, as in the robots' controller column"},
+    "families": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Robot families in scope"},
+    "robots": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Robot ids in scope"},
+    "excluded_families": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Families in that scope that the maker rules out"},
+    "excluded_note": {"type": "string", "description": "What the maker says about them"},
+    "outside_controllers": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Ids from data/outside-controllers.csv"},
+    "networks": {"type": "array", "items": {"enum": ["profinet", "ethernet-ip", "ethercat", "modbus-tcp", "cc-link", "cc-link-ie", "devicenet", "profibus"]}, "minItems": 1, "description": "Networks the source names for this link"},
+    "requirements": {"type": "string", "description": "Options, versions and licences"},
+    "source_url": {"type": "string", "format": "uri"},
+    "more_sources": {"type": "array", "items": {"type": "string", "format": "uri"}, "minItems": 1, "description": "Other pages the row uses"},
+    "checked": {"type": "string", "format": "date"},
+    "verify": {"type": "boolean"},
+    "notes": {"type": "string"}
+  }
+}

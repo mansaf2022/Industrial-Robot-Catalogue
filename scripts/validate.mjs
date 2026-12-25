@@ -4,12 +4,15 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { linkScope } from "../public/js/ui/control.js";
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 export const schema = JSON.parse(readFileSync(join(ROOT, "schema.json"), "utf8"));
 export const COLUMNS = Object.keys(schema.properties);
 export const controllerSchema = JSON.parse(readFileSync(join(ROOT, "controllers.schema.json"), "utf8"));
-const NOT_BRAND_FILES = ["brands.csv", "controllers.csv"];
+const outsideSchema = JSON.parse(readFileSync(join(ROOT, "outside-controllers.schema.json"), "utf8"));
+const linkSchema = JSON.parse(readFileSync(join(ROOT, "control-links.schema.json"), "utf8"));
+const NOT_BRAND_FILES = ["brands.csv", "controllers.csv", "outside-controllers.csv", "control-links.csv"];
 /** Facts a robot takes over from its controllers. */
 export const FROM_CONTROLLER = ["networks", "options", "safety_functions", "safety_standards"];
 const BRAND_COLUMNS = ["id", "name", "country", "website", "colour_hex"];
@@ -151,7 +154,9 @@ export function loadData(dataDir = join(ROOT, "data")) {
   const known = new Set(controllers.map((c) => controllerKey(c.brand, c.name)));
   const unknown = new Set(robots.flatMap((r) => (r.controller || []).map((n) => controllerKey(r.brand, n))).filter((k) => !known.has(k)));
   unknown.forEach((k) => warnings.push(`controllers.csv: no row for ${k}`));
-  return { brands, controllers, robots: robots.map(({ _where, ...c }) => c), errors, warnings };
+  const outside = loadTable(dataDir, "outside-controllers.csv", outsideSchema, errors, sharedRuleErrors);
+  const links = loadTable(dataDir, "control-links.csv", linkSchema, errors, (l) => linkErrors(l, { brandIds, robots, outside }));
+  return { brands, controllers, outside, links, robots: robots.map(({ _where, ...c }) => c), errors, warnings };
 }
 
 // ---------- controllers ----------
@@ -174,6 +179,40 @@ function loadControllers(dataDir, brandIds, errors) {
     errs.forEach((e) => errors.push(`${file}:${line}: ${e}`));
     return rec;
   });
+}
+
+// ---------- outside controllers and control links ----------
+function loadTable(dataDir, file, sch, errors, rules) {
+  const { header, records } = parseCSV(readFileSync(join(dataDir, file), "utf8"));
+  for (const h of header) if (!sch.properties[h]) errors.push(`${file}: unknown column "${h}"`);
+  const seen = new Set();
+  return records.map(({ line, cells }) => {
+    const rec = coerce(cells, sch);
+    const errs = [];
+    check(sch, rec, "", errs);
+    if (seen.has(rec.id)) errs.push(`duplicate id "${rec.id}"`);
+    seen.add(rec.id);
+    errs.push(...rules(rec));
+    errs.forEach((e) => errors.push(`${file}:${line} (${rec.id}): ${e}`));
+    return rec;
+  });
+}
+
+/** Every name in a link must exist, so that a typo can't quietly drop robots from its scope. */
+export function linkErrors(link, { brandIds, robots, outside }) {
+  const e = sharedRuleErrors(link);
+  if (!brandIds.has(link.brand)) e.push(`brand "${link.brand}" is not in brands.csv`);
+  const mine = robots.filter((r) => r.brand === link.brand);
+  const known = {
+    controllers: mine.flatMap((r) => r.controller || []), families: mine.map((r) => r.family), robots: mine.map((r) => r.id),
+    excluded_families: mine.map((r) => r.family), outside_controllers: outside.map((o) => o.id),
+  };
+  for (const [k, names] of Object.entries(known)) for (const n of link[k] || []) if (!names.includes(n)) e.push(`${k}: "${n}" is not in the data`);
+  if (link.route === "built-in" ? link.outside_controllers : !link.outside_controllers) e.push("outside_controllers: needed for every route except built-in");
+  if (link.route !== "drives" && link.maker_controller_stays === false) e.push(`route ${link.route} always needs the maker's controller`);
+  if (link.excluded_families && !link.excluded_note) e.push("excluded_families needs excluded_note");
+  if (!mine.some((r) => linkScope(link, r) === "in")) e.push("no robot is in its scope");
+  return e;
 }
 
 /** The robot with its controllers' networks, options and safety facts added to its own. */

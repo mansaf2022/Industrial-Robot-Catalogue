@@ -1,6 +1,7 @@
 // Static, crawlable pages generated from the data (build step 5):
 //   public/robot/<id>.html   one page per robot (title, description, canonical, Open Graph, JSON-LD)
 //   public/robots.html       list of every robot, grouped by category and brand
+//   public/controllers.html  outside controllers, the robots they can work with, and the makers' own controllers
 //   public/sitemap.xml, public/robots.txt
 // and refreshes the <!-- seo:start --> … <!-- seo:end --> block in index.html and about.html.
 // Reuses the browser modules (spec rows, key specs) so the static and live pages always agree.
@@ -9,6 +10,7 @@ import { join } from "node:path";
 import { esc, typeLabel, CATEGORIES, inCategory, brandStyle } from "../public/js/util.js";
 import { specRows, missing, reachDrawing, COBOT_NOTE } from "../public/js/ui/detail.js";
 import { keySpec } from "../public/js/ui/table.js";
+import { controlCard, linkFacts, linkScope, networkNames, outsideName, sources, verifyTag, ROUTES } from "../public/js/ui/control.js";
 
 const SITE = "Industrial Robot Catalogue";
 
@@ -73,6 +75,7 @@ ${THEME_BOOT}
     <a href="${up}index.html#/select">Find a robot</a>
     <a href="${up}index.html#/finder">All robots</a>
     <a href="${up}index.html#/compare">Compare</a>
+    <a href="${up}controllers.html" data-view="controllers">Controllers</a>
     <a href="${up}about.html" data-view="about">About</a>
   </nav>
   <button type="button" id="theme" class="icon-btn" aria-label="Switch theme">☾</button>
@@ -88,6 +91,7 @@ function footer(meta, up) {
   return `<footer class="foot">
   <span>Data last updated: <strong>${fmtDate(meta.built)}</strong> · ${meta.count} robots · ${meta.brands} brands</span>
   <a href="${up}robots.html">All robots</a>
+  <a href="${up}controllers.html">Controllers</a>
   <a href="${up}about.html">About, method &amp; reporting errors</a>
   <span class="muted">Independent reference, not affiliated with any manufacturer. Specs may contain errors. Always confirm with the datasheet.</span>
   <span class="muted">© 2026 Industrial Robot Catalogue · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a></span>
@@ -95,7 +99,7 @@ function footer(meta, up) {
 }
 
 function robotPage(c, b, ctx) {
-  const { meta, base, image, robots, brandMap } = ctx;
+  const { meta, base, image, robots, brandMap, links, outside } = ctx;
   const name = `${b.name} ${c.model}`;
   const title = `${name} specs – ${typeLabel(c)} | ${SITE}`;
   const desc = clip(`${name} (${c.family}, ${typeLabel(c).toLowerCase()}): ${keySpec(c)}. Full specs with source link.`, 158);
@@ -142,6 +146,7 @@ function robotPage(c, b, ctx) {
         return `<li style="${brandStyle(rb)}"><a href="${r.id}.html"><span class="brand-tag"><i></i>${esc(rb.name)}</span> <strong>${esc(r.model)}</strong></a><span class="muted small">${esc(keySpec(r))}</span></li>`;
       }).join("")}</ul>` : ""}
     </section>
+    ${controlCard(c, links, outside, { up: "../", h: "h2" })}
   </div>
 </main>
 ${footer(meta, "../")}`;
@@ -170,6 +175,61 @@ ${footer(meta, "")}`;
   return shell({ title, desc, body, depth: 0, url: base && `${base}/robots.html`, image });
 }
 
+const KINDS = { plc: "PLC", cnc: "CNC", "pc-based": "PC-based controller", software: "Control software" };
+
+function controllersPage(ctx) {
+  const { meta, base, image, robots, brandMap, controllers, outside, links } = ctx;
+  const title = `Robot controllers and PLCs: ports, networks and compatible robots | ${SITE}`;
+  const desc = clip(`PLCs and controllers from Siemens, Rockwell Automation, Beckhoff and CODESYS, with ports and networks, and the industrial robots they can work with. Every link has a source.`, 158);
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const kv = (rows) => `<dl class="kv">${rows.filter(([, v]) => v).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
+  const temp = (c) => (c.temp_min_c != null && c.temp_max_c != null ? `${c.temp_min_c} to ${c.temp_max_c} °C` : "");
+  const notStated = (o) => [!o.ports && "ports", !o.networks && "networks", !o.supply && "supply", o.temp_min_c == null && "temperature", !o.lifecycle && "lifecycle status"].filter(Boolean).join(", ");
+  const scope = (l) => {
+    const n = robots.filter((r) => linkScope(l, r) === "in").length;
+    const by = [l.controllers && `controller ${l.controllers.join(", ")}`, l.families && `family ${l.families.join(", ")}`, l.excluded_families && `not ${l.excluded_families.join(", ")}`].filter(Boolean).join("; ");
+    return `${n} robot${n === 1 ? "" : "s"}${by ? ` (${by})` : ""}`;
+  };
+  const outsideCards = outside.map((o) => {
+    const brands = [...new Set(links.filter((l) => l.outside_controllers?.includes(o.id)).map((l) => l.brand))].map((id) => brandMap.get(id)).sort(byName);
+    return `<article class="ctl-link" id="${o.id}"><h3>${esc(outsideName(o))}${verifyTag(o)}</h3>
+      ${kv([["Type", KINDS[o.kind]], ["Ports", o.ports?.join("; ")], ["Networks", networkNames(o.networks)], ["Robot functions", o.robot_support], ["Supply", o.supply], ["Temperature", temp(o)], ["Protection", o.ip], ["Lifecycle status", o.lifecycle], ["Not found", notStated(o)], ["Notes", o.notes]])}
+      <p class="ctl-brands">${brands.length ? `Robot brands: ${brands.map((b) => `<a href="#links-${b.id}">${esc(b.name)}</a>`).join(", ")}` : "No robot link recorded yet."}</p>
+      <p class="note">${sources(o)}</p></article>`;
+  }).join("");
+  const linkBrands = [...new Set(links.map((l) => l.brand))].map((id) => brandMap.get(id)).sort(byName);
+  const linkCards = linkBrands.map((b) => `<div id="links-${b.id}"><h3 class="brand-h" style="${brandStyle(b)}"><i></i>${esc(b.name)}</h3>
+    ${links.filter((l) => l.brand === b.id).map((l) => `<details class="ctl-link"><summary><strong>${esc(l.method)}</strong>${verifyTag(l)} <span class="muted small">${esc([...new Set((l.outside_controllers || []).map((id) => outside.find((o) => o.id === id).maker))].join(", ") || "Built in")} · ${esc(scope(l))}</span></summary>
+      ${kv([["How", ROUTES[l.route].title], ...linkFacts(l, outside, l.controllers)])}
+      <p class="ctl-brands">Robots: ${robots.filter((r) => linkScope(l, r) === "in").map((r) => `<a href="robot/${r.id}.html">${esc(r.model)}</a>`).join(", ")}</p>
+      ${l.excluded_note ? `<p class="note">${esc(l.excluded_note)}</p>` : ""}
+      <p class="note">${sources(l)}</p></details>`).join("")}</div>`).join("");
+  const own = [...new Set(controllers.map((c) => c.brand))].map((id) => brandMap.get(id)).sort(byName).map((b) => {
+    const mine = controllers.filter((c) => c.brand === b.id);
+    return `<details class="ctl-link"><summary><strong>${esc(b.name)}</strong> <span class="muted small">${mine.length} controller${mine.length === 1 ? "" : "s"}</span></summary>
+      ${mine.map((c) => {
+        const n = robots.filter((r) => r.brand === c.brand && r.controller?.includes(c.name)).length;
+        return `<h4>${esc(c.name)}${verifyTag(c)}</h4>
+        ${kv([["Robots", String(n)], ["Networks", networkNames(c.networks)], ["Digital inputs / outputs", c.io_in != null && c.io_out != null ? `${c.io_in} / ${c.io_out}` : ""], ["Supply", c.supply], ["Cabinet (mm)", c.cabinets?.join("; ")], ["Temperature", temp(c)], ["Protection", c.ip], ["Notes", c.notes]])}
+        <p class="note">${sources(c)}</p>`;
+      }).join("")}</details>`;
+  }).join("");
+  const body = `<main id="main" class="page about controllers" tabindex="-1">
+  <div class="page-head"><h1>Controllers and PLCs</h1><p class="muted">Controllers from other makers, the robots they can work with, and the robot makers' own controllers.</p></div>
+  <section class="card"><h2 class="h3">How to read this page</h2>
+    <dl class="kv">${Object.values(ROUTES).map((r) => `<dt>${esc(r.title)}</dt><dd>${esc(r.text)}</dd>`).join("")}</dl>
+    <p>This is a first list. A robot or controller that isn't here is <strong>not ruled out</strong>: ask the maker. Networks include options that cost extra. Lifecycle status is from the date checked, so look again before you order. Most robot makers name a PLC maker or family, not a model. The models here are examples: confirm the exact one.</p>
+    <p>The safety functions, warranty and CE documents can change when you use another controller. Agree them with the robot maker first.</p>
+    <p class="ctl-brands"><a href="#outside">Outside controllers</a> · <a href="#links">Which robots they work with</a> · <a href="#makers">Robot makers' own controllers</a></p>
+  </section>
+  <section class="card" id="outside"><h2 class="h3">Outside controllers <span class="count">${outside.length}</span></h2><div class="ctl-grid">${outsideCards}</div></section>
+  <section class="card" id="links"><h2 class="h3">Which robots they work with <span class="count">${links.length} links, ${linkBrands.length} brands</span></h2>${linkCards}</section>
+  <section class="card" id="makers"><h2 class="h3">Robot makers' own controllers <span class="count">${controllers.length}</span></h2>${own}</section>
+</main>
+${footer(meta, "")}`;
+  return shell({ title, desc, body, depth: 0, url: base && `${base}/controllers.html`, image }).replace('data-view="controllers"', 'data-view="controllers" aria-current="page"');
+}
+
 /** Replace the seo block in a hand-written page, using its own <title> and description. */
 function refreshSeo(file, url, image) {
   if (!existsSync(file)) return;
@@ -187,7 +247,7 @@ function refreshSeo(file, url, image) {
   writeFileSync(file, html);
 }
 
-export function writePages({ root, robots, brands, meta, settings }) {
+export function writePages({ root, robots, brands, controllers, outside, links, meta, settings }) {
   const pub = join(root, "public");
   const base = (settings.site?.url || "").trim().replace(/\/+$/, "");
   const warnings = [];
@@ -195,7 +255,7 @@ export function writePages({ root, robots, brands, meta, settings }) {
   else if (!/^https:\/\//.test(base)) warnings.push(`site.url "${base}" should start with https://`);
   const image = base && existsSync(join(pub, "og-image.png")) ? `${base}/og-image.png` : null;
   const brandMap = new Map(brands.map((b) => [b.id, b]));
-  const ctx = { meta, base, image, robots, brandMap };
+  const ctx = { meta, base, image, robots, brandMap, controllers, outside, links };
 
   // Robot pages: start from an empty folder so deleted robots don't leave stale pages.
   const botDir = join(pub, "robot");
@@ -203,6 +263,7 @@ export function writePages({ root, robots, brands, meta, settings }) {
   mkdirSync(botDir, { recursive: true });
   for (const c of robots) writeFileSync(join(botDir, `${c.id}.html`), robotPage(c, brandMap.get(c.brand), ctx));
   writeFileSync(join(pub, "robots.html"), listPage(ctx));
+  writeFileSync(join(pub, "controllers.html"), controllersPage(ctx));
 
   // 404: GitHub Pages serves it for any missing path at any depth, so pin links to the site root.
   const notFound = shell({
@@ -220,7 +281,7 @@ ${footer(meta, "")}`,
   // Sitemap + robots.
   const day = meta.built.slice(0, 10);
   if (base) {
-    const urls = [[`${base}/`, day], [`${base}/robots.html`, day], [`${base}/about.html`, day],
+    const urls = [[`${base}/`, day], [`${base}/robots.html`, day], [`${base}/controllers.html`, day], [`${base}/about.html`, day],
       ...robots.map((c) => [`${base}/robot/${c.id}.html`, c.checked])];
     writeFileSync(join(pub, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${esc(u)}</loc><lastmod>${d}</lastmod></url>`).join("\n")}\n</urlset>\n`);
   } else rmSync(join(pub, "sitemap.xml"), { force: true });
@@ -228,5 +289,5 @@ ${footer(meta, "")}`,
 
   refreshSeo(join(pub, "index.html"), base && `${base}/`, image);
   refreshSeo(join(pub, "about.html"), base && `${base}/about.html`, image);
-  return { pages: robots.length + 1, warnings };
+  return { pages: robots.length + 2, warnings };
 }

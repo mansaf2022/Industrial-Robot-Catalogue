@@ -34,6 +34,8 @@ const json = (v) => JSON.stringify(v, null, 1) + "\n";
 writeFileSync(join(out, "robots.json"), json(robots));
 writeFileSync(join(out, "brands.json"), json(data.brands));
 writeFileSync(join(out, "controllers.json"), json(data.controllers));
+writeFileSync(join(out, "outside-controllers.json"), json(data.outside));
+writeFileSync(join(out, "control-links.json"), json(data.links));
 writeFileSync(join(out, "meta.json"), json(meta));
 
 // Site settings for the browser.
@@ -43,8 +45,8 @@ if (settings.site?.feedback_form && !formUrl(settings.site.feedback_form, { a: {
   console.warn("WARN  settings.json feedback_form is ignored: it must be a full docs.google.com/forms pre-filled link with TEST as the answer to fill in.");
 
 // Static robot pages, list page, sitemap, robots, SEO tags.
-const pages = writePages({ root: ROOT, robots, brands: data.brands, meta, settings });
+const pages = writePages({ root: ROOT, robots, brands: data.brands, controllers: data.controllers, outside: data.outside, links: data.links, meta, settings });
 pages.warnings.forEach((w) => console.warn("WARN  " + w));
-console.log(`Wrote ${pages.pages} static pages (robot/*.html, robots.html)${settings.site?.url ? " + sitemap.xml" : ""}`);
+console.log(`Wrote ${pages.pages} static pages (robot/*.html, robots.html, controllers.html)${settings.site?.url ? " + sitemap.xml" : ""}`);
 
 console.log(`\nBuilt ${robots.length} robots from ${data.brands.length} brands -> public/data/ (${builtAt})`);

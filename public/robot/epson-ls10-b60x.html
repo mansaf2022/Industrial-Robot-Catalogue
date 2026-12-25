@@ -29,6 +29,7 @@
     <a href="../index.html#/select">Find a robot</a>
     <a href="../index.html#/finder">All robots</a>
     <a href="../index.html#/compare">Compare</a>
+    <a href="../controllers.html" data-view="controllers">Controllers</a>
     <a href="../about.html" data-view="about">About</a>
   </nav>
   <button type="button" id="theme" class="icon-btn" aria-label="Switch theme">☾</button>
@@ -65,11 +66,23 @@
     <text x="370" y="218" text-anchor="middle" class="small">1.8 m</text></svg></div>
       <h2 class="h3" style="margin-top:16px">Related robots</h2><ul class="related"><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls3-b401.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS3-B401</strong></a><span class="muted small">1 rated, 3 max kg · 400 mm reach · ±0.01 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls6-b502.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS6-B502</strong></a><span class="muted small">2 rated, 6 max kg · 500 mm reach · ±0.02 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls6-b602.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS6-B602</strong></a><span class="muted small">2 rated, 6 max kg · 600 mm reach · ±0.02 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls6-b702.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS6-B702</strong></a><span class="muted small">2 rated, 6 max kg · 700 mm reach · ±0.02 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls10-b70x.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS10-B70X</strong></a><span class="muted small">5 rated, 10 max kg · 700 mm reach · ±0.02 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls10-b80x.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS10-B80X</strong></a><span class="muted small">5 rated, 10 max kg · 800 mm reach · ±0.025 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls20-b804.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS20-B804</strong></a><span class="muted small">10 rated, 20 max kg · 800 mm reach · ±0.025 mm</span></li><li style="--bl:#003399;--bd:#1A66FF;--bli:#ffffff;--bdi:#ffffff;--braw:#003399;--brawi:#ffffff"><a href="epson-ls20-ba04.html"><span class="brand-tag"><i></i>Epson Robots</span> <strong>LS20-BA04</strong></a><span class="muted small">10 rated, 20 max kg · 1,000 mm reach · ±0.025 mm</span></li></ul>
     </section>
+    <section class="card control-card"><h2 class="h3">Other controllers and PLCs</h2>
+    <div class="ctl-group"><h4>A PLC commands the robot</h4><p class="muted small">The PLC sends the moves, and the robot maker&#39;s controller carries them out. You still need that controller.</p>
+      <div class="ctl-link"><strong>Epson function blocks (add-on instructions)</strong> <span class="verify" title="The sources leave something open. See the note.">verify</span>
+        <dl class="kv"><dt>Works with</dt><dd>Rockwell Automation</dd><dt>Examples listed here</dt><dd>Rockwell Automation CompactLogix 5380, 5069-L320ERM; Rockwell Automation ControlLogix 5580</dd><dt>Network</dt><dd>EtherNet/IP</dd><dt>Maker&#39;s controller</dt><dd>Still needed: RC90B</dd><dt>Also needed</dt><dd>Studio 5000, EPSON RC+ 7.5.0 or later, controller firmware 7.5.0.0 (T and VT: 7.5.50.0) or later, and an EtherNet/IP board</dd><dt>Note</dt><dd>Works with one robot only. To verify: Epson&#39;s documents disagree about the N Series, and no Logix model is named.</dd></dl>
+        <p class="note">Source: <a href="https://download.epson.biz/robots/ww/data/pdf/en/PLC_FB.pdf" target="_blank" rel="noopener noreferrer">download.epson.biz</a>, <a href="https://epson.com/For-Work/Robots/Software/Epson-Add-On-Instructions/p/R19NZ901JV" target="_blank" rel="noopener noreferrer">epson.com</a> · checked 2026-12-25</p></div><div class="ctl-link"><strong>Epson function blocks</strong>
+        <dl class="kv"><dt>Works with</dt><dd>CODESYS</dd><dt>Examples listed here</dt><dd>CODESYS Control with SoftMotion</dd><dt>Network</dt><dd>EtherCAT</dd><dt>Maker&#39;s controller</dt><dd>Still needed: RC90B</dd><dt>Also needed</dt><dd>EPSON RC+ 7.5.1 or later, controller firmware 7.5.1.0 (T and VT: 7.5.51.0) or later, and an EtherCAT board</dd><dt>Note</dt><dd>Works with one robot only.</dd></dl>
+        <p class="note">Source: <a href="https://download.epson.biz/robots/ww/data/pdf/en/PLC_FB.pdf" target="_blank" rel="noopener noreferrer">download.epson.biz</a> · checked 2026-12-25</p></div></div>
+    
+    <p class="note">The robot's own controller offers EtherNet/IP, PROFINET, EtherCAT, DeviceNet, PROFIBUS, CC-Link, as standard or as an option. A PLC on the same network can normally start programs and exchange signals. That is not the same as the PLC controlling the moves.</p>
+    <p class="note">A link is recorded for a controller or a robot family. Confirm it for your exact robot and software version. <a href="../controllers.html">All controllers and how to read this</a></p>
+  </section>
   </div>
 </main>
 <footer class="foot">
   <span>Data last updated: <strong>25 Dec 2026</strong> · 1534 robots · 48 brands</span>
   <a href="../robots.html">All robots</a>
+  <a href="../controllers.html">Controllers</a>
   <a href="../about.html">About, method &amp; reporting errors</a>
   <span class="muted">Independent reference, not affiliated with any manufacturer. Specs may contain errors. Always confirm with the datasheet.</span>
   <span class="muted">© 2026 Industrial Robot Catalogue · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a></span>
