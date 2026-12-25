@@ -12198,8 +12198,8 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12253,8 +12253,8 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12273,7 +12273,7 @@
   "payload_max_kg": 6,
   "reach_mm": 1800,
   "reach_basis": "not-stated",
-  "repeat_mm": 0.02,
+  "repeat_mm": 0.05,
   "mass_kg": 41.5,
   "mounting": [
    "floor",
@@ -12309,7 +12309,7 @@
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "notes": "Uses and industries are stated for the series, welding included. Repeatability differs between the series page (0.02 mm) and the June 2026 brochure (0.05 mm); the larger value is shown.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12364,7 +12364,7 @@
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "notes": "Uses and industries are stated for the series, welding included. Repeatability differs between the series page (0.05 mm) and the June 2026 brochure (0.02 mm); the larger value is shown.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12418,8 +12418,8 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12473,8 +12473,8 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12528,8 +12528,8 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12583,8 +12583,8 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12617,6 +12617,14 @@
   "controller": [
    "Dobot CRA controller"
   ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   180,
+   180,
+   180
+  ],
   "tcp_speed_mms": 5500,
   "safety": "PL d Category 3, more than 20 safety functions",
   "uses": [
@@ -12639,7 +12647,7 @@
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "notes": "Uses and industries are stated for the series, welding included. The brochure allows 25 kg for palletising. The CR20A page gives 2 m/s and upright mounting only, but the series page and brochure give 5.5 m/s; confirm both.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
@@ -12693,13 +12701,103 @@
   ],
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "Uses and industries are stated for the series, welding included. Parts of the table were out of line in the text read; confirm the values.",
+  "verify": false,
+  "notes": "Uses and industries are stated for the series, welding included. Values match in the series page and the June 2026 brochure.",
   "networks": [
    "modbus-tcp",
    "ethernet-ip",
    "profinet"
   ]
+ },
+ {
+  "id": "dobot-cr5ap",
+  "brand": "dobot",
+  "family": "CRA-IP68",
+  "model": "CR5AP",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "ip_body": [
+   "IP68"
+  ],
+  "tcp_speed_mms": 2000,
+  "uses": [
+   "machine-tending",
+   "dispensing",
+   "material-handling"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-ip68-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The speed is the series maximum. Repeatability, mass and temperature are from the June 2026 brochure. Six axes are taken from the CRA series."
+ },
+ {
+  "id": "dobot-cr10ap",
+  "brand": "dobot",
+  "family": "CRA-IP68",
+  "model": "CR10AP",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 40,
+  "ip_body": [
+   "IP68"
+  ],
+  "tcp_speed_mms": 2000,
+  "uses": [
+   "machine-tending",
+   "dispensing",
+   "material-handling"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-ip68-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The speed is the series maximum. Repeatability, mass and temperature are from the June 2026 brochure. Six axes are taken from the CRA series."
+ },
+ {
+  "id": "dobot-cr20ap",
+  "brand": "dobot",
+  "family": "CRA-IP68",
+  "model": "CR20AP",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 73,
+  "ip_body": [
+   "IP68"
+  ],
+  "tcp_speed_mms": 2000,
+  "uses": [
+   "machine-tending",
+   "dispensing",
+   "material-handling"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-ip68-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The arm is IP68 but not meant for long use under water; the control cabinet is IP54. The speed is the series maximum. Repeatability, mass and temperature are from the June 2026 brochure. Six axes are taken from the CRA series."
  },
  {
   "id": "dobot-cr5af",
@@ -12714,13 +12812,22 @@
   "reach_mm": 900,
   "reach_basis": "not-stated",
   "repeat_mm": 0.02,
+  "mass_kg": 25.5,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "options": [
    "force-sensing"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-craf-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "CRA robot with a six-axis force sensor at the flange. The page gives no mass or protection class, and six axes are taken from the CRA series."
+  "notes": "CRA robot with a six-axis force sensor at the flange. Six axes are taken from the CRA series. \"Forward installation\" in the brochure is read as floor mounting."
  },
  {
   "id": "dobot-cr10af",
@@ -12735,13 +12842,22 @@
   "reach_mm": 1300,
   "reach_basis": "not-stated",
   "repeat_mm": 0.03,
+  "mass_kg": 40.5,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "options": [
    "force-sensing"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-craf-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "CRA robot with a six-axis force sensor at the flange. The page gives no mass or protection class, and six axes are taken from the CRA series."
+  "notes": "CRA robot with a six-axis force sensor at the flange. Six axes are taken from the CRA series. \"Forward installation\" in the brochure is read as floor mounting."
  },
  {
   "id": "dobot-cr20af",
@@ -12756,13 +12872,240 @@
   "reach_mm": 1700,
   "reach_basis": "not-stated",
   "repeat_mm": 0.05,
+  "mass_kg": 74,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "options": [
    "force-sensing"
   ],
-  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-craf-series.html",
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "CRA robot with a six-axis force sensor at the flange. The page gives no mass or protection class, and six axes are taken from the CRA series."
+  "notes": "CRA robot with a six-axis force sensor at the flange. Six axes are taken from the CRA series. \"Forward installation\" in the brochure is read as floor mounting."
+ },
+ {
+  "id": "dobot-cr-30h",
+  "brand": "dobot",
+  "family": "CRH",
+  "model": "CR 30H",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 100,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CC365"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   200,
+   300,
+   300,
+   300
+  ],
+  "tcp_speed_mms": 6000,
+  "uses": [
+   "palletising",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "metal",
+   "electronics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/cr-30h/cr-30h-collaborative-robots.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP rating per version is from the hardware guide of June 2026. Industries are stated for the series.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ]
+ },
+ {
+  "id": "dobot-cr-30h-food",
+  "brand": "dobot",
+  "family": "CRH",
+  "model": "CR 30H-Food",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 100,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "CC365"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   200,
+   300,
+   300,
+   300
+  ],
+  "tcp_speed_mms": 6000,
+  "uses": [
+   "palletising",
+   "material-handling"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/cr-30h/cr-30h-collaborative-robots.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "NSF-certified components and food-grade lubricant. IP rating per version is from the hardware guide of June 2026. Industries are stated for the series.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ]
+ },
+ {
+  "id": "dobot-cr-30ht",
+  "brand": "dobot",
+  "family": "CRH",
+  "model": "CR 30HT",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 102,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CC365"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   200,
+   300,
+   300,
+   300
+  ],
+  "tcp_speed_mms": 6000,
+  "uses": [
+   "palletising",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "metal",
+   "electronics"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/cr-30h/cr-30h-collaborative-robots.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Torque sensors in the joints. IP rating per version is from the hardware guide of June 2026. Industries are stated for the series.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ]
+ },
+ {
+  "id": "dobot-cr3as",
+  "brand": "dobot",
+  "family": "CRS",
+  "model": "CR3AS",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 620,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 16.5,
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   223,
+   223,
+   223,
+   223
+  ],
+  "tcp_speed_mms": 2000,
+  "safety": "Skin that senses people before contact",
+  "uses": [
+   "machine-tending",
+   "assembly",
+   "pick-place",
+   "dispensing",
+   "inspection",
+   "screwdriving",
+   "material-handling"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "networks": [
+   "modbus-tcp"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/crs-series/cr3as.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page also gives a maximum reach of 795 mm beside the working radius of 620 mm. It says Modbus and TCP/IP, not Modbus TCP by name."
  },
  {
   "id": "dobot-cr5as",
@@ -12799,6 +13142,127 @@
   "notes": "The page also prints a maximum reach of 1,096 mm beside the working radius of 900 mm."
  },
  {
+  "id": "dobot-cr7as",
+  "brand": "dobot",
+  "family": "CRS",
+  "model": "CR7AS",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 24.5,
+  "ip_body": [
+   "IP54"
+  ],
+  "safety": "Skin that senses people before contact",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The brochure lists this as the SafeSkin version of the CR7A in the same table row; the values, mass included, are those of that robot. The series page gives 0.05 mm repeatability and the brochure 0.02; the larger value is shown."
+ },
+ {
+  "id": "dobot-cr10as",
+  "brand": "dobot",
+  "family": "CRS",
+  "model": "CR10AS",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 40,
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   233,
+   233,
+   233
+  ],
+  "tcp_speed_mms": 2000,
+  "safety": "Skin that senses people before contact",
+  "uses": [
+   "machine-tending",
+   "assembly",
+   "pick-place",
+   "dispensing",
+   "inspection",
+   "screwdriving",
+   "material-handling"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "networks": [
+   "modbus-tcp"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/crs-series/cr10as.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page also gives a maximum reach of 1,525 mm beside the working radius of 1,300 mm. Its table says 2 m/s and its text 4 m/s; the lower value is shown. It says Modbus and TCP/IP, not Modbus TCP by name."
+ },
+ {
+  "id": "dobot-cr12as",
+  "brand": "dobot",
+  "family": "CRS",
+  "model": "CR12AS",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 39.5,
+  "ip_body": [
+   "IP54"
+  ],
+  "safety": "Skin that senses people before contact",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The brochure lists this as the SafeSkin version of the CR12A in the same table row; the values, mass included, are those of that robot."
+ },
+ {
+  "id": "dobot-cr16as",
+  "brand": "dobot",
+  "family": "CRS",
+  "model": "CR16AS",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 40,
+  "ip_body": [
+   "IP54"
+  ],
+  "safety": "Skin that senses people before contact",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://a.storyblok.com/f/298593/x/9a1d0471dd/cra-series-brochure-20260608-en.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The brochure lists this as the SafeSkin version of the CR16A in the same table row; the values, mass included, are those of that robot."
+ },
+ {
   "id": "dobot-m1-pro",
   "brand": "dobot",
   "family": "M1",
@@ -12832,6 +13296,114 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "The vertical axis runs from 5 to 245 mm. The page mentions collision detection for working beside people but names no safety standard, so confirm that it counts as a cobot."
+ },
+ {
+  "id": "dobot-magician",
+  "brand": "dobot",
+  "family": "Magician",
+  "model": "Magician",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "education"
+  ],
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 0.5,
+  "reach_mm": 320,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.2,
+  "mass_kg": 3.4,
+  "joint_speed_dps": [
+   320,
+   320,
+   320,
+   480
+  ],
+  "uses": [
+   "education"
+  ],
+  "temp_min_c": -10,
+  "temp_max_c": 60,
+  "source_url": "https://www.dobot-robots.com/products/education/magician.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Desktop robot for teaching. USB, with Wi-Fi and Bluetooth as options. Joint speeds are with 250 g."
+ },
+ {
+  "id": "dobot-magician-e6",
+  "brand": "dobot",
+  "family": "Magician",
+  "model": "Magician E6",
+  "category": "articulated",
+  "cobot": true,
+  "application": [
+   "education"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 0.75,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 7.2,
+  "ip_body": [
+   "IP20"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   120,
+   120,
+   120,
+   120
+  ],
+  "tcp_speed_mms": 500,
+  "uses": [
+   "education"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "networks": [
+   "modbus-tcp"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/education/magician-e6.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Desktop robot for teaching and research. 16 digital inputs and 16 outputs in the base. It has collision detection, but the page names no safety standard."
+ },
+ {
+  "id": "dobot-magician-lite",
+  "brand": "dobot",
+  "family": "Magician",
+  "model": "Magician Lite",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "education"
+  ],
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 0.25,
+  "reach_mm": 340,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.2,
+  "mass_kg": 2.4,
+  "joint_speed_dps": [
+   300,
+   300,
+   300,
+   200
+  ],
+  "uses": [
+   "education"
+  ],
+  "temp_min_c": -5,
+  "temp_max_c": 45,
+  "source_url": "https://www.dobot-robots.com/products/education/magician-lite.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Desktop robot for teaching."
  },
  {
   "id": "dobot-mg400",
@@ -12963,6 +13535,102 @@
   "verify": false,
   "notes": "Aimed at shops and physiotherapy.",
   "networks": [
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "dobot-pulsa-7",
+  "brand": "dobot",
+  "family": "PULSA",
+  "model": "PULSA 7",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 910,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 44,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "HPC1026 / HPC3526"
+  ],
+  "joint_speed_dps": [
+   390,
+   330,
+   345,
+   535,
+   495,
+   790
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/pulsa/pulsa.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker calls it an industrial cobot with separate high-speed and collaborative modes. The page names no safety standard.",
+  "networks": [
+   "profinet",
+   "ethercat",
+   "ethernet-ip",
+   "modbus-tcp"
+  ]
+ },
+ {
+  "id": "dobot-pulsa-12",
+  "brand": "dobot",
+  "family": "PULSA",
+  "model": "PULSA 12",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 125,
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "HPC1026 / HPC3526"
+  ],
+  "joint_speed_dps": [
+   255,
+   255,
+   280,
+   430,
+   450,
+   735
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/pulsa/pulsa.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker calls it an industrial cobot with separate high-speed and collaborative modes. The page names no safety standard.",
+  "networks": [
+   "profinet",
+   "ethercat",
+   "ethernet-ip",
    "modbus-tcp"
   ]
  },

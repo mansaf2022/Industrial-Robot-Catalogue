@@ -1253,10 +1253,16 @@
   ],
   "io_in": 24,
   "io_out": 24,
+  "supply": "AC 100-240 V or DC 30-60 V",
+  "cabinets": [
+   "CC262: 345 x 345 x 145",
+   "CC263: 400 x 400 x 175"
+  ],
+  "ip": "IP20",
   "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page says 24 DI/DO; whether that is 24 of each is not clear."
+  "notes": "24 inputs and 24 outputs are confirmed by the brochure for the CC262; the supply line there was unclear. IP54 is an option. The smaller CC262 also has a DC version. Also 2 analogue inputs and 2 analogue outputs."
  },
  {
   "brand": "dobot",
@@ -1277,6 +1283,49 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Mass 1.3 kg. The order of the size figures is not stated."
+ },
+ {
+  "brand": "dobot",
+  "name": "CC365",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ],
+  "io_in": 24,
+  "io_out": 24,
+  "supply": "AC 200-240 V, single phase, 50/60 Hz",
+  "cabinets": [
+   "400 x 190 x 400"
+  ],
+  "ip": "IP20",
+  "source_url": "https://www.dobot-robots.com/products/cr-30h/cr-30h-collaborative-robots.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "19 kg. IP54 is an option. Also 10 safety inputs, 10 safety outputs, 2 analogue inputs and 2 analogue outputs. The order of the size figures is not stated."
+ },
+ {
+  "brand": "dobot",
+  "name": "HPC1026 / HPC3526",
+  "networks": [
+   "profinet",
+   "ethercat",
+   "ethernet-ip",
+   "modbus-tcp"
+  ],
+  "io_in": 24,
+  "io_out": 24,
+  "supply": "AC 220-240 V",
+  "cabinets": [
+   "360 x 360 x 160"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP20",
+  "source_url": "https://www.dobot-robots.com/products/pulsa/pulsa.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "About 11.3-11.6 kg. IP54 is an option. Also 16 safety inputs and 16 safety outputs. The page does not say which controller goes with which arm, nor that the supply is AC."
  },
  {
   "brand": "elite",
