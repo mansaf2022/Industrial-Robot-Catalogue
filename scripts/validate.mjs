@@ -8,6 +8,10 @@ import { fileURLToPath } from "node:url";
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 export const schema = JSON.parse(readFileSync(join(ROOT, "schema.json"), "utf8"));
 export const COLUMNS = Object.keys(schema.properties);
+export const controllerSchema = JSON.parse(readFileSync(join(ROOT, "controllers.schema.json"), "utf8"));
+const NOT_BRAND_FILES = ["brands.csv", "controllers.csv"];
+/** Facts a robot takes over from its controllers. */
+export const FROM_CONTROLLER = ["networks", "options", "safety_functions", "safety_standards"];
 const BRAND_COLUMNS = ["id", "name", "country", "website", "colour_hex"];
 
 // ---------- CSV ----------
@@ -45,17 +49,17 @@ export function toCSV(rows, columns) {
   return [columns.join(","), ...rows.map((r) => columns.map((c) => esc(r[c])).join(","))].join("\r\n") + "\r\n";
 }
 
-// ---------- type conversion (driven by schema.json) ----------
+// ---------- type conversion (driven by the schema) ----------
 function coerceScalar(v, type) {
   if (type === "number" || type === "integer") { const n = Number(v); return v !== "" && !Number.isNaN(n) ? n : v; }
   if (type === "boolean") { const s = v.toLowerCase(); return ["true", "yes", "1"].includes(s) ? true : ["false", "no", "0"].includes(s) ? false : v; }
   return v;
 }
-export function coerce(cells) {
+export function coerce(cells, sch = schema) {
   const rec = {};
   for (const [k, raw] of Object.entries(cells)) {
     if (raw === "") continue;
-    const p = schema.properties[k];
+    const p = sch.properties[k];
     if (!p) { rec[k] = raw; continue; } // unknown column -> additionalProperties error
     if (p.type === "array") rec[k] = raw.split("|").map((s) => s.trim()).filter(Boolean).map((s) => coerceScalar(s, p.items?.type));
     else rec[k] = coerceScalar(raw, p.type);
@@ -119,7 +123,7 @@ export function loadData(dataDir = join(ROOT, "data")) {
   const brandIds = new Set(brands.map((x) => x.id));
 
   const robots = [];
-  const files = readdirSync(dataDir).filter((f) => f.endsWith(".csv") && f !== "brands.csv" && !f.startsWith("_"));
+  const files = readdirSync(dataDir).filter((f) => f.endsWith(".csv") && !NOT_BRAND_FILES.includes(f) && !f.startsWith("_"));
   for (const file of files) {
     const { header, records } = parseCSV(readFileSync(join(dataDir, file), "utf8"));
     for (const h of header) if (!COLUMNS.includes(h)) errors.push(`${file}: unknown column "${h}"`);
@@ -143,16 +147,58 @@ export function loadData(dataDir = join(ROOT, "data")) {
     if (seen.has(c.id)) errors.push(`duplicate id "${c.id}" in ${seen.get(c.id)} and ${c._where}`);
     else seen.set(c.id, c._where);
   }
-  return { brands, robots: robots.map(({ _where, ...c }) => c), errors, warnings };
+  const controllers = loadControllers(dataDir, brandIds, errors);
+  const known = new Set(controllers.map((c) => controllerKey(c.brand, c.name)));
+  const unknown = new Set(robots.flatMap((r) => (r.controller || []).map((n) => controllerKey(r.brand, n))).filter((k) => !known.has(k)));
+  unknown.forEach((k) => warnings.push(`controllers.csv: no row for ${k}`));
+  return { brands, controllers, robots: robots.map(({ _where, ...c }) => c), errors, warnings };
+}
+
+// ---------- controllers ----------
+const controllerKey = (brand, name) => `${brand} ${name}`;
+
+function loadControllers(dataDir, brandIds, errors) {
+  const file = "controllers.csv";
+  const { header, records } = parseCSV(readFileSync(join(dataDir, file), "utf8"));
+  for (const h of header) if (!controllerSchema.properties[h]) errors.push(`${file}: unknown column "${h}"`);
+  const seen = new Set();
+  return records.map(({ line, cells }) => {
+    const rec = coerce(cells, controllerSchema);
+    const errs = [];
+    check(controllerSchema, rec, "", errs);
+    if (rec.brand && !brandIds.has(rec.brand)) errs.push(`brand "${rec.brand}" is not in brands.csv`);
+    const key = controllerKey(rec.brand, rec.name);
+    if (seen.has(key)) errs.push(`duplicate controller "${key}"`);
+    seen.add(key);
+    errs.push(...sharedRuleErrors(rec));
+    errs.forEach((e) => errors.push(`${file}:${line}: ${e}`));
+    return rec;
+  });
+}
+
+/** The robot with its controllers' networks, options and safety facts added to its own. */
+export function withController(robot, controllers) {
+  const mine = controllers.filter((c) => c.brand === robot.brand && robot.controller?.includes(c.name));
+  const out = { ...robot };
+  for (const k of FROM_CONTROLLER) {
+    const all = [...new Set([robot, ...mine].flatMap((x) => x[k] || []))];
+    if (all.length) out[k] = all;
+  }
+  return out;
 }
 
 // ---------- rules that schema.json can't express (these fail the build) ----------
-export function ruleErrors(c) {
+function sharedRuleErrors(c) {
   const e = [];
+  if (c.temp_min_c != null && c.temp_max_c != null && c.temp_min_c >= c.temp_max_c) e.push("temp_min_c is not below temp_max_c");
+  if (c.verify === true && !c.notes) e.push("verify=true needs a reason in notes");
+  return e;
+}
+export function ruleErrors(c) {
+  const e = sharedRuleErrors(c);
   if (c.payload_rated_kg == null && c.payload_max_kg == null) e.push("needs payload_rated_kg or payload_max_kg");
   if (c.payload_rated_kg != null && c.payload_max_kg != null && c.payload_max_kg < c.payload_rated_kg) e.push("payload_max_kg is below payload_rated_kg");
   if (c.cycle_s != null && !c.cycle_test) e.push("cycle_s needs cycle_test (the move and load it was measured with)");
-  if (c.verify === true && !c.notes) e.push("verify=true needs a reason in notes");
   if (c.collab_speed_mms != null && c.cobot !== true) e.push("collab_speed_mms is only for cobots");
   return e;
 }
@@ -210,7 +256,7 @@ export function report({ errors, warnings }) {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const data = loadData();
   console.log(coverage(data.brands, data.robots) + "\n");
-  if (process.argv.includes("--fields")) console.log(fieldCoverage(data.brands, data.robots) + "\n");
+  if (process.argv.includes("--fields")) console.log(fieldCoverage(data.brands, data.robots.map((r) => withController(r, data.controllers))) + "\n");
   report(data);
   process.exit(data.errors.length ? 1 : 0);
 }

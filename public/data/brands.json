@@ -19,5 +19,320 @@
   "country": "Japan",
   "website": "https://epson.com",
   "colour_hex": "#003399"
+ },
+ {
+  "id": "mitsubishi",
+  "name": "Mitsubishi Electric",
+  "country": "Japan",
+  "website": "https://www.mitsubishielectric.com/fa/",
+  "colour_hex": "#E60012"
+ },
+ {
+  "id": "staubli",
+  "name": "Stäubli",
+  "country": "Switzerland",
+  "website": "https://www.staubli.com",
+  "colour_hex": "#FF6600"
+ },
+ {
+  "id": "denso",
+  "name": "DENSO",
+  "country": "Japan",
+  "website": "https://www.densorobotics-europe.com",
+  "colour_hex": "#DC0032"
+ },
+ {
+  "id": "abb",
+  "name": "ABB Robotics",
+  "country": "Switzerland",
+  "website": "https://www.abb.com/robotics",
+  "colour_hex": "#FF000F"
+ },
+ {
+  "id": "kuka",
+  "name": "KUKA",
+  "country": "Germany",
+  "website": "https://www.kuka.com",
+  "colour_hex": "#FF5800"
+ },
+ {
+  "id": "yaskawa",
+  "name": "Yaskawa Motoman",
+  "country": "Japan",
+  "website": "https://www.motoman.com",
+  "colour_hex": "#0068B7"
+ },
+ {
+  "id": "kawasaki",
+  "name": "Kawasaki",
+  "country": "Japan",
+  "website": "https://kawasakirobotics.com",
+  "colour_hex": "#C8102E"
+ },
+ {
+  "id": "nachi",
+  "name": "Nachi",
+  "country": "Japan",
+  "website": "https://www.nachirobotics.com",
+  "colour_hex": "#005BAC"
+ },
+ {
+  "id": "doosan",
+  "name": "Doosan Robotics",
+  "country": "South Korea",
+  "website": "https://www.doosanrobotics.com",
+  "colour_hex": "#0066B3"
+ },
+ {
+  "id": "techman",
+  "name": "Techman Robot",
+  "country": "Taiwan",
+  "website": "https://www.tm-robot.com",
+  "colour_hex": "#00A19A"
+ },
+ {
+  "id": "jaka",
+  "name": "JAKA",
+  "country": "China",
+  "website": "https://www.jaka.com",
+  "colour_hex": "#D7000F"
+ },
+ {
+  "id": "dobot",
+  "name": "Dobot",
+  "country": "China",
+  "website": "https://www.dobot-robots.com",
+  "colour_hex": "#0052D9"
+ },
+ {
+  "id": "elite",
+  "name": "Elite Robots",
+  "country": "China",
+  "website": "https://www.eliterobots.com",
+  "colour_hex": "#1D4F91"
+ },
+ {
+  "id": "fairino",
+  "name": "FAIRINO",
+  "country": "China",
+  "website": "https://www.fairino.com",
+  "colour_hex": "#E8730C"
+ },
+ {
+  "id": "huayan",
+  "name": "Huayan Robotics",
+  "country": "China",
+  "website": "https://www.huayan-robotics.com",
+  "colour_hex": "#2A6EBB"
+ },
+ {
+  "id": "rainbow",
+  "name": "Rainbow Robotics",
+  "country": "South Korea",
+  "website": "https://rainbow-robotics.com",
+  "colour_hex": "#7A3E9D"
+ },
+ {
+  "id": "hanwha",
+  "name": "Hanwha Robotics",
+  "country": "South Korea",
+  "website": "https://hanwharobotics.com",
+  "colour_hex": "#F37321"
+ },
+ {
+  "id": "kassow",
+  "name": "Kassow Robots",
+  "country": "Denmark",
+  "website": "https://www.kassowrobots.com",
+  "colour_hex": "#3C3C3B"
+ },
+ {
+  "id": "aubo",
+  "name": "AUBO Robotics",
+  "country": "China",
+  "website": "https://www.aubo-robotics.cn",
+  "colour_hex": "#E60012"
+ },
+ {
+  "id": "neura",
+  "name": "NEURA Robotics",
+  "country": "Germany",
+  "website": "https://neura-robotics.com",
+  "colour_hex": "#5B2C83"
+ },
+ {
+  "id": "yamaha",
+  "name": "Yamaha Robotics",
+  "country": "Japan",
+  "website": "https://global.yamaha-motor.com/business/robot/",
+  "colour_hex": "#1B3C8C"
+ },
+ {
+  "id": "shibaura",
+  "name": "Shibaura Machine",
+  "country": "Japan",
+  "website": "https://www.shibaura-machine.co.jp",
+  "colour_hex": "#C8161D"
+ },
+ {
+  "id": "inovance",
+  "name": "Inovance",
+  "country": "China",
+  "website": "https://www.inovance.com",
+  "colour_hex": "#005EB8"
+ },
+ {
+  "id": "efort",
+  "name": "EFORT",
+  "country": "China",
+  "website": "https://efort.com.cn",
+  "colour_hex": "#F08300"
+ },
+ {
+  "id": "hd-hyundai",
+  "name": "HD Hyundai Robotics",
+  "country": "South Korea",
+  "website": "https://hd-hyundairobotics.com",
+  "colour_hex": "#00A651"
+ },
+ {
+  "id": "comau",
+  "name": "Comau",
+  "country": "Italy",
+  "website": "https://www.comau.com",
+  "colour_hex": "#E3001B"
+ },
+ {
+  "id": "rokae",
+  "name": "ROKAE",
+  "country": "China",
+  "website": "https://www.rokae.com",
+  "colour_hex": "#2B5DA8"
+ },
+ {
+  "id": "siasun",
+  "name": "SIASUN",
+  "country": "China",
+  "website": "https://en.siasun.com",
+  "colour_hex": "#D9251C"
+ },
+ {
+  "id": "hiwin",
+  "name": "HIWIN",
+  "country": "Taiwan",
+  "website": "https://hiwin.com",
+  "colour_hex": "#00853E"
+ },
+ {
+  "id": "estun",
+  "name": "Estun",
+  "country": "China",
+  "website": "https://en.estun.com",
+  "colour_hex": "#E50012"
+ },
+ {
+  "id": "iai",
+  "name": "IAI",
+  "country": "Japan",
+  "website": "https://www.intelligentactuator.com",
+  "colour_hex": "#0068B7"
+ },
+ {
+  "id": "delta",
+  "name": "Delta Electronics",
+  "country": "Taiwan",
+  "website": "https://www.deltaww.com",
+  "colour_hex": "#0087DC"
+ },
+ {
+  "id": "panasonic",
+  "name": "Panasonic Connect",
+  "country": "Japan",
+  "website": "https://connect.panasonic.com",
+  "colour_hex": "#0041C0"
+ },
+ {
+  "id": "otc-daihen",
+  "name": "OTC Daihen",
+  "country": "Japan",
+  "website": "https://www.daihen-usa.com",
+  "colour_hex": "#E4002B"
+ },
+ {
+  "id": "franka",
+  "name": "Franka Robotics",
+  "country": "Germany",
+  "website": "https://franka.de",
+  "colour_hex": "#1A1A1A"
+ },
+ {
+  "id": "flexiv",
+  "name": "Flexiv",
+  "country": "China",
+  "website": "https://www.flexiv.com",
+  "colour_hex": "#1F6FEB"
+ },
+ {
+  "id": "neuromeka",
+  "name": "Neuromeka",
+  "country": "South Korea",
+  "website": "https://www.neuromeka.com",
+  "colour_hex": "#E8501E"
+ },
+ {
+  "id": "agile-robots",
+  "name": "Agile Robots",
+  "country": "Germany",
+  "website": "https://www.agile-robots.com",
+  "colour_hex": "#00B3A4"
+ },
+ {
+  "id": "ufactory",
+  "name": "UFACTORY",
+  "country": "China",
+  "website": "https://www.ufactory.cc",
+  "colour_hex": "#3A3F47"
+ },
+ {
+  "id": "standard-bots",
+  "name": "Standard Bots",
+  "country": "United States",
+  "website": "https://standardbots.com",
+  "colour_hex": "#5B4BDB"
+ },
+ {
+  "id": "brooks",
+  "name": "Brooks PreciseFlex",
+  "country": "United States",
+  "website": "https://www.brooks.com",
+  "colour_hex": "#00539B"
+ },
+ {
+  "id": "igus",
+  "name": "igus",
+  "country": "Germany",
+  "website": "https://www.igus.com",
+  "colour_hex": "#F07D00"
+ },
+ {
+  "id": "codian",
+  "name": "Codian (B&R)",
+  "country": "Netherlands",
+  "website": "https://www.br-automation.com",
+  "colour_hex": "#FF8800"
+ },
+ {
+  "id": "autonox",
+  "name": "autonox Robotics",
+  "country": "Germany",
+  "website": "https://www.autonox.com",
+  "colour_hex": "#7A9A01"
+ },
+ {
+  "id": "schneider",
+  "name": "Schneider Electric",
+  "country": "France",
+  "website": "https://www.se.com",
+  "colour_hex": "#3DCD58"
  }
 ]

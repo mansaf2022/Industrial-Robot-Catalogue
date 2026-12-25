@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "controller.schema.json",
+  "title": "Controller record",
+  "description": "One row of data/controllers.csv after type conversion. A value here must hold for every robot that lists the controller: put exceptions on the robot rows instead.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["brand", "name", "source_url", "checked", "verify"],
+  "properties": {
+    "brand":            { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Brand id from data/brands.csv" },
+    "name":             { "type": "string", "minLength": 1, "description": "Exactly as in the robots' controller column" },
+    "networks":         { "type": "array", "items": { "enum": ["profinet", "ethernet-ip", "ethercat", "modbus-tcp", "cc-link", "cc-link-ie", "devicenet", "profibus"] }, "minItems": 1, "description": "Standard or optional" },
+    "options":          { "type": "array", "items": { "enum": ["vision", "force-sensing", "conveyor-tracking", "extra-axes"] }, "minItems": 1, "description": "Standard or optional" },
+    "safety_functions": { "type": "array", "items": { "enum": ["safe-speed", "safe-zone", "safe-io", "safety-network"] }, "minItems": 1, "description": "Standard or optional" },
+    "safety_standards": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "As published" },
+    "io_in":            { "type": "integer", "minimum": 0, "description": "Digital inputs as standard" },
+    "io_out":           { "type": "integer", "minimum": 0, "description": "Digital outputs as standard" },
+    "supply":           { "type": "string", "description": "Power supply as published" },
+    "cabinets":         { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Cabinet versions with width x depth x height in mm, in the order the maker prints them" },
+    "temp_min_c":       { "type": "number", "description": "Lowest ambient temperature in operation" },
+    "temp_max_c":       { "type": "number", "description": "Highest ambient temperature in operation" },
+    "ip":               { "type": "string", "pattern": "^IP[0-9]{2}K?$" },
+    "source_url":       { "type": "string", "format": "uri" },
+    "checked":          { "type": "string", "format": "date" },
+    "verify":           { "type": "boolean" },
+    "notes":            { "type": "string" }
+  }
+}

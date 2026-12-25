@@ -2,3 +2,48 @@ id,name,country,website,colour_hex
 fanuc,FANUC,Japan,https://www.fanuc.eu,#FFD100
 universal-robots,Universal Robots,Denmark,https://www.universal-robots.com,#56A0D3
 epson,Epson Robots,Japan,https://epson.com,#003399
+mitsubishi,Mitsubishi Electric,Japan,https://www.mitsubishielectric.com/fa/,#E60012
+staubli,Stäubli,Switzerland,https://www.staubli.com,#FF6600
+denso,DENSO,Japan,https://www.densorobotics-europe.com,#DC0032
+abb,ABB Robotics,Switzerland,https://www.abb.com/robotics,#FF000F
+kuka,KUKA,Germany,https://www.kuka.com,#FF5800
+yaskawa,Yaskawa Motoman,Japan,https://www.motoman.com,#0068B7
+kawasaki,Kawasaki,Japan,https://kawasakirobotics.com,#C8102E
+nachi,Nachi,Japan,https://www.nachirobotics.com,#005BAC
+doosan,Doosan Robotics,South Korea,https://www.doosanrobotics.com,#0066B3
+techman,Techman Robot,Taiwan,https://www.tm-robot.com,#00A19A
+jaka,JAKA,China,https://www.jaka.com,#D7000F
+dobot,Dobot,China,https://www.dobot-robots.com,#0052D9
+elite,Elite Robots,China,https://www.eliterobots.com,#1D4F91
+fairino,FAIRINO,China,https://www.fairino.com,#E8730C
+huayan,Huayan Robotics,China,https://www.huayan-robotics.com,#2A6EBB
+rainbow,Rainbow Robotics,South Korea,https://rainbow-robotics.com,#7A3E9D
+hanwha,Hanwha Robotics,South Korea,https://hanwharobotics.com,#F37321
+kassow,Kassow Robots,Denmark,https://www.kassowrobots.com,#3C3C3B
+aubo,AUBO Robotics,China,https://www.aubo-robotics.cn,#E60012
+neura,NEURA Robotics,Germany,https://neura-robotics.com,#5B2C83
+yamaha,Yamaha Robotics,Japan,https://global.yamaha-motor.com/business/robot/,#1B3C8C
+shibaura,Shibaura Machine,Japan,https://www.shibaura-machine.co.jp,#C8161D
+inovance,Inovance,China,https://www.inovance.com,#005EB8
+efort,EFORT,China,https://efort.com.cn,#F08300
+hd-hyundai,HD Hyundai Robotics,South Korea,https://hd-hyundairobotics.com,#00A651
+comau,Comau,Italy,https://www.comau.com,#E3001B
+rokae,ROKAE,China,https://www.rokae.com,#2B5DA8
+siasun,SIASUN,China,https://en.siasun.com,#D9251C
+hiwin,HIWIN,Taiwan,https://hiwin.com,#00853E
+estun,Estun,China,https://en.estun.com,#E50012
+iai,IAI,Japan,https://www.intelligentactuator.com,#0068B7
+delta,Delta Electronics,Taiwan,https://www.deltaww.com,#0087DC
+panasonic,Panasonic Connect,Japan,https://connect.panasonic.com,#0041C0
+otc-daihen,OTC Daihen,Japan,https://www.daihen-usa.com,#E4002B
+franka,Franka Robotics,Germany,https://franka.de,#1A1A1A
+flexiv,Flexiv,China,https://www.flexiv.com,#1F6FEB
+neuromeka,Neuromeka,South Korea,https://www.neuromeka.com,#E8501E
+agile-robots,Agile Robots,Germany,https://www.agile-robots.com,#00B3A4
+ufactory,UFACTORY,China,https://www.ufactory.cc,#3A3F47
+standard-bots,Standard Bots,United States,https://standardbots.com,#5B4BDB
+brooks,Brooks PreciseFlex,United States,https://www.brooks.com,#00539B
+igus,igus,Germany,https://www.igus.com,#F07D00
+codian,Codian (B&R),Netherlands,https://www.br-automation.com,#FF8800
+autonox,autonox Robotics,Germany,https://www.autonox.com,#7A9A01
+schneider,Schneider Electric,France,https://www.se.com,#3DCD58

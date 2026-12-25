@@ -1,7 +1,7 @@
 // Data rules, finder filters and spec text. Run with: npm test
 import test from "node:test";
 import assert from "node:assert/strict";
-import { loadData, ruleErrors, rangeWarnings, check, coerce, schema } from "../scripts/validate.mjs";
+import { loadData, ruleErrors, rangeWarnings, check, coerce, schema, controllerSchema, withController, FROM_CONTROLLER } from "../scripts/validate.mjs";
 import { inCategory, maxPayload, payloadText } from "../public/js/util.js";
 import { applyFilters, emptyFilters } from "../public/js/ui/filters.js";
 import { specRows, missing } from "../public/js/ui/detail.js";
@@ -84,4 +84,25 @@ test("unpublished values are listed as missing and never shown as a spec", () =>
   assert.ok(!labels.includes("Repeatability"));
   assert.ok(missing(bot()).includes("repeatability"));
   assert.ok(!missing(bot({ repeat_mm: 0.02 })).includes("repeatability"));
+});
+
+test("a robot takes over its own controllers' facts, without repeats, and nobody else's", () => {
+  const controllers = [
+    { brand: "x", name: "C1", networks: ["profinet"], options: ["vision"] },
+    { brand: "x", name: "C2", networks: ["ethercat"] },
+    { brand: "y", name: "C1", networks: ["cc-link"] },
+  ];
+  const r = withController(bot({ controller: ["C1"], options: ["vision", "force-sensing"] }), controllers);
+  assert.deepEqual(r.networks, ["profinet"]);
+  assert.deepEqual(r.options, ["vision", "force-sensing"]);
+  assert.ok(!("safety_functions" in r));
+});
+
+test("robots and controllers use the same words for shared fields", () => {
+  for (const k of FROM_CONTROLLER) assert.deepEqual(schema.properties[k].items, controllerSchema.properties[k].items, k);
+});
+
+test("a temperature range must run from low to high", () => {
+  assert.equal(ruleErrors(bot({ temp_min_c: 0, temp_max_c: 45 })).length, 0);
+  assert.equal(ruleErrors(bot({ temp_min_c: 45, temp_max_c: 0 })).length, 1);
 });
