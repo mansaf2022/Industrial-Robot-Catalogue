@@ -208,7 +208,8 @@ export function linkErrors(link, { brandIds, robots, outside }) {
     excluded_families: mine.map((r) => r.family), outside_controllers: outside.map((o) => o.id),
   };
   for (const [k, names] of Object.entries(known)) for (const n of link[k] || []) if (!names.includes(n)) e.push(`${k}: "${n}" is not in the data`);
-  if (link.route === "built-in" ? link.outside_controllers : !link.outside_controllers) e.push("outside_controllers: needed for every route except built-in");
+  if (link.route === "built-in" && link.outside_controllers) e.push("outside_controllers: not for route built-in");
+  if (link.route !== "built-in" && !link.outside_controllers && !(link.route === "commands" && link.networks)) e.push("outside_controllers: needed, unless the source names only the network of a PLC that sends commands");
   if (link.route !== "drives" && link.maker_controller_stays === false) e.push(`route ${link.route} always needs the maker's controller`);
   if (link.excluded_families && !link.excluded_note) e.push("excluded_families needs excluded_note");
   if (link.robots_not_stated) {

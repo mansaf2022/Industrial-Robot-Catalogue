@@ -37,6 +37,7 @@ export function linkFacts(link, outside, controllers) {
   const theirs = (link.outside_controllers || []).map((id) => outside.find((o) => o.id === id));
   return [
     theirs.length && ["Works with", [...new Set(theirs.map((o) => o.maker))].join(", ")],
+    !theirs.length && link.route !== "built-in" && ["Works with", "A PLC on this network. The source names no maker."],
     theirs.length && ["Examples listed here", theirs.map(outsideName).join("; ")],
     link.networks && ["Network", networkNames(link.networks)],
     ["Maker's controller", link.maker_controller_stays ? `Still needed${controllers?.length ? `: ${controllers.join(", ")}` : ""}` : "Not needed"],

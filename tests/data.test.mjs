@@ -129,6 +129,10 @@ test("a control link with an unknown name, no robots or a wrong route fails", ()
   assert.ok(linkErrors(link({ excluded_families: ["F"], excluded_note: "no" }), ctx).some((e) => e.includes("no robot")));
   assert.ok(linkErrors(link({ maker_controller_stays: false }), ctx).length);
   assert.ok(linkErrors(link({ route: "built-in" }), ctx).length);
+  const { outside_controllers, ...anyPlc } = link();
+  assert.ok(linkErrors(anyPlc, ctx).length);
+  assert.deepEqual(linkErrors({ ...anyPlc, networks: ["cc-link"] }, ctx), []);
+  assert.match(controlCard(bot({ controller: ["C1"] }), [{ ...anyPlc, networks: ["cc-link"] }], outside), /A PLC on this network/);
   const { controllers, ...open } = link({ robots_not_stated: true, verify: true, notes: "why" });
   assert.deepEqual(linkErrors(open, ctx), []);
   assert.ok(linkErrors({ ...open, verify: false }, ctx).length);
