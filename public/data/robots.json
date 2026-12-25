@@ -15947,6 +15947,1439 @@
   ]
  },
  {
+  "id": "estun-er45-2200-bd",
+  "brand": "estun",
+  "family": "BD",
+  "model": "ER45-2200-BD",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 45,
+  "reach_mm": 2200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 520,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "industries": [
+   "metal"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for press brakes (sheet bending)."
+ },
+ {
+  "id": "estun-er80b-2565-bd",
+  "brand": "estun",
+  "family": "BD",
+  "model": "ER80B-2565-BD",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 80,
+  "reach_mm": 2565,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 730,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "industries": [
+   "metal"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for press brakes (sheet bending)."
+ },
+ {
+  "id": "estun-er130-2865-bd",
+  "brand": "estun",
+  "family": "BD",
+  "model": "ER130-2865-BD",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 2865,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 950,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "industries": [
+   "metal"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for press brakes (sheet bending)."
+ },
+ {
+  "id": "estun-er100b-3500-dw",
+  "brand": "estun",
+  "family": "DW",
+  "model": "ER100B-3500-DW",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1050,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for die casting. The catalogue prints 1,000 kg payload; the model name says 100 kg."
+ },
+ {
+  "id": "estun-er270-3100-dw",
+  "brand": "estun",
+  "family": "DW",
+  "model": "ER270-3100-DW",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1500,
+  "mounting": [
+   "floor",
+   "rack"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for die casting."
+ },
+ {
+  "id": "estun-er12b-1510",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER12B-1510",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1527,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 164,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er20-2300-hi",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER20-2300-HI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 2303,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 502,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er20b-1760",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER20B-1760",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1756,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 273,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er20b-10-2010-hi",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER20B/10-2010-HI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 2010,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 275,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er30b-2700",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER30B-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 520,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er35b-1810",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER35B-1810",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1813,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 277,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er50b-2100",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER50B-2100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2110,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 522,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er50b-2700",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER50B-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 550,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er70b-2100",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER70B-2100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2110,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 522,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er100b-3000",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER100B-3000",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1053,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er130b-3200",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER130B-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1120,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er160b-3200",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER160B-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 160,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1150,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er170b-2650",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER170B-2650",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1092,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er220-2700",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER220-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2703,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1320,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er220-3100",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER220-3100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1345,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er220b-2650",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER220B-2650",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1120,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er270-2700",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER270-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1360,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er280-3200",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER280-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1550,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er350-3300",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER350-3300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 350,
+  "reach_mm": 3300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 2605,
+  "ip_body": [
+   "IP54"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er420-3300",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER420-3300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 420,
+  "reach_mm": 3300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 2980,
+  "ip_body": [
+   "IP54"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er500-2800",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER500-2800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 2555,
+  "ip_body": [
+   "IP54"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er700-2800",
+  "brand": "estun",
+  "family": "ER",
+  "model": "ER700-2800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 700,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 2930,
+  "ip_body": [
+   "IP54"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er8-1450-hw",
+  "brand": "estun",
+  "family": "HW",
+  "model": "ER8-1450-HW",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 1445,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 170,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er8-2000-hw",
+  "brand": "estun",
+  "family": "HW",
+  "model": "ER8-2000-HW",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 2015,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 286,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er7-910-mi",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER7-910-MI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 917,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 48,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er7-910-mi-pi-c",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER7-910-MI-PI-C",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 910,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 48,
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er8-720-mi",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER8-720-MI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 727,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 46,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er8-720-mi-pi-c",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER8-720-MI-PI-C",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 720,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 48,
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er10b-900-mi",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER10B-900-MI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 68,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er15-1430-mi",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER15-1430-MI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1430,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 155,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er20-1200-mi",
+  "brand": "estun",
+  "family": "MI",
+  "model": "ER20-1200-MI",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 148,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er60-2000-pl",
+  "brand": "estun",
+  "family": "PL",
+  "model": "ER60-2000-PL",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 60,
+  "reach_mm": 2000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 500,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er120-2400-pl",
+  "brand": "estun",
+  "family": "PL",
+  "model": "ER120-2400-PL",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 120,
+  "reach_mm": 2400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 1050,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er180-3100-pl",
+  "brand": "estun",
+  "family": "PL",
+  "model": "ER180-3100-PL",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 180,
+  "reach_mm": 3060,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 1120,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er500-3200-pl",
+  "brand": "estun",
+  "family": "PL",
+  "model": "ER500-3200-PL",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 500,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 2083,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese)."
+ },
+ {
+  "id": "estun-er15-1520-pr",
+  "brand": "estun",
+  "family": "PR",
+  "model": "ER15-1520-PR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 15,
+  "reach_mm": 1515,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 160,
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "industries": [
+   "metal"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for stamping lines."
+ },
+ {
+  "id": "estun-er150-3200-pr",
+  "brand": "estun",
+  "family": "PR",
+  "model": "ER150-3200-PR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 1350,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "uses": [
+   "machine-tending"
+  ],
+  "industries": [
+   "metal"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). Made for stamping lines."
+ },
+ {
+  "id": "estun-er3-400-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER3-400-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 13,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er3-500-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER3-500-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 14,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er6-500-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER6-500-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 18,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er6-600-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER6-600-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 18,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er6-700-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER6-700-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 19,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-500-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-500-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 22,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-500-sr-c",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-500-SR-C",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 23,
+  "cleanroom_iso": 4,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-600-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-600-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 23,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-600-sr-c",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-600-SR-C",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 24,
+  "cleanroom_iso": 4,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-700-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-700-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 24,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-700-sr-c",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-700-SR-C",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "cleanroom_iso": 4,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-800-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-800-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er10-800-sr-c",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER10-800-SR-C",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "cleanroom_iso": 4,
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er20-800-sr-hi",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER20-800-SR-HI",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 47,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read."
+ },
+ {
+  "id": "estun-er20-1000-sr-hi",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER20-1000-SR-HI",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 50,
+  "ip_body": [
+   "IP20"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read. Repeatability was matched by position in the table; confirm it."
+ },
+ {
+  "id": "estun-er50-1200-sr",
+  "brand": "estun",
+  "family": "SR",
+  "model": "ER50-1200-SR",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 50,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "mass_kg": 145,
+  "ip_body": [
+   "IP54"
+  ],
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the maker catalogue of 2025 (in Chinese). The stroke was not in the text read. Repeatability was matched by position in the table; confirm it."
+ },
+ {
   "id": "fairino-fr3",
   "brand": "fairino",
   "family": "FR",
@@ -25220,6 +26653,63 @@
   "notes": "The page calls the reach \"turn radius\" and does not state the number of axes; six is taken from the other HCR models."
  },
  {
+  "id": "hd-hyundai-hdc25-18",
+  "brand": "hd-hyundai",
+  "family": "HDC",
+  "model": "HDC25-18",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1880,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "tcp_speed_mms": 6890,
+  "source_url": "https://hd-hyundairobotics.com/en/biz/hdc",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page does not state the number of axes; six is assumed."
+ },
+ {
+  "id": "hd-hyundai-hdc35-18",
+  "brand": "hd-hyundai",
+  "family": "HDC",
+  "model": "HDC35-18",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1880,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "tcp_speed_mms": 5910,
+  "source_url": "https://hd-hyundairobotics.com/en/biz/hdc",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page does not state the number of axes; six is assumed."
+ },
+ {
+  "id": "hd-hyundai-hdc50-17",
+  "brand": "hd-hyundai",
+  "family": "HDC",
+  "model": "HDC50-17",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 1700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "tcp_speed_mms": 5490,
+  "source_url": "https://hd-hyundairobotics.com/en/biz/hdc",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page does not state the number of axes; six is assumed."
+ },
+ {
   "id": "hd-hyundai-hdt1000-33",
   "brand": "hd-hyundai",
   "family": "HDT",
@@ -25256,6 +26746,26 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Wrist torque is converted from 897, 897 and 749 kgf.m."
+ },
+ {
+  "id": "hd-hyundai-hh4",
+  "brand": "hd-hyundai",
+  "family": "HH",
+  "model": "HH4",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 581,
+  "reach_basis": "not-stated",
+  "controller": [
+   "Hi5a-S00"
+  ],
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010001",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The page does not state the number of axes; six is assumed."
  },
  {
   "id": "hiwin-ra605-710-gc",
@@ -46881,6 +48391,210 @@
   "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site. IP54 is also printed."
  },
  {
+  "id": "rokae-cr7-7-0-98c",
+  "brand": "rokae",
+  "family": "xMate CR",
+  "model": "CR7-7/0.98C",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 988,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "controller": [
+   "xMate Control Cab"
+  ],
+  "safety": "Torque sensors on all axes for contact detection",
+  "options": [
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "source_url": "https://en.idec-fs.com/rokae/products/cr/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate."
+ },
+ {
+  "id": "rokae-cr12-12-1-4c",
+  "brand": "rokae",
+  "family": "xMate CR",
+  "model": "CR12-12/1.4C",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1434,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 41,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "controller": [
+   "xMate Control Cab"
+  ],
+  "safety": "Torque sensors on all axes for contact detection",
+  "options": [
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "source_url": "https://en.idec-fs.com/rokae/products/cr/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate."
+ },
+ {
+  "id": "rokae-cr18-18-1-0c",
+  "brand": "rokae",
+  "family": "xMate CR",
+  "model": "CR18-18/1.0C",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 18,
+  "reach_mm": 1062,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 38,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "controller": [
+   "xMate Control Cab"
+  ],
+  "safety": "Torque sensors on all axes for contact detection",
+  "options": [
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "source_url": "https://en.idec-fs.com/rokae/products/cr/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate."
+ },
+ {
+  "id": "rokae-cr20-17-2-0c-5",
+  "brand": "rokae",
+  "family": "xMate CR",
+  "model": "CR20-17/2.0C-5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 17,
+  "reach_mm": 2047,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 71,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "controller": [
+   "xMate Control Cab"
+  ],
+  "safety": "Torque sensors on all axes for contact detection",
+  "options": [
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "source_url": "https://en.idec-fs.com/rokae/products/cr/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate."
+ },
+ {
+  "id": "rokae-cr20-20-1-8c",
+  "brand": "rokae",
+  "family": "xMate CR",
+  "model": "CR20-20/1.8C",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1798,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 71,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "controller": [
+   "xMate Control Cab"
+  ],
+  "safety": "Torque sensors on all axes for contact detection",
+  "options": [
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "source_url": "https://en.idec-fs.com/rokae/products/cr/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate. The page also prints a reach of 1,062 mm, which looks like a copy of the CR18."
+ },
+ {
+  "id": "rokae-cr20-25-1-8c-5",
+  "brand": "rokae",
+  "family": "xMate CR",
+  "model": "CR20-25/1.8C-5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 25,
+  "reach_mm": 1798,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 69,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "controller": [
+   "xMate Control Cab"
+  ],
+  "safety": "Torque sensors on all axes for contact detection",
+  "options": [
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "source_url": "https://en.idec-fs.com/rokae/products/cr/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the page of IDEC Factory Solutions, a seller. It gives protection as \"IP67K\"; the mass is approximate."
+ },
+ {
   "id": "shibaura-th650a",
   "brand": "shibaura",
   "family": "TH",
@@ -50841,9 +52555,11 @@
   "payload_max_kg": 10,
   "reach_mm": 510,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
   "stroke_mm": [
    200
   ],
+  "mass_kg": 25,
   "controller": [
    "RCX340"
   ],
@@ -50851,8 +52567,7 @@
   "cycle_test": "Maker standard cycle; the motion depends on the size class",
   "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+  "verify": false
  },
  {
   "id": "yamaha-yk610xe-10",
@@ -51121,10 +52836,12 @@
   "payload_max_kg": 10,
   "reach_mm": 500,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
   "stroke_mm": [
    200,
    300
   ],
+  "mass_kg": 30,
   "controller": [
    "RCX340"
   ],
@@ -51132,8 +52849,7 @@
   "cycle_test": "Maker standard cycle; the motion depends on the size class",
   "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+  "verify": false
  },
  {
   "id": "yamaha-yk500xgl",
@@ -51147,9 +52863,11 @@
   "payload_max_kg": 5,
   "reach_mm": 500,
   "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
   "stroke_mm": [
    150
   ],
+  "mass_kg": 21,
   "controller": [
    "RCX340"
   ],
@@ -51157,8 +52875,7 @@
   "cycle_test": "Maker standard cycle; the motion depends on the size class",
   "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+  "verify": false
  },
  {
   "id": "yamaha-yk600xg",
