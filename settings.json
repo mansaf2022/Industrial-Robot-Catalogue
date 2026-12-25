@@ -1,9 +1,9 @@
 {
   "site": {
     "name": "Industrial Robot Catalogue",
-    "url": "",
-    "issues_url": "",
+    "url": "https://mansaf2022.github.io/Industrial-Robot-Catalogue",
+    "issues_url": "https://github.com/mansaf2022/Industrial-Robot-Catalogue/issues/new",
     "feedback_form": "https://docs.google.com/forms/d/e/1FAIpQLSeSvUw8KJhG6vco16RlTLOct5tVP2zTwCIWE5s5fShKO9ZOlg/viewform?usp=pp_url&entry.1704796892=TEST",
-    "_comment": "Fill url and issues_url when the site is published. While url is empty the build leaves out canonical links and sitemap.xml. feedback_form: a Google Forms pre-filled link with TEST typed in the answer that should receive the requirement and shortlist. While it is empty the feedback section offers a message to copy."
+    "_comment": "url: the public address, used for canonical links and sitemap.xml. issues_url: only works while the repository is public; empty it if the repository stays private. feedback_form: a Google Forms pre-filled link with TEST typed in the answer that should receive the requirement and shortlist. While it is empty the feedback section offers a message to copy."
   }
 }

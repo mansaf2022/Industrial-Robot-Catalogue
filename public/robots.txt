@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://mansaf2022.github.io/Industrial-Robot-Catalogue/sitemap.xml
