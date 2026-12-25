@@ -640,5 +640,108 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "The controller is inside the robot. Networks need the optional fieldbus adapter."
+ },
+ {
+  "brand": "abb",
+  "name": "OmniCore E10",
+  "options": [
+   "vision",
+   "conveyor-tracking"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ],
+  "supply": "AC 100-230 V, single phase",
+  "cabinets": [
+   "449 x 338 x 89"
+  ],
+  "ip": "IP20",
+  "source_url": "https://library.e.abb.com/public/131044e90b3843438c68f22287caa398/9AKK108470A1173_en_F_OmniCore%20controller%20datasheet%20E10%20C30%20C90XT%20V250XT%20V400XT.pdf?x-sign=etPmZvue6TwE80s6DVCqJhqyUMDd60Ih9t4rDY%2FQD%2Fkeg%2BlymLAjdzMD0p0B9rW6",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 0 additional drive units. SafeMove safety is available. The datasheet lists PROFINET, EtherNet/IP, CC-Link IE, EtherCAT, DeviceNet and PROFIsafe, but not readably by controller type, so networks are left empty. ISO 10218:2025 needs RobotWare 8.0."
+ },
+ {
+  "brand": "abb",
+  "name": "OmniCore C30",
+  "options": [
+   "vision",
+   "conveyor-tracking"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ],
+  "supply": "AC 100-230 V, single phase",
+  "cabinets": [
+   "449 x 443 x 170"
+  ],
+  "ip": "IP20",
+  "source_url": "https://library.e.abb.com/public/131044e90b3843438c68f22287caa398/9AKK108470A1173_en_F_OmniCore%20controller%20datasheet%20E10%20C30%20C90XT%20V250XT%20V400XT.pdf?x-sign=etPmZvue6TwE80s6DVCqJhqyUMDd60Ih9t4rDY%2FQD%2Fkeg%2BlymLAjdzMD0p0B9rW6",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 0 additional drive units. SafeMove safety is available. The datasheet lists PROFINET, EtherNet/IP, CC-Link IE, EtherCAT, DeviceNet and PROFIsafe, but not readably by controller type, so networks are left empty. ISO 10218:2025 needs RobotWare 8.0."
+ },
+ {
+  "brand": "abb",
+  "name": "OmniCore C90XT",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ],
+  "supply": "AC 220-230 V, single phase",
+  "cabinets": [
+   "500 x 355 x 520"
+  ],
+  "ip": "IP54",
+  "source_url": "https://library.e.abb.com/public/131044e90b3843438c68f22287caa398/9AKK108470A1173_en_F_OmniCore%20controller%20datasheet%20E10%20C30%20C90XT%20V250XT%20V400XT.pdf?x-sign=etPmZvue6TwE80s6DVCqJhqyUMDd60Ih9t4rDY%2FQD%2Fkeg%2BlymLAjdzMD0p0B9rW6",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 1 additional drive units. SafeMove safety is available. The datasheet lists PROFINET, EtherNet/IP, CC-Link IE, EtherCAT, DeviceNet and PROFIsafe, but not readably by controller type, so networks are left empty. ISO 10218:2025 needs RobotWare 8.0."
+ },
+ {
+  "brand": "abb",
+  "name": "OmniCore V250XT",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ],
+  "supply": "AC 380-480 V, three phase",
+  "cabinets": [
+   "650 x 480 x 960"
+  ],
+  "ip": "IP54",
+  "source_url": "https://library.e.abb.com/public/131044e90b3843438c68f22287caa398/9AKK108470A1173_en_F_OmniCore%20controller%20datasheet%20E10%20C30%20C90XT%20V250XT%20V400XT.pdf?x-sign=etPmZvue6TwE80s6DVCqJhqyUMDd60Ih9t4rDY%2FQD%2Fkeg%2BlymLAjdzMD0p0B9rW6",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 3 additional drive units. SafeMove safety is available. The datasheet lists PROFINET, EtherNet/IP, CC-Link IE, EtherCAT, DeviceNet and PROFIsafe, but not readably by controller type, so networks are left empty. ISO 10218:2025 needs RobotWare 8.0."
+ },
+ {
+  "brand": "abb",
+  "name": "OmniCore V400XT",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ],
+  "supply": "AC 380-480 V, three phase",
+  "cabinets": [
+   "650 x 480 x 1140"
+  ],
+  "ip": "IP54",
+  "source_url": "https://library.e.abb.com/public/131044e90b3843438c68f22287caa398/9AKK108470A1173_en_F_OmniCore%20controller%20datasheet%20E10%20C30%20C90XT%20V250XT%20V400XT.pdf?x-sign=etPmZvue6TwE80s6DVCqJhqyUMDd60Ih9t4rDY%2FQD%2Fkeg%2BlymLAjdzMD0p0B9rW6",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 6 additional drive units. SafeMove safety is available. The datasheet lists PROFINET, EtherNet/IP, CC-Link IE, EtherCAT, DeviceNet and PROFIsafe, but not readably by controller type, so networks are left empty. ISO 10218:2025 needs RobotWare 8.0."
  }
 ]

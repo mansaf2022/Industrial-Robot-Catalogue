@@ -1,5 +1,5359 @@
 [
  {
+  "id": "abb-crb-15000-5-0-95-gofa",
+  "brand": "abb",
+  "family": "GoFa",
+  "model": "CRB 15000-5/0.95 GoFa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 6,
+  "reach_mm": 950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "6 kg only with the wrist pointing down. Reach to the tool centre point is 1.05 m. Cleanroom is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-15000-10-1-52-gofa",
+  "brand": "abb",
+  "family": "GoFa",
+  "model": "CRB 15000-10/1.52 GoFa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1520,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Reach to the tool centre point is 1.62 m. Cleanroom is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-15000-12-1-27-gofa",
+  "brand": "abb",
+  "family": "GoFa",
+  "model": "CRB 15000-12/1.27 GoFa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 12,
+  "payload_max_kg": 14,
+  "reach_mm": 1270,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "14 kg only with the wrist pointing down. Reach to the tool centre point is 1.37 m. Cleanroom is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1010-1-5-0-37",
+  "brand": "abb",
+  "family": "IRB 1010",
+  "model": "IRB 1010-1.5/0.37",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 1.5,
+  "reach_mm": 370,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40"
+  ],
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1090-3-5-0-58",
+  "brand": "abb",
+  "family": "IRB 1090",
+  "model": "IRB 1090-3.5/0.58",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3.5,
+  "reach_mm": 580,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40"
+  ],
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1100-4-0-58",
+  "brand": "abb",
+  "family": "IRB 1100",
+  "model": "IRB 1100-4/0.58",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 580,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1100-4-0-475",
+  "brand": "abb",
+  "family": "IRB 1100",
+  "model": "IRB 1100-4/0.475",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 475,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1200-gen2-5-0-9",
+  "brand": "abb",
+  "family": "IRB 1200 Gen2",
+  "model": "IRB 1200 Gen2 5/0.9",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.019,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry",
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.011 to 0.019 mm repeatability for the family; the larger value is shown. IP67, foundry, cleanroom and food-grade oil are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1200-gen2-7-0-7",
+  "brand": "abb",
+  "family": "IRB 1200 Gen2",
+  "model": "IRB 1200 Gen2 7/0.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.019,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry",
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.011 to 0.019 mm repeatability for the family; the larger value is shown. IP67, foundry, cleanroom and food-grade oil are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1200-gen2-8-0-9",
+  "brand": "abb",
+  "family": "IRB 1200 Gen2",
+  "model": "IRB 1200 Gen2 8/0.9",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.019,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry",
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.011 to 0.019 mm repeatability for the family; the larger value is shown. IP67, foundry, cleanroom and food-grade oil are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1200-gen2-9-0-7",
+  "brand": "abb",
+  "family": "IRB 1200 Gen2",
+  "model": "IRB 1200 Gen2 9/0.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 9,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.019,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry",
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.011 to 0.019 mm repeatability for the family; the larger value is shown. IP67, foundry, cleanroom and food-grade oil are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1300-7-1-4",
+  "brand": "abb",
+  "family": "IRB 1300",
+  "model": "IRB 1300-7/1.4",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 1400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. IP67, foundry and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1300-10-1-15",
+  "brand": "abb",
+  "family": "IRB 1300",
+  "model": "IRB 1300-10/1.15",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1150,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. IP67, foundry and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1300-11-0-9",
+  "brand": "abb",
+  "family": "IRB 1300",
+  "model": "IRB 1300-11/0.9",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 11,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. IP67, foundry and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1300-12-1-4",
+  "brand": "abb",
+  "family": "IRB 1300",
+  "model": "IRB 1300-12/1.4",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom",
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. IP67, foundry and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1520id-4-1-5",
+  "brand": "abb",
+  "family": "IRB 1520ID",
+  "model": "IRB 1520ID-4/1.5",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 1500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP40"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1600-6-1-2",
+  "brand": "abb",
+  "family": "IRB 1600",
+  "model": "IRB 1600-6/1.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1600-6-1-45",
+  "brand": "abb",
+  "family": "IRB 1600",
+  "model": "IRB 1600-6/1.45",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1600-10-1-2",
+  "brand": "abb",
+  "family": "IRB 1600",
+  "model": "IRB 1600-10/1.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1600-10-1-45",
+  "brand": "abb",
+  "family": "IRB 1600",
+  "model": "IRB 1600-10/1.45",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1660id-4-1-55",
+  "brand": "abb",
+  "family": "IRB 1660ID",
+  "model": "IRB 1660ID-4/1.55",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 1550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Axis 4 is IP40. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-1660id-6-1-55",
+  "brand": "abb",
+  "family": "IRB 1660ID",
+  "model": "IRB 1660ID-6/1.55",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 1550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Axis 4 is IP40. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-2600-12-1-65",
+  "brand": "abb",
+  "family": "IRB 2600",
+  "model": "IRB 2600-12/1.65",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mounting": [
+   "floor",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Axis 4 is IP54. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-2600-12-1-85",
+  "brand": "abb",
+  "family": "IRB 2600",
+  "model": "IRB 2600-12/1.85",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mounting": [
+   "floor",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Axis 4 is IP54. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-2600-20-1-65",
+  "brand": "abb",
+  "family": "IRB 2600",
+  "model": "IRB 2600-20/1.65",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mounting": [
+   "floor",
+   "wall",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Axis 4 is IP54. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-2600id-8-2-00",
+  "brand": "abb",
+  "family": "IRB 2600ID",
+  "model": "IRB 2600ID-8/2.00",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 2000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.026,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.023 to 0.026 mm repeatability for the family; the larger value is shown. Base and lower arm IP67, upper arm IP54. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-2600id-15-1-85",
+  "brand": "abb",
+  "family": "IRB 2600ID",
+  "model": "IRB 2600ID-15/1.85",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.026,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.023 to 0.026 mm repeatability for the family; the larger value is shown. Base and lower arm IP67, upper arm IP54. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-360-1-1-13",
+  "brand": "abb",
+  "family": "IRB 360",
+  "model": "IRB 360-1/1.13",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 1130,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.09 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. IP69K, washdown, stainless and cleanroom are separate versions. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-360-1-1-60",
+  "brand": "abb",
+  "family": "IRB 360",
+  "model": "IRB 360-1/1.60",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 1600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.09 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. IP69K, washdown, stainless and cleanroom are separate versions. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-360-3-1-13",
+  "brand": "abb",
+  "family": "IRB 360",
+  "model": "IRB 360-3/1.13",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 1130,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.09 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. IP69K, washdown, stainless and cleanroom are separate versions. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-360-6-1-60",
+  "brand": "abb",
+  "family": "IRB 360",
+  "model": "IRB 360-6/1.60",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 1600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.09 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. IP69K, washdown, stainless and cleanroom are separate versions. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-360-8-1-13",
+  "brand": "abb",
+  "family": "IRB 360",
+  "model": "IRB 360-8/1.13",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 1130,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.09,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67",
+   "IP69K"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade",
+   "washdown",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.09 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. IP69K, washdown, stainless and cleanroom are separate versions. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-365-1-5-0-8",
+  "brand": "abb",
+  "family": "IRB 365",
+  "model": "IRB 365-1.5/0.8",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1.5,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it.  Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-365-1-5-1-1",
+  "brand": "abb",
+  "family": "IRB 365",
+  "model": "IRB 365-1.5/1.1",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1.5,
+  "reach_mm": 1100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it.  Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-365-1-5-1-3",
+  "brand": "abb",
+  "family": "IRB 365",
+  "model": "IRB 365-1.5/1.3",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1.5,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it.  Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-390-10-1-3",
+  "brand": "abb",
+  "family": "IRB 390",
+  "model": "IRB 390-10/1.3",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.07 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. The table is unclear between 4 and 5 axes. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-390-15-1-3",
+  "brand": "abb",
+  "family": "IRB 390",
+  "model": "IRB 390-15/1.3",
+  "category": "delta",
+  "cobot": false,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 15,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.02 to 0.07 mm repeatability for the family; the larger value is shown. ABB calls the figure reach; for delta robots it may be the diameter of the working area, so confirm it. The table is unclear between 4 and 5 axes. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-4400-60-1-96",
+  "brand": "abb",
+  "family": "IRB 4400",
+  "model": "IRB 4400-60/1.96",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 1960,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. IP67 and foundry protection are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-4400l-10-2-55",
+  "brand": "abb",
+  "family": "IRB 4400L",
+  "model": "IRB 4400L-10/2.55",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 2550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54",
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. IP67 and foundry protection are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-460-110-2-4",
+  "brand": "abb",
+  "family": "IRB 460",
+  "model": "IRB 460-110/2.4",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 110,
+  "reach_mm": 2400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.2,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-4600-20-2-50",
+  "brand": "abb",
+  "family": "IRB 4600",
+  "model": "IRB 4600-20/2.50",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 2500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry and cleanroom protection are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-4600-40-2-55",
+  "brand": "abb",
+  "family": "IRB 4600",
+  "model": "IRB 4600-40/2.55",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 40,
+  "reach_mm": 2550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry and cleanroom protection are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-4600-45-2-05",
+  "brand": "abb",
+  "family": "IRB 4600",
+  "model": "IRB 4600-45/2.05",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 45,
+  "reach_mm": 2050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry and cleanroom protection are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-4600-60-2-05",
+  "brand": "abb",
+  "family": "IRB 4600",
+  "model": "IRB 4600-60/2.05",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 60,
+  "reach_mm": 2050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry",
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry and cleanroom protection are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5500-22",
+  "brand": "abb",
+  "family": "IRB 5500",
+  "model": "IRB 5500-22",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 13,
+  "reach_mm": 2970,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "ip_body": [
+   "IP66"
+  ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout is unclear about which mounting goes with which version. The controller was not named."
+ },
+ {
+  "id": "abb-irb-5500-23",
+  "brand": "abb",
+  "family": "IRB 5500",
+  "model": "IRB 5500-23",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 13,
+  "reach_mm": 2970,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP66"
+  ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout is unclear about which mounting goes with which version. The controller was not named."
+ },
+ {
+  "id": "abb-irb-5500-25",
+  "brand": "abb",
+  "family": "IRB 5500",
+  "model": "IRB 5500-25",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 13,
+  "reach_mm": 2970,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "ip_body": [
+   "IP66"
+  ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout is unclear about which mounting goes with which version. The controller was not named."
+ },
+ {
+  "id": "abb-irb-5500-27",
+  "brand": "abb",
+  "family": "IRB 5500",
+  "model": "IRB 5500-27",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 13,
+  "reach_mm": 2970,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "ip_body": [
+   "IP66"
+  ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout is unclear about which mounting goes with which version. The controller was not named."
+ },
+ {
+  "id": "abb-irb-5510",
+  "brand": "abb",
+  "family": "IRB 5510",
+  "model": "IRB 5510",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "painting"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 13,
+  "reach_mm": 2560,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.15,
+  "ip_body": [
+   "IP66"
+  ],
+  "uses": [
+   "painting"
+  ],
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The table layout is unclear about which mounting goes with which version. The controller was not named."
+ },
+ {
+  "id": "abb-irb-5710-70-2-7-lid",
+  "brand": "abb",
+  "family": "IRB 5710",
+  "model": "IRB 5710-70/2.7 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5710-90-2-3-lid",
+  "brand": "abb",
+  "family": "IRB 5710",
+  "model": "IRB 5710-90/2.3 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 90,
+  "reach_mm": 2300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5710-90-2-7",
+  "brand": "abb",
+  "family": "IRB 5710",
+  "model": "IRB 5710-90/2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 90,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5710-110-2-3",
+  "brand": "abb",
+  "family": "IRB 5710",
+  "model": "IRB 5710-110/2.3",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 110,
+  "reach_mm": 2300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5720-90-3-0-lid",
+  "brand": "abb",
+  "family": "IRB 5720",
+  "model": "IRB 5720-90/3.0 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 90,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5720-125-3-0",
+  "brand": "abb",
+  "family": "IRB 5720",
+  "model": "IRB 5720-125/3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 125,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5720-155-2-6-lid",
+  "brand": "abb",
+  "family": "IRB 5720",
+  "model": "IRB 5720-155/2.6 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 155,
+  "reach_mm": 2600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-5720-180-2-6",
+  "brand": "abb",
+  "family": "IRB 5720",
+  "model": "IRB 5720-180/2.6",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 180,
+  "reach_mm": 2600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "angle",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.05 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-660-180-3-15",
+  "brand": "abb",
+  "family": "IRB 660",
+  "model": "IRB 660-180/3.15",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 180,
+  "reach_mm": 3150,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-660-250-3-15",
+  "brand": "abb",
+  "family": "IRB 660",
+  "model": "IRB 660-250/3.15",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 250,
+  "reach_mm": 3150,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6710-175-2-65-lid",
+  "brand": "abb",
+  "family": "IRB 6710",
+  "model": "IRB 6710-175/2.65 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 175,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6710-175-2-95-lid",
+  "brand": "abb",
+  "family": "IRB 6710",
+  "model": "IRB 6710-175/2.95 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 175,
+  "reach_mm": 2950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6710-200-2-95",
+  "brand": "abb",
+  "family": "IRB 6710",
+  "model": "IRB 6710-200/2.95",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 200,
+  "reach_mm": 2950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6710-210-2-65",
+  "brand": "abb",
+  "family": "IRB 6710",
+  "model": "IRB 6710-210/2.65",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-140-3-2-lid",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-140/3.2 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 140,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-150-3-1-lid",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-150/3.1 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-160-3-2",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-160/3.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 160,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-170-3-1",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-170/3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-200-2-8-lid",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-200/2.8 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 200,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-210-2-8",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-210/2.8",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-215-2-65-lid",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-215/2.65 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 215,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6720-240-2-65",
+  "brand": "abb",
+  "family": "IRB 6720",
+  "model": "IRB 6720-240/2.65",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 240,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730-190-3-1-lid",
+  "brand": "abb",
+  "family": "IRB 6730",
+  "model": "IRB 6730-190/3.1 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 190,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730-210-3-1",
+  "brand": "abb",
+  "family": "IRB 6730",
+  "model": "IRB 6730-210/3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730-220-2-9-lid",
+  "brand": "abb",
+  "family": "IRB 6730",
+  "model": "IRB 6730-220/2.9 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730-240-2-9",
+  "brand": "abb",
+  "family": "IRB 6730",
+  "model": "IRB 6730-240/2.9",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 240,
+  "reach_mm": 2900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730-270-2-7",
+  "brand": "abb",
+  "family": "IRB 6730",
+  "model": "IRB 6730-270/2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 2700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.03 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730s-130-4-0-lid",
+  "brand": "abb",
+  "family": "IRB 6730S",
+  "model": "IRB 6730S-130/4.0 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 130,
+  "reach_mm": 4000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730s-150-4-0",
+  "brand": "abb",
+  "family": "IRB 6730S",
+  "model": "IRB 6730S-150/4.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 4000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730s-180-3-5-lid",
+  "brand": "abb",
+  "family": "IRB 6730S",
+  "model": "IRB 6730S-180/3.5 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 180,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730s-210-3-5",
+  "brand": "abb",
+  "family": "IRB 6730S",
+  "model": "IRB 6730S-210/3.5",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730s-220-3-1-lid",
+  "brand": "abb",
+  "family": "IRB 6730S",
+  "model": "IRB 6730S-220/3.1 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6730s-270-3-1",
+  "brand": "abb",
+  "family": "IRB 6730S",
+  "model": "IRB 6730S-270/3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.07 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6740-220-3-2-lid",
+  "brand": "abb",
+  "family": "IRB 6740",
+  "model": "IRB 6740-220/3.2 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6740-230-3-0-lid",
+  "brand": "abb",
+  "family": "IRB 6740",
+  "model": "IRB 6740-230/3.0 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 230,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6740-240-3-2",
+  "brand": "abb",
+  "family": "IRB 6740",
+  "model": "IRB 6740-240/3.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 240,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6740-260-3-0",
+  "brand": "abb",
+  "family": "IRB 6740",
+  "model": "IRB 6740-260/3.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 260,
+  "reach_mm": 3000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6740-270-2-8-lid",
+  "brand": "abb",
+  "family": "IRB 6740",
+  "model": "IRB 6740-270/2.8 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6740-310-2-8",
+  "brand": "abb",
+  "family": "IRB 6740",
+  "model": "IRB 6740-310/2.8",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 310,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.04 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6750s-185-3-9-lid",
+  "brand": "abb",
+  "family": "IRB 6750S",
+  "model": "IRB 6750S-185/3.9 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 185,
+  "reach_mm": 3900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6750s-215-3-9",
+  "brand": "abb",
+  "family": "IRB 6750S",
+  "model": "IRB 6750S-215/3.9",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 215,
+  "reach_mm": 3900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6750s-220-3-6-lid",
+  "brand": "abb",
+  "family": "IRB 6750S",
+  "model": "IRB 6750S-220/3.6 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 3600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6750s-270-3-2-lid",
+  "brand": "abb",
+  "family": "IRB 6750S",
+  "model": "IRB 6750S-270/3.2 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6750s-270-3-6",
+  "brand": "abb",
+  "family": "IRB 6750S",
+  "model": "IRB 6750S-270/3.6",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 270,
+  "reach_mm": 3600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6750s-350-3-2",
+  "brand": "abb",
+  "family": "IRB 6750S",
+  "model": "IRB 6750S-350/3.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 350,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "rack"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6760-150-3-5",
+  "brand": "abb",
+  "family": "IRB 6760",
+  "model": "IRB 6760-150/3.5",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.08 mm repeatability for the family; the larger value is shown.  Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6760-200-3-2",
+  "brand": "abb",
+  "family": "IRB 6760",
+  "model": "IRB 6760-200/3.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 200,
+  "reach_mm": 3200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.08 mm repeatability for the family; the larger value is shown.  Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6790-205-2-80",
+  "brand": "abb",
+  "family": "IRB 6790",
+  "model": "IRB 6790-205/2.80",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 205,
+  "reach_mm": 2800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP69"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Foundry Prime 3 protection. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-6790-235-2-65",
+  "brand": "abb",
+  "family": "IRB 6790",
+  "model": "IRB 6790-235/2.65",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 235,
+  "reach_mm": 2650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP69"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Foundry Prime 3 protection. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-760-450-3-18",
+  "brand": "abb",
+  "family": "IRB 760",
+  "model": "IRB 760-450/3.18",
+  "category": "palletiser",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 450,
+  "reach_mm": 3180,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-280-3-5-lid",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-280/3.5 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-310-3-5",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-310/3.5",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 310,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-325-3-3-lid",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-325/3.3 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 325,
+  "reach_mm": 3300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-360-3-3",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-360/3.3",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 3300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-390-3-1-lid",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-390/3.1 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 390,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-400-2-85-lid",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-400/2.85 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 400,
+  "reach_mm": 2850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-430-3-1",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-430/3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 430,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7710-500-2-85",
+  "brand": "abb",
+  "family": "IRB 7710",
+  "model": "IRB 7710-500/2.85",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.06 to 0.1 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-400-3-3-lid",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-400/3.3 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 400,
+  "reach_mm": 3300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-400-3-5-lid",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-400/3.5 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 400,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-450-3-5",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-450/3.5",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 450,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-480-3-1-lid",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-480/3.1 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 480,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-510-3-3",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-510/3.3",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 510,
+  "reach_mm": 3300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-530-3-1",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-530/3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 530,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-560-2-9-lid",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-560/2.9 LID",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 560,
+  "reach_mm": 2900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-7720-620-2-9",
+  "brand": "abb",
+  "family": "IRB 7720",
+  "model": "IRB 7720-620/2.9",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 620,
+  "reach_mm": 2900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V250XT",
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.06 mm repeatability for the family; the larger value is shown. Foundry protection is an option. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-8700-550-4-20",
+  "brand": "abb",
+  "family": "IRB 8700",
+  "model": "IRB 8700-550/4.20",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 550,
+  "reach_mm": 4200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.08 mm repeatability for the family; the larger value is shown. Foundry protection is an option. LID versions are listed too, without a separate payload in the text read. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-8700-800-3-50",
+  "brand": "abb",
+  "family": "IRB 8700",
+  "model": "IRB 8700-800/3.50",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 800,
+  "reach_mm": 3500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "controller": [
+   "OmniCore V400XT"
+  ],
+  "environments": [
+   "foundry"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.05 to 0.08 mm repeatability for the family; the larger value is shown. Foundry protection is an option. LID versions are listed too, without a separate payload in the text read. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-910inv-3-0-35",
+  "brand": "abb",
+  "family": "IRB 910INV",
+  "model": "IRB 910INV-3/0.35",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 1,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-910inv-6-0-55",
+  "brand": "abb",
+  "family": "IRB 910INV",
+  "model": "IRB 910INV-6/0.55",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 1,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-920-6-0-45",
+  "brand": "abb",
+  "family": "IRB 920",
+  "model": "IRB 920-6/0.45",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.009 to 0.02 mm repeatability for the family; the larger value is shown. IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-920-6-0-55",
+  "brand": "abb",
+  "family": "IRB 920",
+  "model": "IRB 920-6/0.55",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.009 to 0.02 mm repeatability for the family; the larger value is shown. IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-920-6-0-65",
+  "brand": "abb",
+  "family": "IRB 920",
+  "model": "IRB 920-6/0.65",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.009 to 0.02 mm repeatability for the family; the larger value is shown. IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-920t-6-0-45",
+  "brand": "abb",
+  "family": "IRB 920T",
+  "model": "IRB 920T-6/0.45",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.009 to 0.02 mm repeatability for the family; the larger value is shown. IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-920t-6-0-55",
+  "brand": "abb",
+  "family": "IRB 920T",
+  "model": "IRB 920T-6/0.55",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.009 to 0.02 mm repeatability for the family; the larger value is shown. IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-920t-6-0-65",
+  "brand": "abb",
+  "family": "IRB 920T",
+  "model": "IRB 920T-6/0.65",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30",
+   "IP54"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.009 to 0.02 mm repeatability for the family; the larger value is shown. IP54 and cleanroom are options. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-930-12-0-85",
+  "brand": "abb",
+  "family": "IRB 930",
+  "model": "IRB 930-12/0.85",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 12,
+  "reach_mm": 850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.01 to 0.02 mm repeatability for the family; the larger value is shown. The ball screw area is IP20. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-930-12-1-05",
+  "brand": "abb",
+  "family": "IRB 930",
+  "model": "IRB 930-12/1.05",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 12,
+  "reach_mm": 1050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.01 to 0.02 mm repeatability for the family; the larger value is shown. The ball screw area is IP20. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-irb-930-22-1-05",
+  "brand": "abb",
+  "family": "IRB 930",
+  "model": "IRB 930-22/1.05",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 22,
+  "reach_mm": 1050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "OmniCore E10",
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ABB gives 0.01 to 0.02 mm repeatability for the family; the larger value is shown. The ball screw area is IP20. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-1910-10-1-52-powa",
+  "brand": "abb",
+  "family": "PoWa",
+  "model": "CRB 1910-10/1.52 PoWa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 11,
+  "reach_mm": 1520,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "11 kg only with the wrist pointing down. Reach to the tool centre point is 1.67 m. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-1910-13-1-34-powa",
+  "brand": "abb",
+  "family": "PoWa",
+  "model": "CRB 1910-13/1.34 PoWa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 13,
+  "payload_max_kg": 14,
+  "reach_mm": 1340,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "14 kg only with the wrist pointing down. Reach to the tool centre point is 1.49 m. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-1920-16-1-96-powa",
+  "brand": "abb",
+  "family": "PoWa",
+  "model": "CRB 1920-16/1.96 PoWa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 16,
+  "payload_max_kg": 17,
+  "reach_mm": 1960,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "17 kg only with the wrist pointing down. Reach to the tool centre point is 2.1 m. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-1920-20-1-67-powa",
+  "brand": "abb",
+  "family": "PoWa",
+  "model": "CRB 1920-20/1.67 PoWa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 20,
+  "payload_max_kg": 22,
+  "reach_mm": 1670,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "22 kg only with the wrist pointing down. Reach to the tool centre point is 1.82 m. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
+  "id": "abb-crb-1920-30-1-35-powa",
+  "brand": "abb",
+  "family": "PoWa",
+  "model": "CRB 1920-30/1.35 PoWa",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 30,
+  "payload_max_kg": 32,
+  "reach_mm": 1350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "OmniCore C30",
+   "OmniCore C90XT"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "source_url": "https://library.e.abb.com/public/5fee25f6a0434d548132ae7701c5f870/9AKK107992A0209_en_L_Robotics%20product%20range%20brochure%202026%20-%20selection%20table-%20PDF%2016pages.pdf?x-sign=uIVxLefxNu8mFn%2Bf8qgUSppGqyqGFmIUKGaYlKmIbU1QM0yVWQqeWylTiY1C6a5v",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "32 kg only with the wrist pointing down. Reach to the tool centre point is 1.52 m. Controllers follow from the size ranges in the OmniCore datasheet, not from a list per robot.",
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_standards": [
+   "ISO 10218:2025"
+  ]
+ },
+ {
   "id": "denso-cobotta",
   "brand": "denso",
   "family": "COBOTTA",

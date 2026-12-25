@@ -40,5 +40,12 @@
   "country": "Japan",
   "website": "https://www.densorobotics-europe.com",
   "colour_hex": "#DC0032"
+ },
+ {
+  "id": "abb",
+  "name": "ABB Robotics",
+  "country": "Switzerland",
+  "website": "https://www.abb.com/robotics",
+  "colour_hex": "#FF000F"
  }
 ]
