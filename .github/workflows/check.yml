@@ -1,5 +1,5 @@
 # Validates the data, builds the site and runs the tests on every push. It does not publish anything.
-# When the site is ready to go public, add the deploy job from the camera catalogue's deploy.yml.
+# Publishing is in deploy.yml.
 name: Check data and build
 
 on:

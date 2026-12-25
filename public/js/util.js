@@ -89,3 +89,6 @@ export function toCSV(rows, columns) {
   return [columns.join(","), ...rows.map((r) => columns.map((c) => cell(r[c])).join(","))].join("\r\n") + "\r\n";
 }
 
+/** Shown with every set of figures: shortlist, robot pages, comparison and controllers. */
+export const CONFIRM_NOTE = "These figures are copied from makers' documents and can contain mistakes or be out of date. Confirm them with the maker before you buy, quote or design.";
+export const confirmNote = () => `<p class="callout confirm">${esc(CONFIRM_NOTE)}</p>`;

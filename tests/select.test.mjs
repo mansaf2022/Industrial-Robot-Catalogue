@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { derive, evaluate, shortlist, ipLevel } from "../public/js/select/engine.js";
 import { STEPS, QUESTIONS, INDUSTRIES, TASKS, readAnswers, writeAnswers, mattersFor } from "../public/js/select/questions.js";
-import { feedbackText, formUrl } from "../public/js/ui/feedback.js";
+import { feedbackText, formUrl, errorFormUrl } from "../public/js/ui/feedback.js";
 import { loadData } from "../scripts/validate.mjs";
 
 const { robots } = loadData();
@@ -197,6 +197,12 @@ test("arms sold without a controller, optional fourth axes and flat-moving delta
   assert.equal(level(three, { motion: "turn" }, "motion"), "fail");
   assert.equal(level({ category: "delta", axes: 2 }, {}, "motion"), "warn");
   assert.equal(level({ category: "delta", axes: 2 }, { motion: "straight" }, "motion"), "fail");
+});
+
+test("the error report opens the same form", () => {
+  const u = new URL(errorFormUrl("https://docs.google.com/forms/d/e/abc/viewform?usp=pp_url&entry.22=TEST"));
+  assert.ok(u.searchParams.get("entry.22").startsWith("Error report\nRobot:"));
+  assert.equal(errorFormUrl(""), null);
 });
 
 test("the start page opens on the questionnaire", () => {

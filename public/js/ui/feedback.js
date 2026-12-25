@@ -20,17 +20,23 @@ const resultLines = ({ a, requirement, robots, total }) => [
 
 const MARK = "TEST";
 const MAX_URL = 6000; // cautious: very long links can be refused. The answer code alone restores the requirement
-/** The form link with the requirement and shortlist in place of TEST, or null when `template` isn't usable. */
-export function formUrl(template, data) {
+/** The form link with `text` in place of TEST, or null when `template` isn't usable. `short` is used when the link gets too long. */
+function fillForm(template, text, short = text) {
   let url;
   try { url = new URL(template); } catch { return null; }
   if (url.protocol !== "https:" || url.hostname !== "docs.google.com" || !url.pathname.startsWith("/forms/")) return null;
   const field = [...url.searchParams].find(([k, v]) => /^entry\.\d+$/.test(k) && v.trim() === MARK)?.[0];
   if (!field) return null;
-  url.searchParams.set(field, resultLines(data).join("\n"));
-  if (url.href.length > MAX_URL) url.searchParams.set(field, resultLines({ ...data, requirement: [] }).slice(2).join("\n"));
+  url.searchParams.set(field, text);
+  if (url.href.length > MAX_URL) url.searchParams.set(field, short);
   return url.href;
 }
+
+/** The form link with the requirement and shortlist filled in. */
+export const formUrl = (template, data) => fillForm(template, resultLines(data).join("\n"), resultLines({ ...data, requirement: [] }).slice(2).join("\n"));
+
+/** The same form, filled in as an error report (About page). */
+export const errorFormUrl = (template) => fillForm(template, "Error report\nRobot: \nWrong value or link: \nCorrect value, and a link to the document that shows it: ");
 
 /** The message to send. `include` adds the requirement and the first robots, so the result can be looked at again. */
 export function feedbackText(f, { include = true, ...data }) {

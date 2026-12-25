@@ -1,5 +1,5 @@
 // Robot page: every published spec, what the source did not give, and a simple reach drawing.
-import { esc, num, typeLabel, payloadText, brandStyle, REACH_BASIS } from "../util.js";
+import { esc, num, typeLabel, payloadText, brandStyle, REACH_BASIS, confirmNote } from "../util.js";
 import { pinButton } from "./compare.js";
 import { controlCard } from "./control.js";
 import { TASKS, INDUSTRIES, question } from "../select/questions.js";
@@ -101,6 +101,7 @@ export function renderRobot(root, { bot: c, brand: b, backHref, links, outside }
         <a class="btn" href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
       </div>
     </header>
+    ${confirmNote()}
     <div class="bot-grid">
       <section class="card specs"><h3>Specifications</h3>
         <dl class="kv">${specRows(c).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>

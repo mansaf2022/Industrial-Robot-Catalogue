@@ -7,7 +7,7 @@
 // Reuses the browser modules (spec rows, key specs) so the static and live pages always agree.
 import { mkdirSync, rmSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { esc, typeLabel, CATEGORIES, inCategory, brandStyle } from "../public/js/util.js";
+import { esc, typeLabel, CATEGORIES, inCategory, brandStyle, confirmNote } from "../public/js/util.js";
 import { specRows, missing, reachDrawing, COBOT_NOTE } from "../public/js/ui/detail.js";
 import { keySpec } from "../public/js/ui/table.js";
 import { controlCard, linkFacts, linkScope, networkNames, outsideName, sources, verifyTag, ROUTES } from "../public/js/ui/control.js";
@@ -131,6 +131,7 @@ function robotPage(c, b, ctx) {
       <a class="btn" href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
     </div>
   </header>
+  ${confirmNote()}
   <div class="bot-grid static">
     <section class="card specs"><h2 class="h3">Specifications</h2>
       <dl class="kv">${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
@@ -169,6 +170,7 @@ function listPage(ctx) {
   }).join("");
   const body = `<main id="main" class="page about" tabindex="-1">
   <div class="page-head"><h1>All robots</h1><p class="muted">${meta.count} robots from ${meta.brands} brands. <a href="index.html#/select">Answer a few questions</a> to get a shortlist, or <a href="index.html#/finder">filter and sort the list</a>. Cobots are listed under their mechanical type.</p></div>
+  ${confirmNote()}
   ${sections}
 </main>
 ${footer(meta, "")}`;
@@ -217,6 +219,7 @@ function controllersPage(ctx) {
   }).join("");
   const body = `<main id="main" class="page about controllers" tabindex="-1">
   <div class="page-head"><h1>Controllers and PLCs</h1><p class="muted">PLCs and controllers sold separately, the robots they can work with, and the robot makers' own controllers.</p></div>
+  ${confirmNote()}
   <section class="card"><h2 class="h3">How to read this page</h2>
     <dl class="kv">${Object.values(ROUTES).map((r) => `<dt>${esc(r.title)}</dt><dd>${esc(r.text)}</dd>`).join("")}</dl>
     <p>This is a first list. A robot or controller that isn't here is <strong>not ruled out</strong>: ask the maker. Networks include options that cost extra. Lifecycle status is from the date checked, so look again before you order. Most robot makers name a PLC maker or family, not a model. The models here are examples: confirm the exact one.</p>

@@ -1,6 +1,6 @@
 // Questionnaire view: one step at a time with a live count, then a shortlist with reasons.
 // All answers are in the page address, and also kept in this browser so a reload doesn't lose them.
-import { esc, num, brandStyle, typeLabel } from "../util.js";
+import { esc, num, brandStyle, typeLabel, CONFIRM_NOTE, confirmNote } from "../util.js";
 import { keySpec } from "./table.js";
 import { pinButton } from "./compare.js";
 import { renderFeedback, clearFeedback } from "./feedback.js";
@@ -160,7 +160,7 @@ export function resultText(s, a, brandOf) {
     "Robot requirement", ...summaryRows(a).flatMap((g) => g.rows.map(([k, v]) => `- ${k}: ${v}`)),
     ...figures(s.need, a).map(([k, v, n]) => `- ${k}: ${v}${n ? ` (${n})` : ""}`),
     "", `Shortlist (first ${Math.min(FIRST, s.fits.length)} of ${s.fits.length} that fit)`, ...s.fits.slice(0, FIRST).map(line),
-    "", "This is a first selection from published data. Simulate the cell, assess the risks of the whole application, and test with real parts before ordering.",
+    "", CONFIRM_NOTE, "This is a first selection from published data. Simulate the cell, assess the risks of the whole application, and test with real parts before ordering.",
   ].join("\n");
 }
 
@@ -174,6 +174,7 @@ function renderResult(root, a, { robots, brandOf, go, reset, onCompare, feedback
     <div class="page-head"><h2 tabindex="-1" id="select-title">${!answered ? "No answers yet" : s.fits.length ? `${plural(s.fits.length, "robot fits", "robots fit")} what you told us` : "No robot fits all of this"}</h2>
       <p class="muted">${!answered ? "Every robot still fits. Answer a few questions to get a shortlist." : s.fits.length ? "First come the robots with the fewest open points (to check or to ask), then those the maker names for your task, then the smallest." : "Change the requirement that matters least, or ask a maker about a special version."}</p></div>
     <nav aria-label="Questionnaire steps">${progress(-1, a)}</nav>
+    ${s.fits.length && answered ? confirmNote() : ""}
     ${key.length && answered ? `<p class="callout">Without the ${key.map(([t, n]) => `<button type="button" class="link" data-go="${n}">${t}</button>`).join(" and the ")}, this list is only a rough start.</p>` : ""}
     ${!s.fits.length && alone.length ? `<section class="card near"><h3>What stands in the way</h3><ul>${alone.map((r) => `<li>Only <strong>${esc(r.label.toLowerCase())}</strong> rules out ${plural(r.alone, "robot")}.</li>`).join("")}</ul></section>` : ""}
     <div class="ask-grid result-grid">

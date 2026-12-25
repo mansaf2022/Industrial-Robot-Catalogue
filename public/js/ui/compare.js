@@ -1,6 +1,6 @@
 // Compare: up to 4 pinned robots (kept in localStorage), a tray at the bottom of the page,
 // and a side-by-side view with differences and the best values highlighted.
-import { esc, num, typeLabel, brandStyle, maxPayload } from "../util.js";
+import { esc, num, typeLabel, brandStyle, maxPayload, confirmNote } from "../util.js";
 import { specRows } from "./detail.js";
 
 export const MAX = 4;
@@ -131,6 +131,7 @@ export function renderCompare(root, { bots, brandOf, onRemove }) {
   root.innerHTML = `
     <div class="page-head"><h2>Compare ${bots.length} robot${bots.length === 1 ? "" : "s"}</h2>
       <p class="muted">Rows that differ are marked. Makers measure reach and cycle time in different ways, so those are not ranked.</p></div>
+    ${confirmNote()}
     <div class="card-bar no-print">
       <label class="check"><input type="checkbox" data-only-diff> Only show rows that differ</label>
       <button type="button" class="btn" data-print>Print / save as PDF</button>

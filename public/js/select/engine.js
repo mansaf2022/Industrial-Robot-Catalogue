@@ -68,7 +68,7 @@ const supplyCheck = (c) => (MECHANICS_ONLY.test(c.notes)
 function axesCheck(c, a) {
   const need = { straight: 3, turn: 4, tilt: 5 }[a.motion];
   const label = "Movement";
-  if (!need) return c.axes === 2 ? res("motion", label, "warn", "2 axes, so it moves in one vertical plane only") : null;
+  if (!need) return c.axes === 2 ? res("motion", label, "warn", "2 axes, so it moves in one plane only") : null;
   if (need === 4 && c.axes === 3 && OPTIONAL_TURN.test(c.notes)) return res("motion", label, "warn", "3 axes. Turning needs the maker's optional fourth axis");
   if (c.axes < need) return res("motion", label, "fail", `${c.axes} axes, ${need} or more needed`);
   if (a.motion === "tilt" && c.axes === 5) return res("motion", label, "warn", "5 axes, so it can't reach every angle");

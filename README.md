@@ -4,7 +4,7 @@ A static website that helps someone select an industrial robot or cobot from the
 A questionnaire gives a shortlist with reasons; the full list of robots is a second page.
 Plain HTML/CSS/JS, no backend. Built from the code of the Industrial Camera Catalogue.
 
-**Status: private pilot, not published.** Brands so far: FANUC, Universal Robots and Epson (pilot), and ABB, KUKA, Yaskawa, Kawasaki, Nachi, Mitsubishi Electric, DENSO and Stäubli (set 1); Doosan, Techman, JAKA, Dobot, Elite, FAIRINO, Huayan, AUBO, Rainbow, Hanwha, Kassow and NEURA (set 2); Yamaha, Shibaura, Inovance, EFORT, HD Hyundai, Comau, ROKAE, SIASUN, HIWIN, Delta, IAI and Estun (set 3); Panasonic, OTC Daihen, Franka, Flexiv, Neuromeka, Agile Robots, UFACTORY, Standard Bots, Brooks, igus, Codian, autonox and Schneider Electric (set 4).
+Brands: FANUC, Universal Robots and Epson (pilot), and ABB, KUKA, Yaskawa, Kawasaki, Nachi, Mitsubishi Electric, DENSO and Stäubli (set 1); Doosan, Techman, JAKA, Dobot, Elite, FAIRINO, Huayan, AUBO, Rainbow, Hanwha, Kassow and NEURA (set 2); Yamaha, Shibaura, Inovance, EFORT, HD Hyundai, Comau, ROKAE, SIASUN, HIWIN, Delta, IAI and Estun (set 3); Panasonic, OTC Daihen, Franka, Flexiv, Neuromeka, Agile Robots, UFACTORY, Standard Bots, Brooks, igus, Codian, autonox and Schneider Electric (set 4).
 
 ## Commands (Node 18+, no dependencies; Python 3 for `serve`)
 ```
@@ -65,10 +65,15 @@ One row per controller in `data/controllers.csv`. `name` must match the robots' 
 ## URLs
 `#/select/<step>?<answers>`, `#/select/result?<answers>`, `#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`
 
-## Before publishing
-- Set `site.url` and `site.issues_url` in `settings.json`.
-- `.github/workflows/check.yml` only checks the project. There is no publishing workflow yet.
-- Brand colours in `brands.csv` are provisional.
+## Publishing
+Address: https://mansaf2022.github.io/Industrial-Robot-Catalogue/ (`site.url` in `settings.json`).
+
+`.github/workflows/deploy.yml` builds, tests and publishes `public/` to GitHub Pages on every push to `main`. It does nothing while the repository is private. To publish the first time:
+1. Make the repository public (Settings, General, Danger Zone). The code, the data and the whole history become visible.
+2. Settings, Pages, Source: "GitHub Actions".
+3. Actions, "Publish to GitHub Pages", Run workflow.
+
+`.github/workflows/check.yml` checks pull requests, and `main`. Brand colours in `brands.csv` are provisional.
 
 ## Licence
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see `LICENSE`.
