@@ -20,6 +20,7 @@ export const TASKS = [
   { id: "painting", label: "Painting", types: ["articulated"] },
   { id: "dispensing", label: "Gluing or dispensing", types: ["scara", "articulated"] },
   { id: "finishing", label: "Grinding or finishing", types: ["articulated"] },
+  { id: "machining", label: "Milling, drilling or cutting", types: ["articulated"] },
   { id: "inspection", label: "Inspection", types: ["articulated", "scara"] },
   { id: "other", label: "Another task", types: [] },
 ];
