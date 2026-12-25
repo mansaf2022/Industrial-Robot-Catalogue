@@ -186,6 +186,19 @@ test("the feedback form link carries the requirement in place of TEST", () => {
   for (const bad of ["", undefined, base, "https://evil.example/forms/?entry.2=TEST", "javascript:alert(1)", "http://docs.google.com/forms/?entry.2=TEST"]) assert.equal(formUrl(bad, data), null);
 });
 
+test("arms sold without a controller, optional fourth axes and flat-moving deltas are flagged", () => {
+  const level = (over, a, key) => evaluate(bot(over), a).find((k) => k.key === key)?.level;
+  assert.equal(level({ notes: "Robot mechanics only; it can be combined with any control platform." }, {}, "supply"), "warn");
+  assert.equal(level({ notes: "Robot mechanics without motors or controller. Article 1." }, {}, "supply"), "warn");
+  assert.equal(level({ notes: "Good mechanics." }, {}, "supply"), undefined);
+  const three = { category: "delta", axes: 3 };
+  assert.equal(level({ ...three, notes: "Three axes, or four with the rotational axis." }, { motion: "turn" }, "motion"), "warn");
+  assert.equal(level({ ...three, notes: "Three axes, or four with the optional rotation axis (stated)." }, { motion: "turn" }, "motion"), "warn");
+  assert.equal(level(three, { motion: "turn" }, "motion"), "fail");
+  assert.equal(level({ category: "delta", axes: 2 }, {}, "motion"), "warn");
+  assert.equal(level({ category: "delta", axes: 2 }, { motion: "straight" }, "motion"), "fail");
+});
+
 test("the start page opens on the questionnaire", () => {
   const html = readFileSync(new URL("../public/index.html", import.meta.url), "utf8");
   assert.ok(html.includes('id="view-select"') && html.includes('href="#/select"'));

@@ -137,8 +137,8 @@ const byLevel = (checks) => [...checks].sort((x, y) => ORDER[x.level] - ORDER[y.
 
 function robotCard(x, { brandOf, gapKeys, open }) {
   const b = brandOf(x.bot), checks = byLevel(x.checks.filter((k) => !gapKeys.has(k.key)));
-  // Special versions often come with conditions, and those are in the robot's notes.
-  const showNotes = x.bot.notes && x.checks.some((k) => k.key.startsWith("env.") && k.level !== "unknown");
+  // Special versions, arms sold without a controller and optional axes come with conditions, and those are in the robot's notes.
+  const showNotes = x.bot.notes && x.checks.some((k) => (k.key.startsWith("env.") && k.level !== "unknown") || k.key === "supply" || (k.key === "motion" && k.level === "warn"));
   const n = (l) => checks.filter((k) => k.level === l).length;
   const tally = [["ok", n("pass"), "met"], ["caution", n("warn"), "to check"], ["unknown", n("unknown"), "to ask"]]
     .filter(([, k]) => k).map(([cls, k, t]) => `<span class="badge ${cls}">${k} ${t}</span>`).join("");

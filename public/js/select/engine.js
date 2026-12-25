@@ -57,10 +57,19 @@ function typeCheck(c, a) {
     : res("task", label, "warn", `not the usual robot type for ${name}`);
 }
 
+// Two facts the data keeps only in its notes, in these fixed phrases.
+const OPTIONAL_TURN = /Three axes, or four with the (optional rotation|rotational) axis/;
+const MECHANICS_ONLY = /^Robot mechanics (only|without)/;
+
+/** Some makers sell the arm alone, so the buyer must find a controller for it. */
+const supplyCheck = (c) => (MECHANICS_ONLY.test(c.notes)
+  ? res("supply", "Supply", "warn", "sold as robot mechanics. Plan a separate controller, and ask if motors are included") : null);
+
 function axesCheck(c, a) {
   const need = { straight: 3, turn: 4, tilt: 5 }[a.motion];
-  if (!need) return null;
   const label = "Movement";
+  if (!need) return c.axes === 2 ? res("motion", label, "warn", "2 axes, so it moves in one vertical plane only") : null;
+  if (need === 4 && c.axes === 3 && OPTIONAL_TURN.test(c.notes)) return res("motion", label, "warn", "3 axes. Turning needs the maker's optional fourth axis");
   if (c.axes < need) return res("motion", label, "fail", `${c.axes} axes, ${need} or more needed`);
   if (a.motion === "tilt" && c.axes === 5) return res("motion", label, "warn", "5 axes, so it can't reach every angle");
   return res("motion", label, "pass", `${c.axes} axes`);
@@ -219,6 +228,7 @@ export function evaluate(c, a, r = derive(a)) {
     ...listChecks(c, a, "net", "networks", "supported, may be an option"),
     ...listChecks(c, a, "opt", "options", "offered by the maker"),
     ...listChecks(c, a, "safe", "safety_functions", "offered by the maker"),
+    supplyCheck(c),
     c.status === "legacy" ? res("status", "Availability", "warn", "discontinued by the maker") : null,
     sizeNote(c, r),
   ].filter(Boolean);
