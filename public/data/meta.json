@@ -1,15 +1,15 @@
 {
- "built": "2026-12-25T12:05:42.065Z",
- "count": 584,
- "brands": 8,
+ "built": "2026-12-25T12:07:45.802Z",
+ "count": 612,
+ "brands": 9,
  "byCategory": {
-  "articulated": 435,
+  "articulated": 462,
   "delta": 26,
-  "palletiser": 15,
+  "palletiser": 16,
   "scara": 108
  },
- "cobots": 52,
- "verifyCount": 190,
+ "cobots": 55,
+ "verifyCount": 201,
  "columns": [
   "id",
   "brand",

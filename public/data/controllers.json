@@ -791,5 +791,55 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "From the page for the KR C5 micro with iiQKA.OS2, whose size differs from the older KR C5 micro; confirm that it is the KR C5 micro-2. KUKA says all current fieldbus standards are supported, without naming them."
+ },
+ {
+  "brand": "yaskawa",
+  "name": "YRC1000",
+  "networks": [
+   "profinet",
+   "devicenet",
+   "profibus",
+   "ethernet-ip",
+   "modbus-tcp",
+   "cc-link",
+   "ethercat"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ],
+  "supply": "AC 380-480 V",
+  "ip": "IP54",
+  "source_url": "https://www.yaskawa.eu.com/products/robots/controller/productdetail/product/yrc1000_583",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Safe speed and zone monitoring need the optional functional safety software. Up to 3 external axis controllers per robot cabinet. The supply is from the American product page."
+ },
+ {
+  "brand": "yaskawa",
+  "name": "YRC1000micro",
+  "networks": [
+   "ethernet-ip",
+   "profinet",
+   "profibus",
+   "devicenet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "extra-axes",
+   "vision"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "source_url": "https://www.yaskawa.eu.com/products/robots/controller/productdetail/product/yrc1000micro_582",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "For small robots up to 12 kg payload, with up to 2 additional external axes. Safe speed and zone monitoring need the optional functional safety software."
  }
 ]

@@ -54,5 +54,12 @@
   "country": "Germany",
   "website": "https://www.kuka.com",
   "colour_hex": "#FF5800"
+ },
+ {
+  "id": "yaskawa",
+  "name": "Yaskawa Motoman",
+  "country": "Japan",
+  "website": "https://www.motoman.com",
+  "colour_hex": "#0068B7"
  }
 ]
