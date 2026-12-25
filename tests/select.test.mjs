@@ -92,6 +92,15 @@ test("IP codes: immersion is not a jet test, and the wrist counts too", () => {
   assert.equal(level(bot({ ip_body: ["IP65"], ip_wrist: ["IP20"] }), { wet: "splash" }, "wet"), "fail");
 });
 
+test("explosion protection is always a point to confirm", () => {
+  assert.equal(level(bot({ environments: ["explosion-proof"] }), { env: ["explosion-proof"] }, "env.explosion-proof"), "warn");
+  assert.equal(level(bot({ environments: ["esd"] }), { env: ["esd", "explosion-proof"] }, "env.explosion-proof"), "unknown");
+  assert.equal(level(bot({ environments: ["esd"] }), { env: ["esd"] }, "env.esd"), "pass");
+});
+
+test("a use the maker states counts even on a robot sold for one job", () =>
+  assert.equal(level(bot({ application: ["painting"], uses: ["painting", "dispensing"] }), { task: "dispensing" }, "task"), "pass"));
+
 test("cycle time never removes a robot and is never 'met'", () => {
   for (const ppm of [1, 30, 500]) for (const c of robots) assert.ok(!["fail", "pass"].includes(level(c, { ppm }, "ppm")));
 });

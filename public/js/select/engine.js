@@ -46,12 +46,12 @@ function typeCheck(c, a) {
   if (!task || task.id === "other") return null;
   const label = "Task", name = task.label.toLowerCase();
   const soldFor = { welding: ["arc-welding", "spot-welding"], painting: ["painting"], education: [] };
+  if (c.uses?.includes(task.id)) return res("task", label, "pass", `the maker lists ${name}`);
   if (c.application) {
     return c.application.some((x) => soldFor[x]?.includes(task.id))
       ? res("task", label, "pass", `sold for ${c.application.join(", ")}`)
       : res("task", label, "warn", `the maker sells this model for ${c.application.join(", ")}`);
   }
-  if (c.uses?.includes(task.id)) return res("task", label, "pass", `the maker lists ${name}`);
   return task.types.includes(c.category)
     ? res("task", label, "pass", `a usual robot type for ${name}`)
     : res("task", label, "warn", `not the usual robot type for ${name}`);
@@ -168,7 +168,7 @@ const bestIp = (codes, need) => codes.map((c) => ipLevel(c, need)).sort((x, y) =
 function ipCheck(c, a) {
   if (!a.wet || a.wet === "dry") return null;
   const label = "Protection";
-  if (!c.ip_body) return res("wet", label, "unknown", ASK);
+  if (!c.ip_body) return res("wet", label, "unknown", c.environments?.includes("washdown") ? "the maker names wet use, but gives no rating here. Ask for it" : ASK);
   const body = bestIp(c.ip_body, a.wet), wrist = c.ip_wrist ? bestIp(c.ip_wrist, a.wet) : null;
   const level = wrist && RANK[wrist] > RANK[body] ? wrist : body;
   const codes = `${c.ip_body.join(" or ")} body${c.ip_wrist ? `, ${c.ip_wrist.join(" or ")} wrist` : ""}`;
@@ -199,6 +199,10 @@ const listChecks = (c, a, qid, field, met) => (a[qid] || []).map((id) => {
   return c[field]?.includes(id) ? res(`${qid}.${id}`, label, "pass", met) : res(`${qid}.${id}`, label, "unknown", `not stated, ask the maker`);
 });
 
+/** Explosion protection is certified per model, zone and country, so a published claim still needs confirming. */
+const confirmExplosion = (k) => (k.key === "env.explosion-proof" && k.level === "pass"
+  ? { ...k, level: "warn", text: "the maker states protection. Confirm the zone and certificate for this model and country" } : k);
+
 function sizeNote(c, r) {
   const max = maxPayload(c);
   return r.target && max > r.target * OVERSIZE ? res("size", "Size", "warn", "much larger than this load needs") : null;
@@ -211,7 +215,7 @@ export function evaluate(c, a, r = derive(a)) {
     wristCheck(c, r, { key: "inertia", label: "Wrist inertia", field: "wrist_inertia_kgm2", unit: "kg·m²", digits: 4, bend: r.bendInertia, roll: r.rollInertia }),
     reachCheck(c, a), strokeCheck(c, a), mountCheck(c, a), repeatCheck(c, a), cycleCheck(c, r),
     peopleCheck(c, a), ipCheck(c, a), cleanCheck(c, a), tempCheck(c, a),
-    ...listChecks(c, a, "env", "environments", "the maker offers a version for this"),
+    ...listChecks(c, a, "env", "environments", "the maker offers this model or a version for it").map(confirmExplosion),
     ...listChecks(c, a, "net", "networks", "supported, may be an option"),
     ...listChecks(c, a, "opt", "options", "offered by the maker"),
     ...listChecks(c, a, "safe", "safety_functions", "offered by the maker"),

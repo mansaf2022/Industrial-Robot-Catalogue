@@ -137,6 +137,8 @@ const byLevel = (checks) => [...checks].sort((x, y) => ORDER[x.level] - ORDER[y.
 
 function robotCard(x, { brandOf, gapKeys, open }) {
   const b = brandOf(x.bot), checks = byLevel(x.checks.filter((k) => !gapKeys.has(k.key)));
+  // Special versions often come with conditions, and those are in the robot's notes.
+  const showNotes = x.bot.notes && x.checks.some((k) => k.key.startsWith("env.") && k.level !== "unknown");
   const n = (l) => checks.filter((k) => k.level === l).length;
   const tally = [["ok", n("pass"), "met"], ["caution", n("warn"), "to check"], ["unknown", n("unknown"), "to ask"]]
     .filter(([, k]) => k).map(([cls, k, t]) => `<span class="badge ${cls}">${k} ${t}</span>`).join("");
@@ -144,7 +146,7 @@ function robotCard(x, { brandOf, gapKeys, open }) {
     <a class="ranked-link" href="#/robot/${encodeURIComponent(x.bot.id)}"><span class="ranked-main"><span class="brand-tag"><i></i>${esc(b.name)}</span> <strong>${esc(x.bot.model)}</strong> <span class="muted">${esc(typeLabel(x.bot))}</span></span></a>
     <span class="ranked-pin no-print">${pinButton(x.bot.id)}</span>
     <div class="ranked-vals">${esc(keySpec(x.bot))}${x.bot.verify ? ' <span class="verify" title="A value is inferred or the maker\'s documents disagree. See the robot page.">verify</span>' : ""}</div>
-    ${checks.length ? `<details${open ? " open" : ""}><summary>${tally || "Notes"}</summary>${checkList(checks)}</details>` : ""}</li>`;
+    ${checks.length ? `<details${open ? " open" : ""}><summary>${tally || "Notes"}</summary>${checkList(checks)}${showNotes ? `<p class="note"><strong>Notes:</strong> ${esc(x.bot.notes)}</p>` : ""}</details>` : ""}</li>`;
 }
 
 function summaryRows(a) {

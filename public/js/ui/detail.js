@@ -1,7 +1,12 @@
 // Robot page: every published spec, what the source did not give, and a simple reach drawing.
 import { esc, num, typeLabel, payloadText, brandStyle, REACH_BASIS } from "../util.js";
 import { pinButton } from "./compare.js";
+import { TASKS, INDUSTRIES, question } from "../select/questions.js";
 
+// Data values as the questionnaire names them. A value it doesn't ask about is shown as words: "laser-processing" -> "Laser processing".
+const words = (id) => id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, " ");
+const ENV = { "food-grade": "Food grade", washdown: "Washdown", "explosion-proof": "Explosion-proof", cleanroom: "Cleanroom", esd: "Static-safe (ESD)", foundry: "Foundry" };
+const named = (ids, options) => ids.map((id) => options.find((o) => o.id === id)?.label ?? words(id)).join(", ");
 const list = (a) => (a ? a.join(", ") : null);
 /** Joint 4 outwards: "J4 26, J5 26, J6 11". */
 const perJoint = (a, unit, digits, first = 4) => `${a.map((v, i) => `J${first + i} ${num(v, digits)}`).join(", ")} ${unit}`;
@@ -30,6 +35,14 @@ export function specRows(c) {
     c.tcp_speed_mms && ["Max tool speed", `${num(c.tcp_speed_mms, 0)} mm/s`],
     c.collab_speed_mms && ["Collaborative speed", `up to ${num(c.collab_speed_mms, 0)} mm/s`],
     c.cycle_s && ["Cycle time", `${num(c.cycle_s)} s (${c.cycle_test})`],
+    c.uses && ["Uses the maker states", named(c.uses, TASKS)],
+    c.industries && ["Industries the maker states", named(c.industries, INDUSTRIES)],
+    c.environments && ["Special versions", c.environments.map((e) => ENV[e] ?? words(e)).join(", ")],
+    (c.temp_min_c != null || c.temp_max_c != null) && ["Ambient temperature", `${c.temp_min_c ?? "?"} to ${c.temp_max_c ?? "?"} °C`],
+    c.networks && ["Networks", named(c.networks, question("net").options)],
+    c.options && ["Options", named(c.options, question("opt").options)],
+    c.safety_functions && ["Safety functions", named(c.safety_functions, question("safe").options)],
+    c.safety_standards && ["Safety standards", list(c.safety_standards)],
     c.safety && ["Safety", c.safety],
     c.controller && ["Controller", list(c.controller)],
     c.variants && ["Also covers", list(c.variants)],
