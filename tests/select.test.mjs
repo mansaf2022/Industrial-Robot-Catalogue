@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { derive, evaluate, shortlist, ipLevel } from "../public/js/select/engine.js";
 import { STEPS, QUESTIONS, INDUSTRIES, TASKS, readAnswers, writeAnswers, mattersFor } from "../public/js/select/questions.js";
+import { feedbackText } from "../public/js/ui/feedback.js";
 import { loadData } from "../scripts/validate.mjs";
 
 const { robots } = loadData();
@@ -140,6 +141,15 @@ test("question ids are unique, and notes point to real industries and tasks", ()
   const ids = new Set([...INDUSTRIES, ...TASKS].map((x) => x.id));
   for (const q of QUESTIONS) for (const k of Object.keys(q.matters || {})) assert.ok(ids.has(k), `${q.id}: ${k}`);
   assert.equal(mattersFor(STEPS[4].questions[1], { ind: "food" }).length, 1);
+});
+
+test("feedback holds what was typed, and the answer code brings the same requirement back", () => {
+  const a = { task: "packing", part: 2 };
+  const data = { a, requirement: [["Heaviest part", "2 kg"]], robots: ["X One"], total: 3 };
+  const text = feedbackText({ job: "Boxes", missing: " " }, data);
+  assert.ok(text.includes("Boxes") && text.includes("- X One") && !text.includes("missing or wrong"));
+  assert.deepEqual(readAnswers(new URLSearchParams(text.split("Answer code: ")[1])), a);
+  assert.ok(!feedbackText({ job: "Boxes" }, { ...data, include: false }).includes("Heaviest part"));
 });
 
 test("the start page opens on the questionnaire", () => {

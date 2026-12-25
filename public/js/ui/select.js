@@ -3,6 +3,7 @@
 import { esc, num, brandStyle, typeLabel } from "../util.js";
 import { keySpec } from "./table.js";
 import { pinButton } from "./compare.js";
+import { renderFeedback, clearFeedback } from "./feedback.js";
 import { STEPS, QUESTIONS, TASKS, readAnswers, writeAnswers, parseAnswer, mattersFor, answerText } from "../select/questions.js";
 import { shortlist, DEFAULT_MARGIN } from "../select/engine.js";
 
@@ -21,7 +22,7 @@ export function renderSelect(root, ctx) {
   const a = Object.keys(fromUrl).length ? fromUrl : savedAnswers();
   save(a);
   const go = (step) => { location.hash = selectHash(step, a); };
-  const reset = () => { save({}); location.hash = "#/select/1"; };
+  const reset = () => { save({}); clearFeedback(); location.hash = "#/select/1"; };
   if (ctx.step === "result") {
     ctx.setHash(selectHash("result", a));
     renderResult(root, a, { ...ctx, go, reset });
@@ -197,7 +198,12 @@ function renderResult(root, a, { robots, brandOf, go, reset, onCompare }) {
           <li><strong>Check the wrist properly.</strong> The moment and inertia here are minimums. The maker's load tool gives the real figure.</li>
           <li><strong>Assess the risks</strong> of the whole application, cobot or not.</li><li><strong>Test</strong> with real parts.</li></ol></section>
       </aside>
-    </div>`;
+    </div>
+    ${answered ? '<section class="card feedback no-print" id="feedback" aria-label="Feedback"></section>' : ""}`;
+  if (answered) renderFeedback(root.querySelector("#feedback"), {
+    a, requirement: summaryRows(a).flatMap((g) => g.rows), total: s.fits.length,
+    robots: s.fits.slice(0, FIRST).map((x) => `${brandOf(x.bot).name} ${x.bot.model}`),
+  });
 
   const list = root.querySelector("#fits"), more = root.querySelector("[data-more]");
   const draw = () => {

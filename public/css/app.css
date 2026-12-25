@@ -533,3 +533,15 @@ fieldset .q-help { margin: 0 0 8px; }
 }
 @media print { .steps { display: none; } .ask-grid { grid-template-columns: 1fr; } .gone { display: none; } .ranked > li { break-inside: avoid; } }
 #select-title:focus { outline: none; }
+
+/* ---------- feedback ---------- */
+.feedback { margin-top: 24px; } .feedback > p { margin: 0 0 16px; }
+.fb { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 28px; }
+.fb-fields { display: grid; gap: 18px; align-content: start; }
+.fb-send { display: flex; flex-direction: column; }
+.fb label[for] { display: block; font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+.fb .opts { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+.fb textarea, .fb input[type="text"] { width: 100%; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); resize: vertical; }
+.fb #fb-text { flex: 1; font-size: 13.5px; color: var(--muted); }
+.fb .ask-nav { margin-top: 12px; }
+@media screen and (max-width: 860px) { .fb { grid-template-columns: minmax(0, 1fr); } }
