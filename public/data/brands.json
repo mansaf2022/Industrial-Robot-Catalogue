@@ -150,7 +150,7 @@
   "id": "aubo",
   "name": "AUBO Robotics",
   "country": "China",
-  "website": "https://www.aubo-robotics.com",
+  "website": "https://www.aubo-robotics.cn",
   "colour_hex": "#E60012"
  },
  {
@@ -159,5 +159,75 @@
   "country": "Germany",
   "website": "https://neura-robotics.com",
   "colour_hex": "#5B2C83"
+ },
+ {
+  "id": "yamaha",
+  "name": "Yamaha Robotics",
+  "country": "Japan",
+  "website": "https://global.yamaha-motor.com/business/robot/",
+  "colour_hex": "#1B3C8C"
+ },
+ {
+  "id": "shibaura",
+  "name": "Shibaura Machine",
+  "country": "Japan",
+  "website": "https://www.shibaura-machine.co.jp",
+  "colour_hex": "#C8161D"
+ },
+ {
+  "id": "inovance",
+  "name": "Inovance",
+  "country": "China",
+  "website": "https://www.inovance.com",
+  "colour_hex": "#005EB8"
+ },
+ {
+  "id": "efort",
+  "name": "EFORT",
+  "country": "China",
+  "website": "https://efort.com.cn",
+  "colour_hex": "#F08300"
+ },
+ {
+  "id": "hd-hyundai",
+  "name": "HD Hyundai Robotics",
+  "country": "South Korea",
+  "website": "https://hd-hyundairobotics.com",
+  "colour_hex": "#00A651"
+ },
+ {
+  "id": "comau",
+  "name": "Comau",
+  "country": "Italy",
+  "website": "https://www.comau.com",
+  "colour_hex": "#E3001B"
+ },
+ {
+  "id": "rokae",
+  "name": "ROKAE",
+  "country": "China",
+  "website": "https://www.rokae.com",
+  "colour_hex": "#2B5DA8"
+ },
+ {
+  "id": "siasun",
+  "name": "SIASUN",
+  "country": "China",
+  "website": "https://en.siasun.com",
+  "colour_hex": "#D9251C"
+ },
+ {
+  "id": "hiwin",
+  "name": "HIWIN",
+  "country": "Taiwan",
+  "website": "https://hiwin.com",
+  "colour_hex": "#00853E"
+ },
+ {
+  "id": "delta",
+  "name": "Delta Electronics",
+  "country": "Taiwan",
+  "website": "https://www.deltaww.com",
+  "colour_hex": "#0087DC"
  }
 ]

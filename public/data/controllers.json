@@ -1446,5 +1446,98 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Mass 7.5 kg. PROFINET and EtherNet/IP are options."
+ },
+ {
+  "brand": "inovance",
+  "name": "IRCB501-6LD-INT",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "330 x 338.5 x 130 mm or 330 x 400 x 130 mm, by version. PROFINET and CC-Link are options. Up to 3 extra axes."
+ },
+ {
+  "brand": "inovance",
+  "name": "IRCB501-6FD-INT",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "330 x 338.5 x 130 mm or 330 x 400 x 130 mm, by version. PROFINET and CC-Link are options. Up to 3 extra axes."
+ },
+ {
+  "brand": "inovance",
+  "name": "IRCB501-6KD-INT",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "330 x 338.5 x 130 mm or 330 x 400 x 130 mm, by version. PROFINET and CC-Link are options. Up to 3 extra axes."
+ },
+ {
+  "brand": "inovance",
+  "name": "IRCB501-6ND-INT",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-250 V, single phase",
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "445 x 575 x 276 mm, 30 kg. PROFINET and CC-Link are options."
  }
 ]

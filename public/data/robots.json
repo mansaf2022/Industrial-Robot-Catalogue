@@ -5815,6 +5815,571 @@
   ]
  },
  {
+  "id": "comau-racer-3-0-63",
+  "brand": "comau",
+  "family": "Racer",
+  "model": "Racer-3-0.63",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 630,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no mass or protection class."
+ },
+ {
+  "id": "comau-racer-5-0-63",
+  "brand": "comau",
+  "family": "Racer",
+  "model": "Racer-5-0.63",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 630,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no mass or protection class."
+ },
+ {
+  "id": "comau-racer-5-0-80",
+  "brand": "comau",
+  "family": "Racer",
+  "model": "Racer-5-0.80",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 809,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no mass or protection class."
+ },
+ {
+  "id": "comau-racer-7-1-4",
+  "brand": "comau",
+  "family": "Racer",
+  "model": "Racer-7-1.4",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 1436,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "source_url": "https://www.comau.com/en/our-offer/products-and-solutions/compact-industrial-robots-racer-series/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no mass or protection class."
+ },
+ {
+  "id": "delta-drs30l3",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS30L3",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 16,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1D00"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs40c4",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS40C4",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "mass_kg": 19,
+  "ip_body": [
+   "IP20"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs40l3ss2",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS40L3SS2",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "cycle_s": 0.37,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs50l6ss2",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS50L6SS2",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "cycle_s": 0.34,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs60c6",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS60C6",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20,
+  "ip_body": [
+   "IP20"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs60h6",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS60H6",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 23,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1D00"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs60l6ss2",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS60L6SS2",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "mass_kg": 20,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1D00"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs60lc",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS60LC",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 12,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   420
+  ],
+  "mass_kg": 42,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1M00"
+  ],
+  "cycle_s": 0.43,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs70l6ss2",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS70L6SS2",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 21,
+  "ip_body": [
+   "IP20"
+  ],
+  "cycle_s": 0.36,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs70lc",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS70LC",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 12,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   420
+  ],
+  "mass_kg": 42,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1M00"
+  ],
+  "cycle_s": 0.45,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drs80lm",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRS80LM",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 22,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   420
+  ],
+  "mass_kg": 45,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1M00"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drsa0lm",
+  "brand": "delta",
+  "family": "DRS",
+  "model": "DRSA0LM",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 22,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   420
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "DCS-1M00"
+  ],
+  "cycle_s": 0.45,
+  "cycle_test": "Maker figure, test not recorded",
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values."
+ },
+ {
+  "id": "delta-drv70l7",
+  "brand": "delta",
+  "family": "DRV",
+  "model": "DRV70L7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 710,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 37,
+  "ip_body": [
+   "IP40",
+   "IP65"
+  ],
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values. Ask whether this series is still sold."
+ },
+ {
+  "id": "delta-drv90l7",
+  "brand": "delta",
+  "family": "DRV",
+  "model": "DRV90L7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 39,
+  "ip_body": [
+   "IP40",
+   "IP65"
+  ],
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values. Ask whether this series is still sold."
+ },
+ {
+  "id": "delta-drva1l7",
+  "brand": "delta",
+  "family": "DRV",
+  "model": "DRVA1L7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 1111,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 76,
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values. Ask whether this series is still sold."
+ },
+ {
+  "id": "delta-drva1lc",
+  "brand": "delta",
+  "family": "DRV",
+  "model": "DRVA1LC",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1183,
+  "reach_basis": "not-stated",
+  "mass_kg": 147,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values. Ask whether this series is still sold."
+ },
+ {
+  "id": "delta-drva4l7",
+  "brand": "delta",
+  "family": "DRV",
+  "model": "DRVA4L7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 1411,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 82,
+  "ip_body": [
+   "IP65"
+  ],
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values. Ask whether this series is still sold."
+ },
+ {
+  "id": "delta-drva4lc",
+  "brand": "delta",
+  "family": "DRV",
+  "model": "DRVA4LC",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1419,
+  "reach_basis": "not-stated",
+  "mass_kg": 153,
+  "ip_body": [
+   "IP54"
+  ],
+  "ip_wrist": [
+   "IP65"
+  ],
+  "source_url": "https://www.deltaww.com/IA/downloadcenter/catalogue/5.Robot/Robot_ALL/DELTA_IA-Robot_ALL_C_EN_ver2022_20230107.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the 2022 catalogue; its tables were partly unreadable, so confirm the values. Ask whether this series is still sold."
+ },
+ {
   "id": "denso-cobotta",
   "brand": "denso",
   "family": "COBOTTA",
@@ -8928,6 +9493,1833 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "Reach is 1,900 mm in the manual and 2,030 mm on the maker site."
+ },
+ {
+  "id": "efort-arc10-1600",
+  "brand": "efort",
+  "family": "ARC",
+  "model": "ARC10-1600",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1604,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Welding is read from the model name; confirm it."
+ },
+ {
+  "id": "efort-arc12-1400",
+  "brand": "efort",
+  "family": "ARC",
+  "model": "ARC12-1400",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1479,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Welding is read from the model name; confirm it."
+ },
+ {
+  "id": "efort-arc12-2000",
+  "brand": "efort",
+  "family": "ARC",
+  "model": "ARC12-2000",
+  "category": "articulated",
+  "cobot": false,
+  "application": [
+   "welding"
+  ],
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2025,
+  "reach_basis": "not-stated",
+  "uses": [
+   "arc-welding"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Welding is read from the model name; confirm it."
+ },
+ {
+  "id": "efort-er3-600",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER3-600",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 593,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er7-700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER7-700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 713,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er7-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER7-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 911,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er8-700h",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER8-700H",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 712,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er8-900h",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER8-900H",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 910,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er8-1300",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER8-1300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 1291,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er10-3-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER10-3-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 10,
+  "reach_mm": 860,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er10-4-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER10-4-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 860,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er10-700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER10-700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 712,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er10-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER10-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 910,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er10-1100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER10-1100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1142,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er12-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER12-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 944,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er12-1400",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER12-1400",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1391,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er12-2100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER12-2100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2051,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er12h-1600",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER12H-1600",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1604,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er12h-2000",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER12H-2000",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2025,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er15-4-1600",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER15-4-1600",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 15,
+  "reach_mm": 1625,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er15-4-1600h",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER15-4-1600H",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 15,
+  "reach_mm": 1612,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er15-1400",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER15-1400",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1420,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er15h-1400",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER15H-1400",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1479,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er16-3-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER16-3-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 16,
+  "reach_mm": 944,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er16-4-900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER16-4-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 16,
+  "reach_mm": 944,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er20-1100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER20-1100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1143,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er25-1600",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER25-1600",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1665,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er25-1800",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER25-1800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1850,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er25-2300",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER25-2300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 2295,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er25-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER25-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 2701,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er25p-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER25P-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 2701,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er35-1800",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER35-1800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1851,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er35-1900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER35-1900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1875,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er35-1900f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER35-1900F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1875,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er35-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER35-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 2711,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er35p-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER35P-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 2711,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er50-1900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER50-1900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 1855,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er50-1900f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER50-1900F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 1855,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er50-2100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER50-2100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2146,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er50-2100-ii",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER50-2100-II",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2115,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er50-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER50-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2730,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er50p-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER50P-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2730,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er70-2100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER70-2100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2146,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er70-2100-ii",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER70-2100-II",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2100,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er70-2100f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER70-2100F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 70,
+  "reach_mm": 2100,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er100p-3500",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER100P-3500",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3502,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er100p-3900",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER100P-3900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 100,
+  "reach_mm": 3900,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er130-4-2800",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER130-4-2800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 130,
+  "reach_mm": 2816,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er150-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER150-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 2674,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er150-3200",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER150-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 3192,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er155-3200",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER155-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 155,
+  "reach_mm": 3197,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er155-3200f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER155-3200F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 155,
+  "reach_mm": 3197,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er180-4-3200",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER180-4-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 180,
+  "reach_mm": 3160,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. With fewer than six axes the tool cannot be tilted freely; the page does not say what the robot is meant for."
+ },
+ {
+  "id": "efort-er210-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER210-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2674,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er210-3100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER210-3100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 3098,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er230-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER230-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 230,
+  "reach_mm": 2702,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er230-2700f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER230-2700F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 230,
+  "reach_mm": 2702,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er230-3100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER230-3100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 230,
+  "reach_mm": 3098,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er230-3100f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER230-3100F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 230,
+  "reach_mm": 3098,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er280-3100",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER280-3100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 3098,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er280-3200",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER280-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 280,
+  "reach_mm": 3188,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er300-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER300-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 300,
+  "reach_mm": 2702,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er300-2700f",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER300-2700F",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 300,
+  "reach_mm": 2702,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er360-2700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER360-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 2702,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er360-2800",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER360-2800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 2792,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er360-3300",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER360-3300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 360,
+  "reach_mm": 3288,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er400-3700",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER400-3700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 400,
+  "reach_mm": 3673,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er500-2800",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER500-2800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 500,
+  "reach_mm": 2813,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-er700-2800",
+  "brand": "efort",
+  "family": "ER",
+  "model": "ER700-2800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 700,
+  "reach_mm": 2813,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-esr3-400z15",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR3-400Z15",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 150 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr4-300z15",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR4-300Z15",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 300,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 150 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr5-4-550t",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR5-4-550T",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only."
+ },
+ {
+  "id": "efort-esr6-500z20",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR6-500Z20",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 200 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr6-600z20",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR6-600Z20",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 200 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr6-700z20",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR6-700Z20",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 200 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-3-550z15",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-3-550Z15",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 10,
+  "reach_mm": 560.4,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 150 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-3-650z15",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-3-650Z15",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 10,
+  "reach_mm": 660.5,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 150 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-3-750z15",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-3-750Z15",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 10,
+  "reach_mm": 760.5,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 150 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-600z20",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-600Z20",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 200 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-700z20",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-700Z20",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 200 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-800z20",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-800Z20",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 200 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-800z30",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-800Z30",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 300 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr10-800z42",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR10-800Z42",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 420 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr20-800z42",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR20-800Z42",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 420 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr20-1000z42",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR20-1000Z42",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 420 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr30-1000z42",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR30-1000Z42",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 30,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 420 mm; ask the maker. The page prints a payload of 300 kg, which looks like a misprint of 30 kg."
+ },
+ {
+  "id": "efort-esr50-1200z40",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR50-1200Z40",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 50,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 400 mm; ask the maker."
+ },
+ {
+  "id": "efort-esr65-1200z40",
+  "brand": "efort",
+  "family": "ESR",
+  "model": "ESR65-1200Z40",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 65,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model list gives payload, reach and axes only. The model code suggests a stroke of 400 mm; ask the maker."
+ },
+ {
+  "id": "efort-exr8-1300",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR8-1300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 1291,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr10-1100",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR10-1100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1142,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr12-900",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR12-900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 944,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr12-1400",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR12-1400",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1391,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr25-2300",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR25-2300",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 2295,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr50-1900",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR50-1900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 1855,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr150-2700",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR150-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 2674,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-exr210-2700",
+  "brand": "efort",
+  "family": "EXR",
+  "model": "EXR210-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 210,
+  "reach_mm": 2674,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. Explosion protection is read from the control cabinet type; the class is not stated."
+ },
+ {
+  "id": "efort-gr680-2700",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR680-2700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 8,
+  "reach_mm": 2715,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6100-1700",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6100-1700",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1674,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6100-2200",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6100-2200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 2204,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6100-3100",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6100-3100",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 3074,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6100-3800",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6100-3800",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 3750,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6150-1500",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6150-1500",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1503,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6150-2200",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6150-2200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 2203,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6150-2900",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6150-2900",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 2900,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
+ },
+ {
+  "id": "efort-gr6160-3200",
+  "brand": "efort",
+  "family": "GR",
+  "model": "GR6160-3200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 3240,
+  "reach_basis": "not-stated",
+  "source_url": "https://efort.com.cn/en/product/product.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The model list gives payload, reach and axes only. The maker has a painting range; this series may belong to it, but the page does not say so."
  },
  {
   "id": "elite-cs63",
@@ -21390,6 +23782,207 @@
   "notes": "The page calls the reach \"turn radius\" and does not state the number of axes; six is taken from the other HCR models."
  },
  {
+  "id": "hd-hyundai-hdt1000-33",
+  "brand": "hd-hyundai",
+  "family": "HDT",
+  "model": "HDT1000-33",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 1000,
+  "reach_mm": 3315,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "wrist_moment_nm": [
+   8797,
+   8797,
+   7345
+  ],
+  "mass_kg": 5300,
+  "mounting": [
+   "floor"
+  ],
+  "controller": [
+   "Hi7-NX2"
+  ],
+  "joint_speed_dps": [
+   60,
+   50,
+   50,
+   70,
+   70,
+   85
+  ],
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/detail/115",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wrist torque is converted from 897, 897 and 749 kgf.m."
+ },
+ {
+  "id": "hiwin-ra605-710-gc",
+  "brand": "hiwin",
+  "family": "RA605",
+  "model": "RA605-710-GC",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 7,
+  "reach_mm": 710,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 40,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCA605-GC"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "Maker figure, test not stated",
+  "source_url": "https://hiwin.com/products/robots/ra605-gc/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page lists the two masses in the same order as the reaches."
+ },
+ {
+  "id": "hiwin-ra605-909-gc",
+  "brand": "hiwin",
+  "family": "RA605",
+  "model": "RA605-909-GC",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 7,
+  "reach_mm": 909,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 45,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCA605-GC"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "Maker figure, test not stated",
+  "source_url": "https://hiwin.com/products/robots/ra605-gc/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page lists the two masses in the same order as the reaches."
+ },
+ {
+  "id": "hiwin-rs410-600",
+  "brand": "hiwin",
+  "family": "RS410",
+  "model": "RS410-600",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mass_kg": 30,
+  "ip_body": [
+   "IP20",
+   "IP40"
+  ],
+  "controller": [
+   "RC4-A"
+  ],
+  "cycle_s": 0.52,
+  "cycle_test": "Maker figure, test not stated",
+  "source_url": "https://hiwin.com/products/robots/rs410/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP40 is an option. The model name here is RS410 plus the arm length."
+ },
+ {
+  "id": "hiwin-rs410-700",
+  "brand": "hiwin",
+  "family": "RS410",
+  "model": "RS410-700",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mass_kg": 31,
+  "ip_body": [
+   "IP20",
+   "IP40"
+  ],
+  "controller": [
+   "RC4-A"
+  ],
+  "cycle_s": 0.52,
+  "cycle_test": "Maker figure, test not stated",
+  "source_url": "https://hiwin.com/products/robots/rs410/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP40 is an option. The model name here is RS410 plus the arm length."
+ },
+ {
+  "id": "hiwin-rs410-800",
+  "brand": "hiwin",
+  "family": "RS410",
+  "model": "RS410-800",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mass_kg": 32,
+  "ip_body": [
+   "IP20",
+   "IP40"
+  ],
+  "controller": [
+   "RC4-A"
+  ],
+  "cycle_s": 0.52,
+  "cycle_test": "Maker figure, test not stated",
+  "source_url": "https://hiwin.com/products/robots/rs410/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP40 is an option. The model name here is RS410 plus the arm length."
+ },
+ {
   "id": "huayan-elfin-e03",
   "brand": "huayan",
   "family": "Elfin",
@@ -22303,6 +24896,1049 @@
    "profinet",
    "ethernet-ip"
   ]
+ },
+ {
+  "id": "inovance-ir-gs60-120z40s-int",
+  "brand": "inovance",
+  "family": "GS60",
+  "model": "IR-GS60-120Z40S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 30,
+  "payload_max_kg": 60,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   400
+  ],
+  "mass_kg": 136,
+  "controller": [
+   "IRCB501-4MD-INT"
+  ],
+  "cycle_s": 0.67,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-r10-110s-int",
+  "brand": "inovance",
+  "family": "R10",
+  "model": "IR-R10-110S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1101.6,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 48,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6FD-INT"
+  ],
+  "joint_speed_dps": [
+   240,
+   180,
+   330,
+   450,
+   420,
+   720
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r10-140s-int",
+  "brand": "inovance",
+  "family": "R10",
+  "model": "IR-R10-140S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1422,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 130,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6ND-INT"
+  ],
+  "joint_speed_dps": [
+   200,
+   200,
+   200,
+   375,
+   375,
+   600
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "inovance-ir-r10h-120s-int",
+  "brand": "inovance",
+  "family": "R10H",
+  "model": "IR-R10H-120S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1201.2,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "mass_kg": 50,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6FD-INT"
+  ],
+  "joint_speed_dps": [
+   240,
+   180,
+   330,
+   450,
+   420,
+   720
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r11-90s-int",
+  "brand": "inovance",
+  "family": "R11",
+  "model": "IR-R11-90S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 11.3,
+  "reach_mm": 901.9,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 45,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6FD-INT"
+  ],
+  "joint_speed_dps": [
+   240,
+   180,
+   330,
+   450,
+   420,
+   720
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r15h-145s-k-int",
+  "brand": "inovance",
+  "family": "R15H",
+  "model": "IR-R15H-145S-K-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 15,
+  "reach_mm": 1455,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 155,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6KD-INT"
+  ],
+  "joint_speed_dps": [
+   260,
+   240,
+   260,
+   470,
+   450,
+   705
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is an option. The feature text says IP54 as standard, the table IP40.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r16-210s-int",
+  "brand": "inovance",
+  "family": "R16",
+  "model": "IR-R16-210S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 2107,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 260,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6ND-INT"
+  ],
+  "joint_speed_dps": [
+   190,
+   175,
+   200,
+   400,
+   360,
+   610
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "inovance-ir-r20h-120s-k-int",
+  "brand": "inovance",
+  "family": "R20H",
+  "model": "IR-R20H-120S-K-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1218,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 150,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6KD-INT"
+  ],
+  "joint_speed_dps": [
+   260,
+   240,
+   260,
+   470,
+   450,
+   705
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is an option. The feature text says IP54 as standard, the table IP40.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r25-178s-int",
+  "brand": "inovance",
+  "family": "R25",
+  "model": "IR-R25-178S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1783,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 255,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6ND-INT"
+  ],
+  "joint_speed_dps": [
+   190,
+   175,
+   200,
+   400,
+   360,
+   610
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "inovance-ir-r4-56s-int",
+  "brand": "inovance",
+  "family": "R4",
+  "model": "IR-R4-56S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 560.6,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mass_kg": 24,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6LD-INT"
+  ],
+  "joint_speed_dps": [
+   450,
+   460,
+   520,
+   560,
+   560,
+   900
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r4h-54s-int",
+  "brand": "inovance",
+  "family": "R4H",
+  "model": "IR-R4H-54S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 545.7,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 24.5,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6LD-INT"
+  ],
+  "joint_speed_dps": [
+   450,
+   460,
+   520,
+   560,
+   560,
+   900
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r7h-70s-int",
+  "brand": "inovance",
+  "family": "R7H",
+  "model": "IR-R7H-70S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 722.3,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "mass_kg": 31,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6LD-INT"
+  ],
+  "joint_speed_dps": [
+   420,
+   336,
+   487.5,
+   550,
+   438,
+   764.7
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-r7h-90s-int",
+  "brand": "inovance",
+  "family": "R7H",
+  "model": "IR-R7H-90S-INT",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 911.9,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 33,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "controller": [
+   "IRCB501-6LD-INT"
+  ],
+  "joint_speed_dps": [
+   336,
+   280,
+   390,
+   550,
+   438,
+   764.7
+  ],
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP67 is an option.",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ]
+ },
+ {
+  "id": "inovance-ir-s10-60z20s-int",
+  "brand": "inovance",
+  "family": "S10",
+  "model": "IR-S10-60Z20S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 18.5,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.361,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-s10-70z20s-int",
+  "brand": "inovance",
+  "family": "S10",
+  "model": "IR-S10-70Z20S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 19,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.386,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-s10-80z20s-int",
+  "brand": "inovance",
+  "family": "S10",
+  "model": "IR-S10-80Z20S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 20.5,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.416,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-s25-80z42s-int",
+  "brand": "inovance",
+  "family": "S25",
+  "model": "IR-S25-80Z42S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 25,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   420
+  ],
+  "mass_kg": 68.5,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s25-100z42s-int",
+  "brand": "inovance",
+  "family": "S25",
+  "model": "IR-S25-100Z42S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 25,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   420
+  ],
+  "mass_kg": 72.5,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s25-120z42s-int",
+  "brand": "inovance",
+  "family": "S25",
+  "model": "IR-S25-120Z42S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 25,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "stroke_mm": [
+   420
+  ],
+  "mass_kg": 78,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.4,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s35-80z42s-int",
+  "brand": "inovance",
+  "family": "S35",
+  "model": "IR-S35-80Z42S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 20,
+  "payload_max_kg": 35,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   420
+  ],
+  "mass_kg": 70.5,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s35-100z42s-int",
+  "brand": "inovance",
+  "family": "S35",
+  "model": "IR-S35-100Z42S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 20,
+  "payload_max_kg": 35,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   420
+  ],
+  "mass_kg": 74.5,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s35-120z42s-int",
+  "brand": "inovance",
+  "family": "S35",
+  "model": "IR-S35-120Z42S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 20,
+  "payload_max_kg": 35,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "stroke_mm": [
+   420
+  ],
+  "mass_kg": 80.5,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s4-40z15s-int",
+  "brand": "inovance",
+  "family": "S4",
+  "model": "IR-S4-40Z15S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 4,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 12,
+  "controller": [
+   "IRCB501-4AD-INT"
+  ],
+  "cycle_s": 0.342,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-s60-120z40s-int",
+  "brand": "inovance",
+  "family": "S60",
+  "model": "IR-S60-120Z40S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 30,
+  "payload_max_kg": 60,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   400
+  ],
+  "mass_kg": 136,
+  "controller": [
+   "IRCB501-4ED-INT"
+  ],
+  "cycle_s": 0.84,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-s7-50z20s-int",
+  "brand": "inovance",
+  "family": "S7",
+  "model": "IR-S7-50Z20S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 7,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 17,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.351,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-s7-60z20s-int",
+  "brand": "inovance",
+  "family": "S7",
+  "model": "IR-S7-60Z20S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 7,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 17.5,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.36,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-s7-70z20s-int",
+  "brand": "inovance",
+  "family": "S7",
+  "model": "IR-S7-70Z20S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 7,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 19,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.375,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The stroke is taken from the model code; confirm it."
+ },
+ {
+  "id": "inovance-ir-ts4-35z15s-int",
+  "brand": "inovance",
+  "family": "TS4",
+  "model": "IR-TS4-35Z15S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 4,
+  "reach_mm": 350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 18.5,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.306,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "inovance-ir-ts5-55z15s-int",
+  "brand": "inovance",
+  "family": "TS5",
+  "model": "IR-TS5-55Z15S-INT",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 5,
+  "reach_mm": 550,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 20,
+  "controller": [
+   "IRCB501-4CD-INT"
+  ],
+  "cycle_s": 0.351,
+  "cycle_test": "Maker test; conditions differ by model class and payload",
+  "source_url": "https://portal-file.inovance.com/owfile/ProdDoc/CY/19120306-CY/A04/19120306-CY_A04_Inovance%20Robot%20Selection%20Guide_EN%2020260603_Web.pdf",
+  "checked": "2026-12-25",
+  "verify": false
  },
  {
   "id": "jaka-mini-2",
@@ -40956,6 +44592,1283 @@
   "notes": "The page gives no repeatability or protection class."
  },
  {
+  "id": "rokae-nb12-10-1-6",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB12-10/1.6",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1602,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 117,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb12-12-1-4",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB12-12/1.4",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1442,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 115,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb12-16-0-95-3",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB12-16/0.95-3",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 3,
+  "payload_max_kg": 16,
+  "reach_mm": 953,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb12-16-0-95-4",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB12-16/0.95-4",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 16,
+  "reach_mm": 953,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb12-16-1-1",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB12-16/1.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 1102,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 112,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb25-12-2-1",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB25-12/2.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 2110,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 262,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb25-20-2-0",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB25-20/2.0",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 2013,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 264,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb25-25-1-8",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB25-25/1.8",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1813,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 256,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb25-30-1-6",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB25-30/1.6",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1617,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 252,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb25-35-1-8",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB25-35/1.8",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1813,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 256,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb80-50-2-6",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB80-50/2.6",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2598,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 645,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb80-80-2-2",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB80-80/2.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 80,
+  "reach_mm": 2200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "mass_kg": 635,
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site."
+ },
+ {
+  "id": "rokae-nb220-150-3-2",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB220-150/3.2",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 3201,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 1488,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "joint_speed_dps": [
+   130,
+   115,
+   120,
+   180,
+   180,
+   260
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://www.rokae.com/en/product/show/534/NB220.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives the mass as approximate."
+ },
+ {
+  "id": "rokae-nb220-170-2-7",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB220-170/2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 2705,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 1445,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "joint_speed_dps": [
+   130,
+   115,
+   120,
+   180,
+   180,
+   260
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://www.rokae.com/en/product/show/534/NB220.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives the mass as approximate."
+ },
+ {
+  "id": "rokae-nb220-220-2-7",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB220-220/2.7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 220,
+  "reach_mm": 2705,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.07,
+  "mass_kg": 1445,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "joint_speed_dps": [
+   120,
+   110,
+   110,
+   150,
+   150,
+   220
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://www.rokae.com/en/product/show/534/NB220.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives the mass as approximate."
+ },
+ {
+  "id": "rokae-nb220r-150-3-1",
+  "brand": "rokae",
+  "family": "NB",
+  "model": "NB220R-150/3.1",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 150,
+  "reach_mm": 3100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.08,
+  "mass_kg": 1672,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "joint_speed_dps": [
+   130,
+   110,
+   120,
+   180,
+   180,
+   260
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://www.rokae.com/en/product/show/534/NB220.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives the mass as approximate."
+ },
+ {
+  "id": "rokae-xb7",
+  "brand": "rokae",
+  "family": "XB",
+  "model": "XB7",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 707,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 50,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site. IP54 is also printed."
+ },
+ {
+  "id": "rokae-xb7l",
+  "brand": "rokae",
+  "family": "XB",
+  "model": "XB7L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 906,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 52,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site. IP54 is also printed."
+ },
+ {
+  "id": "rokae-xb7xl",
+  "brand": "rokae",
+  "family": "XB",
+  "model": "XB7XL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 1206,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 76,
+  "ip_body": [
+   "IP67"
+  ],
+  "source_url": "https://uploads.unchainedrobotics.de/media/file_upload/Flyer_Robots_JAEGER-Engineering_ROKAE-Robotics_6d7a9ee3.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From a 2023 brochure on a dealer site whose tables were out of line in the text read; the mass is approximate. The model family is still on the maker site. IP54 is also printed."
+ },
+ {
+  "id": "shibaura-th650a",
+  "brand": "shibaura",
+  "family": "TH",
+  "model": "TH650A",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 52,
+  "controller": [
+   "TS3100"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP65"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-th850a",
+  "brand": "shibaura",
+  "family": "TH",
+  "model": "TH850A",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 20,
+  "reach_mm": 850,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 76,
+  "controller": [
+   "TS3100"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP65"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-th1050a",
+  "brand": "shibaura",
+  "family": "TH",
+  "model": "TH1050A",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 20,
+  "reach_mm": 1050,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 80,
+  "controller": [
+   "TS3100"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP65"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-th1200a",
+  "brand": "shibaura",
+  "family": "TH",
+  "model": "TH1200A",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 20,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "stroke_mm": [
+   200
+  ],
+  "mass_kg": 83,
+  "controller": [
+   "TS3100"
+  ],
+  "cycle_s": 0.57,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP65"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-the400",
+  "brand": "shibaura",
+  "family": "THE",
+  "model": "THE400",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 5,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   160
+  ],
+  "mass_kg": 15,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP65"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-the600",
+  "brand": "shibaura",
+  "family": "THE",
+  "model": "THE600",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 12,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   210
+  ],
+  "mass_kg": 31,
+  "controller": [
+   "TS5000"
+  ],
+  "cycle_s": 0.31,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-the800",
+  "brand": "shibaura",
+  "family": "THE",
+  "model": "THE800",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "wrist_inertia_kgm2": [
+   0.6
+  ],
+  "controller": [
+   "TS5000"
+  ],
+  "cycle_s": 0.4,
+  "cycle_test": "About, with a 2 kg load",
+  "source_url": "https://www.shibaura-machine.co.jp/en/product/robot/lineup/th/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The arm length is read from the model name; the page gives no stroke, repeatability or mass."
+ },
+ {
+  "id": "shibaura-the1000",
+  "brand": "shibaura",
+  "family": "THE",
+  "model": "THE1000",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "wrist_inertia_kgm2": [
+   0.6
+  ],
+  "controller": [
+   "TS5000"
+  ],
+  "cycle_s": 0.4,
+  "cycle_test": "About, with a 2 kg load",
+  "source_url": "https://www.shibaura-machine.co.jp/en/product/robot/lineup/th/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The arm length is read from the model name; the page gives no stroke, repeatability or mass."
+ },
+ {
+  "id": "shibaura-thl300",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL300",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 5,
+  "reach_mm": 300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   160
+  ],
+  "mass_kg": 12,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.48,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl400",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL400",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 5,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   160
+  ],
+  "mass_kg": 13,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.47,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl500",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL500",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 22,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.45,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP6X dust-proof"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl600",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL600",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 23,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.45,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP6X dust-proof"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl700",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL700",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 24,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "variants": [
+   "IP6X dust-proof"
+  ],
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl800",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL800",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   300
+  ],
+  "mass_kg": 33,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.47,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl900",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL900",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   300
+  ],
+  "mass_kg": 35,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.48,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl1000",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL1000",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   300
+  ],
+  "mass_kg": 37,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.48,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "shibaura-thl1200",
+  "brand": "shibaura",
+  "family": "THL",
+  "model": "THL1200",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 10,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "stroke_mm": [
+   300
+  ],
+  "mass_kg": 40,
+  "controller": [
+   "TSL3000"
+  ],
+  "cycle_s": 0.58,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, round trip",
+  "source_url": "https://howtorobot.com/sites/default/files/2021-12/ROB-SCARA-Line-up%20EN-01%20%281%29.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the maker line-up brochure on another site (2021 or earlier); the model is still on the maker page."
+ },
+ {
+  "id": "siasun-gcr3-618",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR3-618",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 618,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr5-910",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR5-910",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 917,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr7-910",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR7-910",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 917,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr10-1300",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR10-1300",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "ip_body": [
+   "IP54",
+   "IP65"
+  ],
+  "tcp_speed_mms": 3800,
+  "source_url": "https://en.siasun.com/gcr10-1300-2.html",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "siasun-gcr10-1300-ex",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR10-1300-EX",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series. Explosion-proof version; the class is not stated."
+ },
+ {
+  "id": "siasun-gcr12-1300",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR12-1300",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr16-960",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR16-960",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 960,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr16-2000",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR16-2000",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 2000,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr16-2000-ex",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR16-2000-EX",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 2000,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series. Explosion-proof version; the class is not stated."
+ },
+ {
+  "id": "siasun-gcr20-1400",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR20-1400",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1400,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr20-1400-ex",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR20-1400-EX",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1400,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series. Explosion-proof version; the class is not stated."
+ },
+ {
+  "id": "siasun-gcr25-1800",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR25-1800",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-gcr25-1800-ex",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR25-1800-EX",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "environments": [
+   "explosion-proof"
+  ],
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series. Explosion-proof version; the class is not stated."
+ },
+ {
+  "id": "siasun-gcr30-1100",
+  "brand": "siasun",
+  "family": "GCR",
+  "model": "GCR30-1100",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 30,
+  "reach_mm": 1100,
+  "reach_basis": "not-stated",
+  "source_url": "https://en.siasun.com/collaborative-robot-2.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The list gives payload and reach only; six axes are stated on the GCR10-1300 page and taken for the whole series."
+ },
+ {
+  "id": "siasun-sr25a-35-1-80",
+  "brand": "siasun",
+  "family": "SR",
+  "model": "SR25A-35/1.80",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 1803,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "ip_wrist": [
+   "IP65"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly",
+   "finishing",
+   "machine-tending"
+  ],
+  "source_url": "https://en.siasun.com/sr25a-35-1-80.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page also names welding and cutting."
+ },
+ {
   "id": "staubli-ts2-40",
   "brand": "staubli",
   "family": "TS2",
@@ -43532,6 +48445,1250 @@
    "ISO 13849-1",
    "ISO 10218-1"
   ]
+ },
+ {
+  "id": "yamaha-yk350tw",
+  "brand": "yamaha",
+  "family": "YK-TW",
+  "model": "YK350TW",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   130
+  ],
+  "mass_kg": 26,
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.32,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Orbit type, mounted from above, for a full circle of work under the arm."
+ },
+ {
+  "id": "yamaha-yk500tw",
+  "brand": "yamaha",
+  "family": "YK-TW",
+  "model": "YK500TW",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   130
+  ],
+  "mass_kg": 27,
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Orbit type, mounted from above, for a full circle of work under the arm."
+ },
+ {
+  "id": "yamaha-yk400xe-4",
+  "brand": "yamaha",
+  "family": "YK-XE",
+  "model": "YK400XE-4",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 17,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.41,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk510xe-10",
+  "brand": "yamaha",
+  "family": "YK-XE",
+  "model": "YK510XE-10",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 510,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk610xe-10",
+  "brand": "yamaha",
+  "family": "YK-XE",
+  "model": "YK610XE-10",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 610,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk710xe-10",
+  "brand": "yamaha",
+  "family": "YK-XE",
+  "model": "YK710XE-10",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 710,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk120xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK120XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 120,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   50
+  ],
+  "mass_kg": 3.9,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk150xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK150XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 150,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   50
+  ],
+  "mass_kg": 4,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk180x",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK180X",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 180,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   100
+  ],
+  "mass_kg": 5.5,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.39,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk180xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK180XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 180,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   50
+  ],
+  "mass_kg": 4.1,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.33,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk220x",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK220X",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 1,
+  "reach_mm": 220,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   100
+  ],
+  "mass_kg": 5.5,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk250xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK250XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 250,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 18.5,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.43,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk350xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK350XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 350,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 19,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.44,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk400xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK400XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 19.5,
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.45,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false
+ },
+ {
+  "id": "yamaha-yk500xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK500XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk500xgl",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK500XGL",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.48,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK600XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.43,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xgh",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK600XGH",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.47,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xgl",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK600XGL",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.54,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk700xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK700XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk700xgl",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK700XGL",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk800xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK800XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.48,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk900xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK900XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk1000xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK1000XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk1200x",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK1200X",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 50,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   400
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.91,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk1200xg",
+  "brand": "yamaha",
+  "family": "YK-XG",
+  "model": "YK1200XG",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 50,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "controller": [
+   "RCX341"
+  ],
+  "cycle_s": 0.61,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read. Controller is from the product page."
+ },
+ {
+  "id": "yamaha-yk250xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK250XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 250,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk350xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK350XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 350,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.52,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk400xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK400XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.5,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk500xglp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK500XGLP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.66,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk500xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK500XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.55,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xghp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK600XGHP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 18,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.57,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xglp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK600XGLP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.71,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK600XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.56,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk700xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK700XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.52,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk800xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK800XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.58,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk900xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK900XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.59,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk1000xgp",
+  "brand": "yamaha",
+  "family": "YK-XGP",
+  "model": "YK1000XGP",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.59,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk300xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK300XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 300,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk400xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK400XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 5,
+  "reach_mm": 400,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   150
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk500xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK500XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 500,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.45,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk600xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK600XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.46,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk700xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK700XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 700,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.42,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk800xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK800XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.48,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk900xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK900XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
+ },
+ {
+  "id": "yamaha-yk1000xgs",
+  "brand": "yamaha",
+  "family": "YK-XGS",
+  "model": "YK1000XGS",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "ceiling"
+  ],
+  "controller": [
+   "RCX340"
+  ],
+  "cycle_s": 0.49,
+  "cycle_test": "Maker standard cycle; the motion depends on the size class",
+  "source_url": "https://global.yamaha-motor.com/business/robot/download/catalog/pdf/2025_SCARA.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Ceiling-mount or inverse type. Repeatability and mass were not found in the part of the catalogue that was read."
  },
  {
   "id": "yaskawa-ar700",
