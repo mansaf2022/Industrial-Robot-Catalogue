@@ -147,6 +147,13 @@
   "colour_hex": "#3C3C3B"
  },
  {
+  "id": "aubo",
+  "name": "AUBO Robotics",
+  "country": "China",
+  "website": "https://www.aubo-robotics.com",
+  "colour_hex": "#E60012"
+ },
+ {
   "id": "neura",
   "name": "NEURA Robotics",
   "country": "Germany",

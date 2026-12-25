@@ -1154,6 +1154,58 @@
   "notes": "1 additional axis. I/O boards are extra: up to 8/8 or 64/64 points. Safety circuit PL d Category 3."
  },
  {
+  "brand": "techman",
+  "name": "TM S series control box",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V, 50-60 Hz; DC versions exist",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP54",
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "PROFINET, EtherNet/IP, EtherCAT and CC-Link are options. The data sheet columns were out of line in the text read."
+ },
+ {
+  "brand": "techman",
+  "name": "TM control box",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "io_in": 4,
+  "io_out": 4,
+  "supply": "AC 100-240 V, 50-60 Hz; DC versions exist",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP32",
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "PROFINET, EtherNet/IP, EtherCAT and CC-Link are options. The data sheet columns were out of line in the text read."
+ },
+ {
   "brand": "jaka",
   "name": "JAKA StandardCab",
   "networks": [
@@ -1237,6 +1289,7 @@
   ],
   "io_in": 24,
   "io_out": 24,
+  "supply": "AC 100-240 V, 50-60 Hz",
   "source_url": "https://www.eliterobots.com/series/cs",
   "checked": "2026-12-25",
   "verify": false,
@@ -1356,5 +1409,42 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Also 4 relay outputs and 4 dedicated stop inputs. The brochure says Modbus without naming the type."
+ },
+ {
+  "brand": "aubo",
+  "name": "AUBO-CB-iS",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 115/230 V, 50/60 Hz",
+  "ip": "IP43",
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "400 x 320 x 160 mm, order of the figures not stated; 12.5 kg. EtherNet/IP is an option."
+ },
+ {
+  "brand": "aubo",
+  "name": "AUBO-CB-C",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ],
+  "io_in": 12,
+  "io_out": 12,
+  "supply": "AC 100-240 V, 50-60 Hz",
+  "cabinets": [
+   "260 x 340 x 100"
+  ],
+  "ip": "IP30",
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/103_Robot_Arm_c/Full_Product_Brochure/2026.3%E5%8D%95%E9%A1%B5-C3C5.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 7.5 kg. PROFINET and EtherNet/IP are options."
  }
 ]

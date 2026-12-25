@@ -5354,6 +5354,467 @@
   ]
  },
  {
+  "id": "aubo-aubo-c3",
+  "brand": "aubo",
+  "family": "C series",
+  "model": "AUBO-C3",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 625,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 16,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-C"
+  ],
+  "joint_speed_dps": [
+   185,
+   185,
+   185,
+   185,
+   185,
+   185
+  ],
+  "tcp_speed_mms": 1900,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/103_Robot_Arm_c/Full_Product_Brochure/2026.3%E5%8D%95%E9%A1%B5-C3C5.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-c5",
+  "brand": "aubo",
+  "family": "C series",
+  "model": "AUBO-C5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 886.5,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 24,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-C"
+  ],
+  "joint_speed_dps": [
+   185,
+   185,
+   185,
+   185,
+   185,
+   185
+  ],
+  "tcp_speed_mms": 2800,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/103_Robot_Arm_c/Full_Product_Brochure/2026.3%E5%8D%95%E9%A1%B5-C3C5.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i3",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i3",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3,
+  "reach_mm": 625,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 16.4,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   237,
+   237,
+   237,
+   237,
+   237,
+   237
+  ],
+  "tcp_speed_mms": 2500,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i5",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i5",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 886.5,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 23.3,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   223,
+   223,
+   223,
+   237,
+   237,
+   237
+  ],
+  "tcp_speed_mms": 3400,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i7",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i7",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 786.5,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 23.2,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   223,
+   223,
+   223,
+   237,
+   237,
+   237
+  ],
+  "tcp_speed_mms": 3000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i10",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i10",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1350,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 39.2,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   178,
+   178,
+   223,
+   237,
+   237,
+   237
+  ],
+  "tcp_speed_mms": 4000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i12",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i12",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1250,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 40.6,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   178,
+   178,
+   267,
+   237,
+   237,
+   237
+  ],
+  "tcp_speed_mms": 3800,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i16",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i16",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 967.5,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 38.9,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   178,
+   178,
+   267,
+   237,
+   237,
+   237
+  ],
+  "tcp_speed_mms": 3000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i20",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i20",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1650,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 63.7,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   110,
+   110,
+   178,
+   178,
+   178,
+   178
+  ],
+  "tcp_speed_mms": 2600,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "aubo-aubo-i25",
+  "brand": "aubo",
+  "family": "i series",
+  "model": "AUBO-i25",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 1500,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 63,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "AUBO-CB-iS"
+  ],
+  "joint_speed_dps": [
+   93,
+   93,
+   178,
+   178,
+   178,
+   178
+  ],
+  "tcp_speed_mms": 2400,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://aubocdn.aubo-robotics.cn/official_website/hardware/Product_Single_Page/2026.4%E8%8B%B1%E6%96%87%E5%A4%9A%E9%A1%B5-i%E7%B3%BB%E5%88%97.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The feature text for this model repeats the i20 figures; the table values are used.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
   "id": "denso-cobotta",
   "brand": "denso",
   "family": "COBOTTA",
@@ -7721,6 +8182,103 @@
   ]
  },
  {
+  "id": "dobot-cr5af",
+  "brand": "dobot",
+  "family": "CRAF",
+  "model": "CR5AF",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-craf-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "CRA robot with a six-axis force sensor at the flange. The page gives no mass or protection class, and six axes are taken from the CRA series."
+ },
+ {
+  "id": "dobot-cr10af",
+  "brand": "dobot",
+  "family": "CRAF",
+  "model": "CR10AF",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-craf-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "CRA robot with a six-axis force sensor at the flange. The page gives no mass or protection class, and six axes are taken from the CRA series."
+ },
+ {
+  "id": "dobot-cr20af",
+  "brand": "dobot",
+  "family": "CRAF",
+  "model": "CR20AF",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1700,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/cra-series/dobot-craf-series.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "CRA robot with a six-axis force sensor at the flange. The page gives no mass or protection class, and six axes are taken from the CRA series."
+ },
+ {
+  "id": "dobot-cr5as",
+  "brand": "dobot",
+  "family": "CRS",
+  "model": "CR5AS",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   223,
+   223,
+   223
+  ],
+  "tcp_speed_mms": 2000,
+  "safety": "Skin that senses people before contact, 5 collision levels",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "source_url": "https://www.dobot-robots.com/products/crs-series/cr5s.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page also prints a maximum reach of 1,096 mm beside the working radius of 900 mm."
+ },
+ {
   "id": "dobot-m1-pro",
   "brand": "dobot",
   "family": "M1",
@@ -7754,6 +8312,47 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "The vertical axis runs from 5 to 245 mm. The page mentions collision detection for working beside people but names no safety standard, so confirm that it counts as a cobot."
+ },
+ {
+  "id": "dobot-mg400",
+  "brand": "dobot",
+  "family": "MG400",
+  "model": "MG400",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 0.5,
+  "payload_max_kg": 0.75,
+  "reach_mm": 440,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 8,
+  "ip_body": [
+   "IP20"
+  ],
+  "joint_speed_dps": [
+   300,
+   300,
+   300,
+   300
+  ],
+  "uses": [
+   "machine-tending",
+   "assembly",
+   "dispensing",
+   "inspection",
+   "material-handling"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "networks": [
+   "modbus-tcp"
+  ],
+  "source_url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Small desktop robot. The page calls it collaborative but names no safety standard."
  },
  {
   "id": "dobot-nova-2",
@@ -7846,6 +8445,238 @@
   "networks": [
    "modbus-tcp"
   ]
+ },
+ {
+  "id": "doosan-a0509",
+  "brand": "doosan",
+  "family": "A series",
+  "model": "A0509",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 21,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   360,
+   360,
+   360
+  ],
+  "temp_min_c": -5,
+  "temp_max_c": 45,
+  "source_url": "https://manual.doosanrobotics.com/en/user-manual/3.7.0/2-a-series/robot-specifications",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The manual gives a TCP speed of over 1 m/s."
+ },
+ {
+  "id": "doosan-a0509f",
+  "brand": "doosan",
+  "family": "A series",
+  "model": "A0509F",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "industries": [
+   "food"
+  ],
+  "source_url": "https://www.doosanrobotics.com/en/product-solutions/product/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Food and beverage version. The page gives payload and reach only; six axes are stated for the A series."
+ },
+ {
+  "id": "doosan-a0509s",
+  "brand": "doosan",
+  "family": "A series",
+  "model": "A0509S",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 903,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   360,
+   360,
+   360
+  ],
+  "temp_min_c": -5,
+  "temp_max_c": 45,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://manual.doosanrobotics.com/en/user-manual/3.7.0/2-a-series/robot-specifications",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The manual gives a TCP speed of over 1 m/s. Built-in force and torque sensor. Payload and repeatability are those of the version without the sensor; confirm them."
+ },
+ {
+  "id": "doosan-a0912",
+  "brand": "doosan",
+  "family": "A series",
+  "model": "A0912",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 9,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 31,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   360,
+   360,
+   360
+  ],
+  "temp_min_c": -5,
+  "temp_max_c": 45,
+  "source_url": "https://manual.doosanrobotics.com/en/user-manual/3.7.0/2-a-series/robot-specifications",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The manual gives a TCP speed of over 1 m/s."
+ },
+ {
+  "id": "doosan-a0912f",
+  "brand": "doosan",
+  "family": "A series",
+  "model": "A0912F",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 9,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "industries": [
+   "food"
+  ],
+  "source_url": "https://www.doosanrobotics.com/en/product-solutions/product/",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Food and beverage version. The page gives payload and reach only; six axes are stated for the A series."
+ },
+ {
+  "id": "doosan-a0912s",
+  "brand": "doosan",
+  "family": "A series",
+  "model": "A0912S",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 9,
+  "reach_mm": 1203,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   360,
+   360,
+   360
+  ],
+  "temp_min_c": -5,
+  "temp_max_c": 45,
+  "options": [
+   "force-sensing"
+  ],
+  "source_url": "https://manual.doosanrobotics.com/en/user-manual/3.7.0/2-a-series/robot-specifications",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The manual gives a TCP speed of over 1 m/s. Built-in force and torque sensor. Payload and repeatability are those of the version without the sensor; confirm them."
+ },
+ {
+  "id": "doosan-e0509",
+  "brand": "doosan",
+  "family": "E series",
+  "model": "E0509",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 5,
+  "reach_mm": 900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 22,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP66"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "food-grade"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://manual.doosanrobotics.com/en/user-manual/3.2.0/3-e-series/-49",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The maker leaflet names NSF food zone and splash zone ratings."
  },
  {
   "id": "doosan-h2017",
@@ -8069,6 +8900,36 @@
   "notes": "The manual gives a TCP speed of over 1 m/s."
  },
  {
+  "id": "doosan-p3020",
+  "brand": "doosan",
+  "family": "P series",
+  "model": "P3020",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 5,
+  "payload_max_kg": 30,
+  "reach_mm": 1900,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "mass_kg": 83,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "uses": [
+   "palletising"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://manual.doosanrobotics.com/en/user/2.12/4.-P-Series/basic-specifications",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Reach is 1,900 mm in the manual and 2,030 mm on the maker site."
+ },
+ {
   "id": "elite-cs63",
   "brand": "elite",
   "family": "CS",
@@ -8126,12 +8987,21 @@
   "reach_mm": 914,
   "reach_basis": "not-stated",
   "repeat_mm": 0.03,
+  "mass_kg": 20,
   "ip_body": [
    "IP65"
   ],
   "cleanroom_iso": 5,
   "controller": [
    "Elite CS controller"
+  ],
+  "joint_speed_dps": [
+   150,
+   150,
+   180,
+   230,
+   230,
+   230
   ],
   "tcp_speed_mms": 2800,
   "safety": "27 safety functions, PL d Category 3, collision detection",
@@ -8147,7 +9017,7 @@
   "variants": [
    "IP68"
   ],
-  "source_url": "https://www.eliterobots.com/series/cs",
+  "source_url": "https://www.eliterobots.com/cobots/cs66",
   "checked": "2026-12-25",
   "verify": false,
   "notes": "IP68 is an option.",
@@ -11244,6 +12114,59 @@
   ],
   "options": [
    "vision"
+  ]
+ },
+ {
+  "id": "fairino-fr3",
+  "brand": "fairino",
+  "family": "FR",
+  "model": "FR3",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 5,
+  "reach_mm": 622,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 15,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "FAIRINO Mini Controller 2KW"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 1000,
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "variants": [
+   "IP65"
+  ],
+  "source_url": "https://www.fairino.com/FR/5.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "TCP speed is the typical value. IP65 is an option; another part of the page says IP66.",
+  "networks": [
+   "modbus-tcp",
+   "cc-link",
+   "profinet",
+   "ethernet-ip",
+   "ethercat"
   ]
  },
  {
@@ -20431,10 +21354,22 @@
   "reach_mm": 1420,
   "reach_basis": "not-stated",
   "mass_kg": 42,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "tcp_speed_mms": 1500,
+  "networks": [
+   "ethernet-ip"
+  ],
   "source_url": "https://hanwharobotics.com/en/product/cobot?menuSeq=2",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page calls the reach \"turn radius\" and does not state the number of axes; six is taken from the other HCR models."
+  "notes": "Payload, reach and mass are from the maker page; the rest is from the maker catalogue on DirectIndustry."
  },
  {
   "id": "hanwha-hcr-32",
@@ -20769,12 +21704,340 @@
   ]
  },
  {
+  "id": "huayan-elfin-e03-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E03-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 4,
+  "reach_mm": 590,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 18,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   200,
+   200
+  ],
+  "tcp_speed_mms": 2000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "huayan-elfin-e05-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E05-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 7,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 25,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   200,
+   200
+  ],
+  "tcp_speed_mms": 3000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "huayan-elfin-e05l-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E05L-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3.5,
+  "payload_max_kg": 5,
+  "reach_mm": 950,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 26,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   180,
+   180,
+   200,
+   200
+  ],
+  "tcp_speed_mms": 3000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "huayan-elfin-e10-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E10-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 12,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 43,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   100,
+   100,
+   150,
+   150,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 2000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "huayan-elfin-e10l-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E10L-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 8,
+  "payload_max_kg": 10,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 45,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   100,
+   100,
+   150,
+   150,
+   180,
+   180
+  ],
+  "tcp_speed_mms": 2500,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "huayan-elfin-e12-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E12-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 70,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   80,
+   80,
+   120,
+   120,
+   150,
+   150
+  ],
+  "tcp_speed_mms": 2500,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
+  "id": "huayan-elfin-e15-pro",
+  "brand": "huayan",
+  "family": "Elfin-Pro",
+  "model": "Elfin E15-Pro",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 15,
+  "payload_max_kg": 18,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 60,
+  "ip_body": [
+   "IP54",
+   "IP66"
+  ],
+  "controller": [
+   "Huayan standard controller"
+  ],
+  "joint_speed_dps": [
+   80,
+   80,
+   120,
+   120,
+   150,
+   150
+  ],
+  "tcp_speed_mms": 2000,
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://www.huayan-robotics.com/elfin-pro",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Force sensing and a wrist camera are options. The camera version is IP54.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip"
+  ]
+ },
+ {
   "id": "huayan-s20",
   "brand": "huayan",
   "family": "S",
   "model": "S20",
   "category": "articulated",
-  "cobot": true,
+  "cobot": false,
   "status": "current",
   "axes": 6,
   "payload_max_kg": 20,
@@ -20788,7 +22051,26 @@
   "controller": [
    "Huayan standard controller"
   ],
+  "joint_speed_dps": [
+   180,
+   120,
+   120,
+   180,
+   180,
+   224
+  ],
   "tcp_speed_mms": 3500,
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "logistics",
+   "pharma",
+   "food"
+  ],
   "temp_min_c": 0,
   "temp_max_c": 50,
   "variants": [
@@ -20797,7 +22079,7 @@
   "source_url": "https://www.huayan-robotics.com/s",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
+  "notes": "The maker calls this a heavy-payload robot, not a cobot. The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
   "networks": [
    "modbus-tcp",
    "profinet",
@@ -20810,7 +22092,7 @@
   "family": "S",
   "model": "S30",
   "category": "articulated",
-  "cobot": true,
+  "cobot": false,
   "status": "current",
   "axes": 6,
   "payload_max_kg": 30,
@@ -20824,7 +22106,26 @@
   "controller": [
    "Huayan standard controller"
   ],
+  "joint_speed_dps": [
+   180,
+   120,
+   120,
+   180,
+   180,
+   224
+  ],
   "tcp_speed_mms": 3700,
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "logistics",
+   "pharma",
+   "food"
+  ],
   "temp_min_c": 0,
   "temp_max_c": 50,
   "variants": [
@@ -20833,7 +22134,7 @@
   "source_url": "https://www.huayan-robotics.com/s",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
+  "notes": "The maker calls this a heavy-payload robot, not a cobot. The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
   "networks": [
    "modbus-tcp",
    "profinet",
@@ -20846,7 +22147,7 @@
   "family": "S",
   "model": "S40",
   "category": "articulated",
-  "cobot": true,
+  "cobot": false,
   "status": "current",
   "axes": 5,
   "payload_max_kg": 40,
@@ -20860,7 +22161,25 @@
   "controller": [
    "Huayan standard controller"
   ],
+  "joint_speed_dps": [
+   180,
+   120,
+   120,
+   180,
+   224
+  ],
   "tcp_speed_mms": 3700,
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "logistics",
+   "pharma",
+   "food"
+  ],
   "temp_min_c": 0,
   "temp_max_c": 50,
   "variants": [
@@ -20869,7 +22188,7 @@
   "source_url": "https://www.huayan-robotics.com/s",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
+  "notes": "The maker calls this a heavy-payload robot, not a cobot. The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
   "networks": [
    "modbus-tcp",
    "profinet",
@@ -20882,7 +22201,7 @@
   "family": "S",
   "model": "S50",
   "category": "articulated",
-  "cobot": true,
+  "cobot": false,
   "status": "current",
   "axes": 6,
   "payload_max_kg": 50,
@@ -20896,7 +22215,26 @@
   "controller": [
    "Huayan standard controller"
   ],
+  "joint_speed_dps": [
+   120,
+   120,
+   120,
+   180,
+   180,
+   224
+  ],
   "tcp_speed_mms": 6400,
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "logistics",
+   "pharma",
+   "food"
+  ],
   "temp_min_c": 0,
   "temp_max_c": 50,
   "variants": [
@@ -20905,7 +22243,7 @@
   "source_url": "https://www.huayan-robotics.com/s",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
+  "notes": "The maker calls this a heavy-payload robot, not a cobot. The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
   "networks": [
    "modbus-tcp",
    "profinet",
@@ -20918,7 +22256,7 @@
   "family": "S",
   "model": "S60",
   "category": "articulated",
-  "cobot": true,
+  "cobot": false,
   "status": "current",
   "axes": 5,
   "payload_max_kg": 60,
@@ -20932,7 +22270,25 @@
   "controller": [
    "Huayan standard controller"
   ],
+  "joint_speed_dps": [
+   120,
+   120,
+   120,
+   180,
+   224
+  ],
   "tcp_speed_mms": 6400,
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "logistics",
+   "pharma",
+   "food"
+  ],
   "temp_min_c": 0,
   "temp_max_c": 50,
   "variants": [
@@ -20941,7 +22297,7 @@
   "source_url": "https://www.huayan-robotics.com/s",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
+  "notes": "The maker calls this a heavy-payload robot, not a cobot. The page also speaks of a reach of 1,650 to 2,200 mm; the table value is used. IP66 is an option.",
   "networks": [
    "modbus-tcp",
    "profinet",
@@ -21608,6 +22964,41 @@
   ]
  },
  {
+  "id": "kassow-kr1240",
+  "brand": "kassow",
+  "family": "KR",
+  "model": "KR1240",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 40,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "mass_kg": 80,
+  "joint_speed_dps": [
+   110,
+   110,
+   162,
+   162,
+   225,
+   225,
+   225
+  ],
+  "uses": [
+   "palletising",
+   "machine-tending",
+   "material-handling"
+  ],
+  "variants": [
+   "Edge Edition"
+  ],
+  "source_url": "https://www.kassowrobots.com/products/new-models",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "New in 2026. The page gives no repeatability or protection class. Uses are from the press release."
+ },
+ {
   "id": "kassow-kr1410",
   "brand": "kassow",
   "family": "KR",
@@ -21690,6 +23081,41 @@
   "networks": [
    "profinet"
   ]
+ },
+ {
+  "id": "kassow-kr1824",
+  "brand": "kassow",
+  "family": "KR",
+  "model": "KR1824",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_max_kg": 24,
+  "reach_mm": 1800,
+  "reach_basis": "not-stated",
+  "mass_kg": 76,
+  "joint_speed_dps": [
+   110,
+   110,
+   162,
+   162,
+   270,
+   270,
+   270
+  ],
+  "uses": [
+   "palletising",
+   "machine-tending",
+   "material-handling"
+  ],
+  "variants": [
+   "Edge Edition"
+  ],
+  "source_url": "https://www.kassowrobots.com/products/new-models",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "New in 2026. The page gives no repeatability or protection class. Uses are from the press release."
  },
  {
   "id": "kawasaki-bt165l",
@@ -38698,7 +40124,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed. Kawasaki sells related arms as its CL series."
+  "notes": "Six axes and any mounting are from a preliminary 2022 data sheet, which gives other reach and mass figures; confirm them. Kawasaki sells related arms as its CL series."
  },
  {
   "id": "neura-lara-5",
@@ -38730,7 +40156,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed. Kawasaki sells related arms as its CL series."
+  "notes": "Six axes and any mounting are from a preliminary 2022 data sheet, which gives other reach and mass figures; confirm them. Kawasaki sells related arms as its CL series."
  },
  {
   "id": "neura-lara-8",
@@ -38762,7 +40188,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed. Kawasaki sells related arms as its CL series."
+  "notes": "Six axes and any mounting are from a preliminary 2022 data sheet, which gives other reach and mass figures; confirm them. Kawasaki sells related arms as its CL series."
  },
  {
   "id": "neura-lara-10",
@@ -38794,7 +40220,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed. Kawasaki sells related arms as its CL series."
+  "notes": "Six axes and any mounting are from a preliminary 2022 data sheet, which gives other reach and mass figures; confirm them. Kawasaki sells related arms as its CL series."
  },
  {
   "id": "neura-lara-15",
@@ -38826,7 +40252,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed."
+  "notes": "Six axes are stated in a preliminary 2022 data sheet for the smaller models; confirm the number of axes."
  },
  {
   "id": "neura-lara-20",
@@ -38858,7 +40284,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed."
+  "notes": "Six axes are stated in a preliminary 2022 data sheet for the smaller models; confirm the number of axes."
  },
  {
   "id": "neura-lara-25",
@@ -38890,7 +40316,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed."
+  "notes": "Six axes are stated in a preliminary 2022 data sheet for the smaller models; confirm the number of axes."
  },
  {
   "id": "neura-lara-30",
@@ -38922,7 +40348,7 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed."
+  "notes": "Six axes are stated in a preliminary 2022 data sheet for the smaller models; confirm the number of axes."
  },
  {
   "id": "neura-lara-30l",
@@ -38954,7 +40380,142 @@
   "source_url": "https://neura-robotics.com/products/lara/",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "The page does not state the number of axes in the text read; six is assumed."
+  "notes": "Six axes are stated in a preliminary 2022 data sheet for the smaller models; confirm the number of axes."
+ },
+ {
+  "id": "neura-maira-l",
+  "brand": "neura",
+  "family": "MAiRA",
+  "model": "MAiRA L",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_rated_kg": 9,
+  "payload_max_kg": 11,
+  "reach_mm": 1600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mass_kg": 56,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   150,
+   200,
+   200,
+   360
+  ],
+  "safety": "Touchless human detection, PL e / SIL3",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://neura-robotics.com/products/maira/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Payload is given as a range; the lower figure is stored as rated. Repeatability, speeds, mounting and temperature are from a preliminary 2022 data sheet."
+ },
+ {
+  "id": "neura-maira-m",
+  "brand": "neura",
+  "family": "MAiRA",
+  "model": "MAiRA M",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_rated_kg": 12,
+  "payload_max_kg": 14,
+  "reach_mm": 1400,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mass_kg": 53,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   150,
+   200,
+   200,
+   360
+  ],
+  "safety": "Touchless human detection, PL e / SIL3",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://neura-robotics.com/products/maira/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Payload is given as a range; the lower figure is stored as rated. Repeatability, speeds, mounting and temperature are from a preliminary 2022 data sheet."
+ },
+ {
+  "id": "neura-maira-s",
+  "brand": "neura",
+  "family": "MAiRA",
+  "model": "MAiRA S",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 7,
+  "payload_rated_kg": 15,
+  "payload_max_kg": 18,
+  "reach_mm": 1100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "mass_kg": 51,
+  "mounting": [
+   "floor",
+   "wall",
+   "ceiling",
+   "angle"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "joint_speed_dps": [
+   120,
+   120,
+   150,
+   150,
+   200,
+   200,
+   360
+  ],
+  "safety": "Touchless human detection, PL e / SIL3",
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "force-sensing",
+   "vision"
+  ],
+  "source_url": "https://neura-robotics.com/products/maira/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Payload is given as a range; the lower figure is stored as rated. Repeatability, speeds, mounting and temperature are from a preliminary 2022 data sheet."
  },
  {
   "id": "rainbow-rb3-730",
@@ -40557,6 +42118,282 @@
   ]
  },
  {
+  "id": "techman-tm5-700",
+  "brand": "techman",
+  "family": "TM AI Cobot",
+  "model": "TM5-700",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 6,
+  "reach_mm": 746,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM control box"
+  ],
+  "tcp_speed_mms": 4000,
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Older series beside the S models. The data sheet columns were out of line in the text read; confirm the values and whether it is still sold.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "techman-tm5-900",
+  "brand": "techman",
+  "family": "TM AI Cobot",
+  "model": "TM5-900",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4,
+  "reach_mm": 946,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM control box"
+  ],
+  "tcp_speed_mms": 4000,
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Older series beside the S models. The data sheet columns were out of line in the text read; confirm the values and whether it is still sold.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "techman-tm12",
+  "brand": "techman",
+  "family": "TM AI Cobot",
+  "model": "TM12",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM control box"
+  ],
+  "tcp_speed_mms": 4000,
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Older series beside the S models. The data sheet columns were out of line in the text read; confirm the values and whether it is still sold.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "techman-tm14",
+  "brand": "techman",
+  "family": "TM AI Cobot",
+  "model": "TM14",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 14,
+  "reach_mm": 1100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM control box"
+  ],
+  "tcp_speed_mms": 4000,
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Older series beside the S models. The data sheet columns were out of line in the text read; confirm the values and whether it is still sold.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "techman-tm16",
+  "brand": "techman",
+  "family": "TM AI Cobot",
+  "model": "TM16",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 16,
+  "reach_mm": 917,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM control box"
+  ],
+  "tcp_speed_mms": 4000,
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Older series beside the S models. The data sheet columns were out of line in the text read; confirm the values and whether it is still sold.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
+ },
+ {
+  "id": "techman-tm20",
+  "brand": "techman",
+  "family": "TM AI Cobot",
+  "model": "TM20",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 20,
+  "reach_mm": 1300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.1,
+  "ip_body": [
+   "IP54"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM control box"
+  ],
+  "tcp_speed_mms": 4000,
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "options": [
+   "vision"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ],
+  "source_url": "https://www.tm-robot.com/TMdownload/5056/en/127424/tm-robot-spec-en-2.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Older series beside the S models. The data sheet columns were out of line in the text read; confirm the values and whether it is still sold.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
+ },
+ {
   "id": "techman-tm5s",
   "brand": "techman",
   "family": "TM AI Cobot S",
@@ -40573,6 +42410,10 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "safety": "Up to 31 safety functions, PL d Category 3",
   "uses": [
    "assembly",
@@ -40583,13 +42424,27 @@
    "finishing",
    "dispensing"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "safety_standards": [
-   "ISO 13849-1"
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
   ],
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm5s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
  },
  {
   "id": "techman-tm6s",
@@ -40608,6 +42463,10 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "uses": [
    "palletising",
    "machine-tending",
@@ -40617,10 +42476,27 @@
    "dispensing",
    "assembly"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm6s",
   "checked": "2026-12-25",
-  "verify": false,
-  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "verify": true,
+  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds. Repeatability is 0.03 mm on the page, 0.05 and 0.1 mm in the maker data sheets.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ]
  },
  {
   "id": "techman-tm7s",
@@ -40639,6 +42515,10 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "safety": "Up to 31 safety functions, PL d Category 3",
   "uses": [
    "assembly",
@@ -40647,14 +42527,27 @@
    "inspection",
    "screwdriving"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "safety_standards": [
    "ISO 13849-1",
-   "ISO 10218-1"
+   "ISO 10218-1",
+   "ISO/TS 15066"
   ],
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm7s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
  },
  {
   "id": "techman-tm12s",
@@ -40673,6 +42566,10 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "safety": "Up to 31 safety functions, PL d Category 3",
   "uses": [
    "machine-tending",
@@ -40680,18 +42577,31 @@
    "palletising",
    "finishing"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "options": [
    "vision",
    "conveyor-tracking"
   ],
   "safety_standards": [
    "ISO 13849-1",
-   "ISO 10218-1"
+   "ISO 10218-1",
+   "ISO/TS 15066"
   ],
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm12s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "The page also names welding. Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "The page also names welding. Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
  },
  {
   "id": "techman-tm14s",
@@ -40710,6 +42620,10 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "uses": [
    "packing",
    "palletising",
@@ -40720,10 +42634,27 @@
    "finishing",
    "dispensing"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm14s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "The page also names welding. Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "The page also names welding. Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ]
  },
  {
   "id": "techman-tm20s",
@@ -40742,6 +42673,10 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "safety": "Up to 31 safety functions, PL d Category 3",
   "uses": [
    "machine-tending",
@@ -40753,10 +42688,27 @@
    "logistics",
    "automotive"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm20s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ]
  },
  {
   "id": "techman-tm25s",
@@ -40775,10 +42727,31 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm25s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1",
+   "ISO/TS 15066"
+  ]
  },
  {
   "id": "techman-tm30s",
@@ -40797,18 +42770,35 @@
   "ip_body": [
    "IP65"
   ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "TM S series control box"
+  ],
   "safety": "Up to 31 safety functions, PL d Category 3",
   "uses": [
    "palletising"
   ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
   "safety_standards": [
    "ISO 13849-1",
-   "ISO 10218-1"
+   "ISO 10218-1",
+   "ISO/TS 15066"
   ],
   "source_url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm30s",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "Up to 35 kg for palletising. Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds."
+  "notes": "Up to 35 kg for palletising. Joint 6 turns at up to 450 degrees per second; the page gives no other joint speeds.",
+  "networks": [
+   "modbus-tcp",
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link"
+  ]
  },
  {
   "id": "universal-robots-ur3e-540",
