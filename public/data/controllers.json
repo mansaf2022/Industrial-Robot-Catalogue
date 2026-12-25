@@ -841,5 +841,316 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "For small robots up to 12 kg payload, with up to 2 additional external axes. Safe speed and zone monitoring need the optional functional safety software."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "F60",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "devicenet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "profinet"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-230 V, single phase",
+  "cabinets": [
+   "300 x 320 x 130"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/RS_EN_20250723.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 8.3 kg. Networks are options."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "F01",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "devicenet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "profinet"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 200-220 V, three phase; 380-415 V or 440-480 V by tap",
+  "cabinets": [
+   "420 x 530 x 278"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/F0x-E-1-1.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks are options, named in the RS series brochure for F01 and F02. Cubic-S safety: Category 4, PL e (A-type controllers). Some versions take single phase 200-230 V."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "F02",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "devicenet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "profinet"
+  ],
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 200-220 V, three phase; 380-415 V or 440-480 V by tap",
+  "cabinets": [
+   "420 x 530 x 278"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/F0x-E-1-1.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks are options, named in the RS series brochure for F01 and F02. Cubic-S safety: Category 4, PL e (A-type controllers)."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "F03",
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 200-220 V, three phase; 380-415 V or 440-480 V by tap",
+  "cabinets": [
+   "420 x 530 x 278"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/F0x-E-1-1.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks are options, named in the RS series brochure for F01 and F02. Cubic-S safety: Category 4, PL e (A-type controllers)."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "F04",
+  "options": [
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 200-220 V, three phase; 380-415 V or 440-480 V by tap",
+  "cabinets": [
+   "420 x 530 x 278"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/F0x-E-1-1.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks are options, named in the RS series brochure for F01 and F02. Cubic-S safety: Category 4, PL e (A-type controllers)."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "CL controller",
+  "networks": [
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "supply": "AC 100-240 V",
+  "cabinets": [
+   "536 x 470 x 243"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "source_url": "https://kawasakirobotics.com/uploads/2025/03/CL_EN_240912.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 25 kg. Kawasaki gives no name for this controller in the leaflet."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "E02",
+  "networks": [
+   "cc-link",
+   "devicenet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "profinet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 200-220 V, three phase; 380-415 V or 440-480 V with a transformer unit",
+  "cabinets": [
+   "550 x 580 x 278"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/brochure_robots_large-payload-robots_us-en_01_2021.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 40 kg. Networks are options."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "E03",
+  "safety_standards": [
+   "IEC 61508",
+   "ISO 13849-1"
+  ],
+  "supply": "AC 200-220 V, 380-415 V or 440-480 V, three phase, by region",
+  "cabinets": [
+   "550 x 580 x 278"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/brochure_robots_palletizing-robots_us-en_01_2021.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 45 kg, American model. Optional Cubic-S safety: SIL2 and PL d Category 3."
+ },
+ {
+  "brand": "kawasaki",
+  "name": "F61",
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-230 V, single phase",
+  "source_url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/duAro_E_220418.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Built into the duAro. Cubic-S space and speed monitoring is an option."
+ },
+ {
+  "brand": "nachi",
+  "name": "CFDs",
+  "networks": [
+   "ethernet-ip",
+   "ethercat",
+   "profinet",
+   "cc-link"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "supply": "AC 200-230 V, single phase",
+  "cabinets": [
+   "310 x 250 x 160"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://www.nachi.de/media/2022-05-16_ne-22021_rbt_main_catalogue_2022_en_web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 2 additional axes. I/O boards are extra: up to 16/16 or 64/64 points."
+ },
+ {
+  "brand": "nachi",
+  "name": "FD18",
+  "networks": [
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "supply": "AC 200-230 V, three phase",
+  "cabinets": [
+   "300 x 600 x 530"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://www.nachi.de/media/2022-05-16_ne-22021_rbt_main_catalogue_2022_en_web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Safety monitoring to PL e Category 4 or PL d Category 3. I/O boards are extra."
+ },
+ {
+  "brand": "nachi",
+  "name": "FD20",
+  "networks": [
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "supply": "AC 200-230 V, three phase",
+  "cabinets": [
+   "580 x 532 x 490"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://www.nachi.de/media/2022-05-16_ne-22021_rbt_main_catalogue_2022_en_web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Safety monitoring to PL e Category 4 or PL d Category 3. I/O boards are extra."
+ },
+ {
+  "brand": "nachi",
+  "name": "CFD",
+  "options": [
+   "extra-axes"
+  ],
+  "supply": "AC 200-230 V, single or three phase",
+  "cabinets": [
+   "369 x 490 x 186"
+  ],
+  "ip": "IP20",
+  "source_url": "https://www.nachi.de/media/2022-05-16_ne-22021_rbt_main_catalogue_2022_en_web.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "1 additional axis. I/O boards are extra: up to 8/8 or 64/64 points. Safety circuit PL d Category 3."
  }
 ]

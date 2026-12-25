@@ -61,5 +61,19 @@
   "country": "Japan",
   "website": "https://www.motoman.com",
   "colour_hex": "#0068B7"
+ },
+ {
+  "id": "kawasaki",
+  "name": "Kawasaki",
+  "country": "Japan",
+  "website": "https://kawasakirobotics.com",
+  "colour_hex": "#C8102E"
+ },
+ {
+  "id": "nachi",
+  "name": "Nachi",
+  "country": "Japan",
+  "website": "https://www.nachirobotics.com",
+  "colour_hex": "#005BAC"
  }
 ]
