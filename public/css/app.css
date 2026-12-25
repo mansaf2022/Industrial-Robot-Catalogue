@@ -547,3 +547,4 @@ fieldset .q-help { margin: 0 0 8px; }
 @media screen and (max-width: 860px) { .fb { grid-template-columns: minmax(0, 1fr); } }
 .feedback > .q-help { margin: -8px 0 14px; }
 .fb-copy summary { cursor: pointer; } .fb-copy .fb { margin-top: 16px; }
+.card p, .card dd, .gone-list li { overflow-wrap: anywhere; }

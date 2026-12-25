@@ -201,7 +201,7 @@ const listChecks = (c, a, qid, field, met) => (a[qid] || []).map((id) => {
 
 /** Explosion protection is certified per model, zone and country, so a published claim still needs confirming. */
 const confirmExplosion = (k) => (k.key === "env.explosion-proof" && k.level === "pass"
-  ? { ...k, level: "warn", text: "the maker states protection. Confirm the zone and certificate for this model and country" } : k);
+  ? { ...k, text: "the maker states protection. Confirm the zone and certificate for this model and country" } : k);
 
 function sizeNote(c, r) {
   const max = maxPayload(c);
@@ -226,7 +226,7 @@ export function evaluate(c, a, r = derive(a)) {
 
 /**
  * Sort all robots against the answers.
- *  fits      not ruled out, best first: fewest cautions, then fewest unknowns, then the smallest that does the job
+ *  fits      not ruled out, best first: fewest cautions, then fewest unknowns, then those the maker names for the task, then the smallest
  *  removed   ruled out by at least one published value
  *  gaps      things asked for that no fitting robot has a value for. Shown once, not on every robot
  *  reasons   per rule: how many robots it removed, and how many it alone removed
@@ -239,8 +239,9 @@ export function shortlist(robots, a) {
     return { bot, checks, pass: n("pass"), warn: n("warn"), fail: n("fail"), unknown: n("unknown") };
   });
   const fits = all.filter((x) => !x.fail), removed = all.filter((x) => x.fail);
+  const stated = (x) => (x.bot.uses?.includes(a.task) ? 1 : 0);
   const size = (x) => maxPayload(x.bot) ?? Infinity;
-  fits.sort((x, y) => x.warn - y.warn || x.unknown - y.unknown || size(x) - size(y) || x.bot.reach_mm - y.bot.reach_mm || x.bot.id.localeCompare(y.bot.id));
+  fits.sort((x, y) => x.warn - y.warn || x.unknown - y.unknown || stated(y) - stated(x) || size(x) - size(y) || x.bot.reach_mm - y.bot.reach_mm || x.bot.id.localeCompare(y.bot.id));
 
   const seen = new Map();
   for (const { checks } of fits) for (const k of checks) {

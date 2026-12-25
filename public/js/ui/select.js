@@ -172,7 +172,7 @@ function renderResult(root, a, { robots, brandOf, go, reset, onCompare, feedback
   const alone = s.reasons.filter((r) => r.alone).sort((x, y) => y.alone - x.alone);
   root.innerHTML = `
     <div class="page-head"><h2 tabindex="-1" id="select-title">${!answered ? "No answers yet" : s.fits.length ? `${plural(s.fits.length, "robot fits", "robots fit")} what you told us` : "No robot fits all of this"}</h2>
-      <p class="muted">${!answered ? "Every robot still fits. Answer a few questions to get a shortlist." : s.fits.length ? "First come the robots with the fewest points to check and to ask, then the smallest that does the job." : "Change the requirement that matters least, or ask a maker about a special version."}</p></div>
+      <p class="muted">${!answered ? "Every robot still fits. Answer a few questions to get a shortlist." : s.fits.length ? "First come the robots with the fewest points to check and to ask, then those the maker names for your task, then the smallest." : "Change the requirement that matters least, or ask a maker about a special version."}</p></div>
     <nav aria-label="Questionnaire steps">${progress(-1, a)}</nav>
     ${key.length && answered ? `<p class="callout">Without the ${key.map(([t, n]) => `<button type="button" class="link" data-go="${n}">${t}</button>`).join(" and the ")}, this list is only a rough start.</p>` : ""}
     ${!s.fits.length && alone.length ? `<section class="card near"><h3>What stands in the way</h3><ul>${alone.map((r) => `<li>Only <strong>${esc(r.label.toLowerCase())}</strong> rules out ${plural(r.alone, "robot")}.</li>`).join("")}</ul></section>` : ""}

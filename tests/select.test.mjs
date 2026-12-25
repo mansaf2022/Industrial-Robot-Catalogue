@@ -92,8 +92,11 @@ test("IP codes: immersion is not a jet test, and the wrist counts too", () => {
   assert.equal(level(bot({ ip_body: ["IP65"], ip_wrist: ["IP20"] }), { wet: "splash" }, "wet"), "fail");
 });
 
-test("explosion protection is always a point to confirm", () => {
-  assert.equal(level(bot({ environments: ["explosion-proof"] }), { env: ["explosion-proof"] }, "env.explosion-proof"), "warn");
+test("explosion protection: a stated robot comes first, and is told to be confirmed", () => {
+  const a = { task: "painting", env: ["explosion-proof"], part: 5 };
+  const s = shortlist([bot({ id: "x-plain" }), bot({ id: "x-paint", payload_max_kg: 15, application: ["painting"], environments: ["explosion-proof"] })], a);
+  assert.equal(s.fits[0].bot.id, "x-paint");
+  assert.match(s.fits[0].checks.find((k) => k.key === "env.explosion-proof").text, /Confirm the zone/);
   assert.equal(level(bot({ environments: ["esd"] }), { env: ["esd", "explosion-proof"] }, "env.explosion-proof"), "unknown");
   assert.equal(level(bot({ environments: ["esd"] }), { env: ["esd"] }, "env.esd"), "pass");
 });
@@ -121,6 +124,11 @@ test("people nearby keeps cobots only", () => assert.ok(shortlist(robots, { peop
 test("order: fewer points to check, then fewer to ask, then smaller", () => {
   const bots = [bot({ id: "x-big", payload_max_kg: 20, repeat_mm: 0.02 }), bot({ id: "x-ask" }), bot({ id: "x-tight", payload_max_kg: 5, repeat_mm: 0.02 }), bot({ id: "x-small", repeat_mm: 0.02 })];
   assert.deepEqual(shortlist(bots, { part: 5, rep: 0.05 }).fits.map((x) => x.bot.id), ["x-small", "x-big", "x-ask", "x-tight"]);
+});
+
+test("with equal open points, a robot the maker names for the task comes first", () => {
+  const s = shortlist([bot(), bot({ id: "x-named", payload_max_kg: 15, uses: ["machine-tending"] })], { task: "machine-tending", part: 5 });
+  assert.equal(s.fits[0].bot.id, "x-named");
 });
 
 test("a robot far larger than the load is kept, but goes below one that suits it", () => {
