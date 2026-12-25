@@ -9,7 +9,7 @@ import { initTheme } from "./ui/theme.js";
 import { renderFilters, applyFilters, emptyFilters, activeCount } from "./ui/filters.js";
 import { renderTable, sortRows, COLSETS } from "./ui/table.js";
 import { renderRobot } from "./ui/detail.js";
-import { renderSelect, savedAnswers } from "./ui/select.js";
+import { renderSelect } from "./ui/select.js";
 import { getPinned, togglePin, replacePinned, clearPinned, syncPins, renderTray, renderCompare, MAX } from "./ui/compare.js";
 
 const $ = (s) => document.querySelector(s);
@@ -23,7 +23,7 @@ const SITE = "Industrial Robot Catalogue";
 
 initTheme($("#theme"));
 // Before the data arrives, keep the hero only where showSelect will show it, so the page doesn't jump.
-$("#hero").hidden = !/^(#\/?(select(\/1)?)?)?$/.test(location.hash) || Object.keys(savedAnswers()).length > 0;
+$("#hero").hidden = !/^(#\/?(select(\/1)?)?(\?.*)?)?$/.test(location.hash);
 main().catch((err) => {
   console.error(err);
   showView("finder");
@@ -84,7 +84,7 @@ function route() {
 }
 function showView(name) {
   currentView = name;
-  $("#hero").hidden = true; // showSelect brings it back on the plain start page
+  $("#hero").hidden = true; // showSelect brings it back on the start page
   for (const v of ["select", "finder", "robot", "compare"]) $(`#view-${v}`).hidden = v !== name;
   document.querySelectorAll(".nav a").forEach((a) => a.setAttribute("aria-current", a.dataset.view === name ? "page" : "false"));
 }
@@ -145,8 +145,8 @@ function showSelect(step, params) {
   showView("select");
   document.title = `${now === "result" ? "Your robot shortlist" : "Find a robot for your job"} · ${SITE}`;
   renderSelect($("#view-select"), { step: now, params, robots, brandOf, setHash, feedbackForm, onCompare: (ids) => { replacePinned(ids); location.hash = `#/compare?ids=${ids.map(encodeURIComponent).join(",")}`; } });
-  // The hero is for the plain start page. With answers given, the page opens straight on the questions.
-  $("#hero").hidden = location.hash !== "#/select/1";
+  // The hero opens the start page, with or without saved answers. Going back to question 1 skips it.
+  $("#hero").hidden = !/^#\/select\/1(\?|$)/.test(location.hash) || (selectShown !== null && params.size > 0);
   if (now === "result") lastList = location.hash;
   const strip = $("#view-select .steps"), current = strip.querySelector("[aria-current]"); // on a phone the steps scroll sideways
   strip.scrollLeft = current.getBoundingClientRect().left - strip.getBoundingClientRect().left - 12;

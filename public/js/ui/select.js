@@ -14,7 +14,7 @@ const plural = (n, one, many = `${one}s`) => `${n.toLocaleString("en")} ${n === 
 
 export const selectHash = (step, a) => { const q = writeAnswers(a); return `#/select/${step}${q ? `?${q}` : ""}`; };
 const save = (a) => { try { localStorage.setItem(KEY, writeAnswers(a)); } catch {} };
-export function savedAnswers() { try { return readAnswers(new URLSearchParams(localStorage.getItem(KEY) || "")); } catch { return {}; } }
+function savedAnswers() { try { return readAnswers(new URLSearchParams(localStorage.getItem(KEY) || "")); } catch { return {}; } }
 
 /** ctx: { step, params, robots, brandOf, setHash, onCompare } */
 export function renderSelect(root, ctx) {
