@@ -1,6 +1,7 @@
 # Industrial Robot Catalogue
 
-A static, read-only website for finding and comparing industrial robots and cobots across brands.
+A static website that helps someone select an industrial robot or cobot from their project requirements.
+A questionnaire gives a shortlist with reasons; the full list of robots is a second page.
 Plain HTML/CSS/JS, no backend. Built from the code of the Industrial Camera Catalogue.
 
 **Status: private pilot, not published.** Three brands: FANUC, Universal Robots, Epson.
@@ -37,8 +38,15 @@ npm run serve      # http://127.0.0.1:8765
 - `collab_speed_mms`: cobots only, the maximum speed in collaborative mode.
 - `source_url` and `checked` are required. `verify` is `true` when a value is inferred or the maker's documents disagree; say why in `notes`.
 
+## Questionnaire
+- `public/js/select/questions.js`: steps, questions, and which industry or task makes a question matter.
+- `public/js/select/engine.js`: the selection rules (pure functions, tested in `tests/select.test.mjs`).
+- `public/js/ui/select.js`: the pages.
+- Only a published value can remove a robot. A missing value is "ask the maker": it never removes and never counts as met.
+- The questionnaire reads these optional robot fields when they exist: `uses`, `environments`, `networks`, `options`, `safety_functions`, `temp_min_c`, `temp_max_c`.
+
 ## URLs
-`#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`
+`#/select/<step>?<answers>`, `#/select/result?<answers>`, `#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`
 
 ## Before publishing
 - Set `site.url` and `site.issues_url` in `settings.json`.

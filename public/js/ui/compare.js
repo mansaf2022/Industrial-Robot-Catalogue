@@ -100,7 +100,7 @@ const ROWS = [
 export function renderCompare(root, { bots, brandOf, onRemove }) {
   if (bots.length === 0) {
     root.innerHTML = `<div class="page-head"><h2>Compare</h2></div>
-      <p class="empty">Nothing to compare yet. Use <strong>+ Compare</strong> in the Finder or on a robot page to pin up to ${MAX} robots.</p>`;
+      <p class="empty">Nothing to compare yet. Use <strong>+ Compare</strong> in your shortlist, in the list of all robots, or on a robot page to pin up to ${MAX} robots.</p>`;
     return;
   }
   const head = `<tr><th scope="col"><span class="sr-only">Spec</span></th>${bots.map((c) => {
