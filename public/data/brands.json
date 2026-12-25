@@ -224,6 +224,13 @@
   "colour_hex": "#00853E"
  },
  {
+  "id": "iai",
+  "name": "IAI",
+  "country": "Japan",
+  "website": "https://www.intelligentactuator.com",
+  "colour_hex": "#0068B7"
+ },
+ {
   "id": "delta",
   "name": "Delta Electronics",
   "country": "Taiwan",

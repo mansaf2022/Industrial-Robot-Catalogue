@@ -26336,6 +26336,356 @@
   ]
  },
  {
+  "id": "iai-ixa-4nnn3015",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NNN3015",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 22,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NNN3015 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Standard type. From the maker catalogue on a dealer site."
+ },
+ {
+  "id": "iai-ixa-4nnn4518",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NNN4518",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   180
+  ],
+  "mass_kg": 27,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NNN4518 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Standard type. From the maker catalogue on a dealer site."
+ },
+ {
+  "id": "iai-ixa-4nnn4533",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NNN4533",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 3,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   330
+  ],
+  "mass_kg": 27,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NNN4533 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Standard type. From the maker catalogue on a dealer site. Mass is given for the family, not for this stroke."
+ },
+ {
+  "id": "iai-ixa-4nnn6018",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NNN6018",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   180
+  ],
+  "mass_kg": 32,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NNN6018 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Standard type. From the maker catalogue on a dealer site."
+ },
+ {
+  "id": "iai-ixa-4nnn6033",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NNN6033",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   330
+  ],
+  "mass_kg": 32,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.38,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NNN6033 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Standard type. From the maker catalogue on a dealer site. Mass is given for the family, not for this stroke."
+ },
+ {
+  "id": "iai-ixa-4nsn3015",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NSN3015",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8,
+  "reach_mm": 300,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "mass_kg": 27.5,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.26,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NSN3015 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "High-speed type. From the maker catalogue on a dealer site."
+ },
+ {
+  "id": "iai-ixa-4nsn4518",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NSN4518",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   180
+  ],
+  "mass_kg": 32.5,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.26,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NSN4518 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "High-speed type. From the maker catalogue on a dealer site."
+ },
+ {
+  "id": "iai-ixa-4nsn4533",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NSN4533",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 10,
+  "reach_mm": 450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   330
+  ],
+  "mass_kg": 32.5,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.26,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NSN4533 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "High-speed type. From the maker catalogue on a dealer site. Mass is given for the family, not for this stroke."
+ },
+ {
+  "id": "iai-ixa-4nsn6018",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NSN6018",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 12,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   180
+  ],
+  "mass_kg": 33,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.26,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NSN6018 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "High-speed type. From the maker catalogue on a dealer site."
+ },
+ {
+  "id": "iai-ixa-4nsn6033",
+  "brand": "iai",
+  "family": "IXA",
+  "model": "IXA-4NSN6033",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 12,
+  "reach_mm": 600,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   330
+  ],
+  "mass_kg": 33,
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "XSEL-RAX/SAX"
+  ],
+  "cycle_s": 0.26,
+  "cycle_test": "2 kg, 300 mm across and 25 mm up and down, standard cycle",
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "IXA-3NSN6033 (3 axes)"
+  ],
+  "source_url": "https://monarchauto.com/wp-content/uploads/2019/12/IXA_CE0256-2A.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "High-speed type. From the maker catalogue on a dealer site. Mass is given for the family, not for this stroke."
+ },
+ {
   "id": "inovance-ir-gs60-120z40s-int",
   "brand": "inovance",
   "family": "GS60",
