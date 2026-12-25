@@ -225,6 +225,8 @@
    "profinet"
   ],
   "safety_functions": [
+   "safe-speed",
+   "safe-zone",
    "safe-io",
    "safety-network"
   ],
@@ -245,7 +247,7 @@
   "source_url": "https://www.universal-robots.com/manuals/EN/DataSheets/comparison_g-series_pdf_online/comparison_g-Series_en.pdf",
   "checked": "2026-12-25",
   "verify": true,
-  "notes": "IP54 is from the product page; the user manual mentions IP44. EtherNet/IP works as an adapter. Safety network is PROFIsafe. Reduced performance from 35 °C."
+  "notes": "IP54 is from the product page; the user manual mentions IP44. EtherNet/IP works as an adapter. Safety network is PROFIsafe. Joint and tool speed limits and safety planes: PL d, Cat. 3. Reduced performance from 35 °C."
  },
  {
   "brand": "universal-robots",

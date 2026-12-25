@@ -65,10 +65,24 @@
   ],
   "cycle_s": 0.37,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "plastics",
+   "aerospace"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -121,10 +135,24 @@
   ],
   "cycle_s": 0.47,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "assembly"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "plastics",
+   "aerospace"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -181,10 +209,25 @@
   ],
   "cycle_s": 0.31,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "machine-tending",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "plastics",
+   "aerospace"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -241,10 +284,25 @@
   ],
   "cycle_s": 0.35,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "machine-tending",
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "plastics",
+   "aerospace"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -291,9 +349,27 @@
   ],
   "cycle_s": 0.53,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
-  "environments": [
-   "cleanroom"
+  "uses": [
+   "machine-tending",
+   "assembly",
+   "material-handling",
+   "packing"
   ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "plastics",
+   "aerospace"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -306,7 +382,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "Reach to the flange is 1480 mm. The catalogue does not clearly pair inertia values with this model, so they are left out.",
+  "notes": "Reach to the flange is 1480 mm. The catalogue does not clearly pair inertia values with this model, so they are left out.  Epson's page also lists an IP67 version (66 kg) and ISO class 3; the catalogue gives ISO class 4.",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -340,9 +416,21 @@
   ],
   "cycle_s": 0.5,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
-  "environments": [
-   "cleanroom"
+  "uses": [
+   "packing",
+   "machine-tending",
+   "material-handling"
   ],
+  "industries": [
+   "electronics",
+   "medical"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -395,10 +483,23 @@
   ],
   "cycle_s": 0.29,
   "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "uses": [
+   "assembly",
+   "inspection"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "safety_standards": [
    "UL 1740"
   ],
@@ -447,10 +548,23 @@
   ],
   "cycle_s": 0.29,
   "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "uses": [
+   "assembly",
+   "inspection"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "safety_standards": [
    "UL 1740"
   ],
@@ -502,10 +616,23 @@
   ],
   "cycle_s": 0.3,
   "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "uses": [
+   "assembly",
+   "inspection"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "safety_standards": [
    "UL 1740"
   ],
@@ -554,10 +681,23 @@
   ],
   "cycle_s": 0.3,
   "cycle_test": "100 mm horizontal, 25 mm vertical, round trip, 0.5 kg",
+  "uses": [
+   "assembly",
+   "inspection"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "safety_standards": [
    "UL 1740"
   ],
@@ -1057,7 +1197,8 @@
   ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
   "temp_min_c": 5,
   "temp_max_c": 40,
@@ -1073,7 +1214,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 46-53 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 46-53 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -1135,7 +1276,8 @@
   ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
   "temp_min_c": 5,
   "temp_max_c": 40,
@@ -1151,7 +1293,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 46-53 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 46-53 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -1197,10 +1339,28 @@
   ],
   "cycle_s": 0.37,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "pick-place",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -1213,7 +1373,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 48-55 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 48-55 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -1259,10 +1419,28 @@
   ],
   "cycle_s": 0.42,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "machine-tending",
+   "palletising",
+   "assembly",
+   "pick-place",
+   "material-handling"
+  ],
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma",
+   "solar"
+  ],
   "environments": [
    "cleanroom",
-   "esd"
+   "esd",
+   "washdown"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -1275,7 +1453,7 @@
   "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
   "checked": "2026-12-23",
   "verify": false,
-  "notes": "The catalogue table does not clearly pair masses with versions: 48-55 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke.",
+  "notes": "The catalogue table does not clearly pair masses with versions: 48-55 kg. IP ratings are for the protected versions. Cleanroom versions have a shorter stroke. Epson offers a protected version for wet use (up to IP65).",
   "networks": [
    "ethernet-ip",
    "profinet",
@@ -2199,6 +2377,11 @@
   "controller": [
    "RC700A"
   ],
+  "uses": [
+   "machine-tending"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -2248,6 +2431,11 @@
   "controller": [
    "RC700A"
   ],
+  "uses": [
+   "machine-tending"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -2366,10 +2554,19 @@
   ],
   "cycle_s": 0.39,
   "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "industries": [
+   "automotive",
+   "medical",
+   "electronics",
+   "food",
+   "pharma"
+  ],
   "environments": [
    "cleanroom",
    "esd"
   ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
   "options": [
    "force-sensing",
    "vision",
@@ -11349,10 +11546,10 @@
    "profinet"
   ],
   "safety_functions": [
-   "safe-io",
-   "safety-network",
    "safe-speed",
-   "safe-zone"
+   "safe-zone",
+   "safe-io",
+   "safety-network"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
@@ -11443,6 +11640,8 @@
    "profinet"
   ],
   "safety_functions": [
+   "safe-speed",
+   "safe-zone",
    "safe-io",
    "safety-network"
   ],
@@ -11510,10 +11709,10 @@
    "profinet"
   ],
   "safety_functions": [
-   "safe-io",
-   "safety-network",
    "safe-speed",
-   "safe-zone"
+   "safe-zone",
+   "safe-io",
+   "safety-network"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
@@ -11618,6 +11817,8 @@
    "profinet"
   ],
   "safety_functions": [
+   "safe-speed",
+   "safe-zone",
    "safe-io",
    "safety-network"
   ],
@@ -11678,6 +11879,8 @@
    "profinet"
   ],
   "safety_functions": [
+   "safe-speed",
+   "safe-zone",
    "safe-io",
    "safety-network"
   ],
@@ -11737,6 +11940,8 @@
    "profinet"
   ],
   "safety_functions": [
+   "safe-speed",
+   "safe-zone",
    "safe-io",
    "safety-network"
   ],
@@ -11935,10 +12140,10 @@
    "profinet"
   ],
   "safety_functions": [
-   "safe-io",
-   "safety-network",
    "safe-speed",
-   "safe-zone"
+   "safe-zone",
+   "safe-io",
+   "safety-network"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
@@ -12003,10 +12208,10 @@
    "profinet"
   ],
   "safety_functions": [
-   "safe-io",
-   "safety-network",
    "safe-speed",
-   "safe-zone"
+   "safe-zone",
+   "safe-io",
+   "safety-network"
   ],
   "safety_standards": [
    "EN ISO 13849-1",
