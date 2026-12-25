@@ -3,7 +3,7 @@
 // Fails (exit 1, writes nothing) on schema errors, duplicate ids or missing source_url.
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ROOT, COLUMNS, loadData, coverage, report } from "./validate.mjs";
+import { ROOT, COLUMNS, loadData, coverage, report, withController } from "./validate.mjs";
 import { writePages } from "./pages.mjs";
 
 const data = loadData();
@@ -17,7 +17,7 @@ if (data.errors.length) {
 const out = join(ROOT, "public", "data");
 mkdirSync(out, { recursive: true });
 
-const robots = [...data.robots].sort((a, b) => a.brand.localeCompare(b.brand) || a.family.localeCompare(b.family) || a.model.localeCompare(b.model, undefined, { numeric: true }));
+const robots = data.robots.map((r) => withController(r, data.controllers)).sort((a, b) => a.brand.localeCompare(b.brand) || a.family.localeCompare(b.family) || a.model.localeCompare(b.model, undefined, { numeric: true }));
 const builtAt = new Date().toISOString();
 const meta = {
   built: builtAt,
@@ -32,6 +32,7 @@ const meta = {
 const json = (v) => JSON.stringify(v, null, 1) + "\n";
 writeFileSync(join(out, "robots.json"), json(robots));
 writeFileSync(join(out, "brands.json"), json(data.brands));
+writeFileSync(join(out, "controllers.json"), json(data.controllers));
 writeFileSync(join(out, "meta.json"), json(meta));
 
 // Site settings for the browser.

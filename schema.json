@@ -41,6 +41,16 @@
     "cycle_test":         { "type": "string", "description": "Test move and load behind cycle_s. Required with cycle_s" },
     "safety":             { "type": "string", "description": "Safety functions and certification as published" },
 
+    "uses":               { "type": "array", "items": { "enum": ["assembly", "pick-place", "packing", "palletising", "machine-tending", "arc-welding", "spot-welding", "laser-processing", "machining", "painting", "dispensing", "finishing", "screwdriving", "inspection", "material-handling", "education"] }, "minItems": 1, "description": "Jobs the maker names for this model or its series" },
+    "industries":         { "type": "array", "items": { "enum": ["food", "pharma", "medical", "automotive", "electronics", "metal", "plastics", "logistics", "aerospace", "solar"] }, "minItems": 1, "description": "Industries the maker names for this model or its series" },
+    "environments":       { "type": "array", "items": { "enum": ["food-grade", "washdown", "explosion-proof", "cleanroom", "esd", "foundry"] }, "minItems": 1, "description": "The maker offers this model, or a version of it, for this environment" },
+    "temp_min_c":         { "type": "number", "description": "Lowest ambient temperature in operation" },
+    "temp_max_c":         { "type": "number", "description": "Highest ambient temperature in operation" },
+    "networks":           { "type": "array", "items": { "enum": ["profinet", "ethernet-ip", "ethercat", "modbus-tcp", "cc-link", "cc-link-ie", "devicenet", "profibus"] }, "minItems": 1, "description": "Added to the controller's own list by the build" },
+    "options":            { "type": "array", "items": { "enum": ["vision", "force-sensing", "conveyor-tracking", "extra-axes"] }, "minItems": 1, "description": "Standard or optional. Added to the controller's own list by the build" },
+    "safety_functions":   { "type": "array", "items": { "enum": ["safe-speed", "safe-zone", "safe-io", "safety-network"] }, "minItems": 1, "description": "Added to the controller's own list by the build" },
+    "safety_standards":   { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "As published. Added to the controller's own list by the build" },
+
     "variants":           { "type": "array", "items": { "type": "string" }, "description": "Same payload and reach, e.g. food-grade or other controller" },
     "source_url":         { "type": "string", "format": "uri" },
     "checked":            { "type": "string", "format": "date" },

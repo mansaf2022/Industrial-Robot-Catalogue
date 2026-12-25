@@ -1,0 +1,276 @@
+[
+ {
+  "brand": "fanuc",
+  "name": "R-30iB Plus",
+  "networks": [
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "devicenet",
+   "profibus",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "IEC 61508"
+  ],
+  "supply": "AC 200-575 V three-phase or AC 200-240 V, by cabinet",
+  "cabinets": [
+   "A: 600 x 500 x 470",
+   "B: 740 x 550 x 1100",
+   "Mate: 470 x 400 x 322 or 402"
+  ],
+  "source_url": "https://www.fanucamerica.com/products/controller-series/r-30ib-plus",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The B cabinet size and the supply voltages come from a FANUC PDF whose table could not be read cleanly. FANUC lists Dual Check Safety, networks and visual tracking as software or hardware options; some networks depend on the cabinet. Emergency stop: PL e, Cat. 4, SIL 3. Position and speed check: PL d, Cat. 3, SIL 2. Only the A cabinet is stated to take extra axes (up to 2). FANUC also names Modbus, without saying TCP. Cabinets are IP54 or IP20 by type."
+ },
+ {
+  "brand": "fanuc",
+  "name": "R-30iB Mini Plus",
+  "options": [
+   "vision",
+   "force-sensing"
+  ],
+  "supply": "AC 200-240 V, single phase",
+  "cabinets": [
+   "410 x 277 x 370"
+  ],
+  "source_url": "https://www.fanuc.eu/eu-en/accessory/controller/r-30ib-mini-plus",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 19 kg. FANUC lists networks and safety for the R-30iB Plus series, but not for this cabinet."
+ },
+ {
+  "brand": "fanuc",
+  "name": "R-30iB Compact Plus",
+  "options": [
+   "vision",
+   "force-sensing",
+   "conveyor-tracking"
+  ],
+  "cabinets": [
+   "440 x 260 x 85"
+  ],
+  "source_url": "https://www.fanuc.eu/eu-en/accessory/controller/r-30ib-compact-plus",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Conveyor tracking is from FANUC's SR-3iA/U page. FANUC lists networks and safety for the R-30iB Plus series, but not for this cabinet."
+ },
+ {
+  "brand": "fanuc",
+  "name": "R-50iA",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "safety_standards": [
+   "ISO 13849-1"
+  ],
+  "supply": "AC 200-575 V three-phase, AC 200-240 V or DC 24-48 V, by cabinet",
+  "cabinets": [
+   "A: 600 x 500 x 470",
+   "B: 600 x 950 x 550",
+   "Mate: 470 x 400 x 322 or 402"
+  ],
+  "source_url": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/R-50iA(E)-05.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The catalogue table could not be read cleanly, so supply voltages are not matched to cabinets. PROFINET needs no option board. Emergency stop: PL e, Cat. 4, SIL 3. Position and speed check: PL d, Cat. 3, SIL 2. The A cabinet can take extra axes; check for other cabinets. A C cabinet also exists."
+ },
+ {
+  "brand": "epson",
+  "name": "RC700A",
+  "networks": [
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "devicenet",
+   "profibus",
+   "cc-link"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "io_in": 24,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "cabinets": [
+   "380 x 350 x 182"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://epson.com/For-Work/Robots/Controllers/Epson-RC700A-Controller/p/R2170011",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks need an option board. EtherCAT, PROFINET and CC-Link are device (slave) only. Force Guide is offered for C, N, RS, G and GX robots, but not G1. I/O can be extended with up to 4 boards of 24 in and 16 out."
+ },
+ {
+  "brand": "epson",
+  "name": "RC90B",
+  "networks": [
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "devicenet",
+   "profibus",
+   "cc-link"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "io_in": 24,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "cabinets": [
+   "380 x 350 x 169"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://epson.com/For-Work/Robots/Controllers/Epson-RC90B-Controller/p/R2196637",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks need an option board. No Force Guide. I/O can be extended with up to 2 boards of 24 in and 16 out."
+ },
+ {
+  "brand": "epson",
+  "name": "RC700D",
+  "networks": [
+   "ethernet-ip",
+   "devicenet",
+   "profibus",
+   "cc-link"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "io_in": 24,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "cabinets": [
+   "380 x 350 x 182"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 40,
+  "source_url": "https://epson.com/For-Work/Robots/Controllers/RC700D-Controller/p/RRC700DCONT",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks need an option board. Epson's catalogue also lists PROFINET and EtherCAT boards, but not clearly for this controller."
+ },
+ {
+  "brand": "epson",
+  "name": "Built-in",
+  "networks": [
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "devicenet",
+   "profibus",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "supply": "AC 110-220 V, single phase",
+  "source_url": "https://mediaserver.goepson.com/ImConvServlet/imconv/1e573dc9fbf44d823b1007ebbc2787dda394783d/original?assetDescr=Epson_Robots_Specifications_Catalog_CPD-54833R4_FInal_NoCrop.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Built into the T and VT robots. One network board, device (slave) only. No Force Guide, conveyor tracking or extra axes. The VT6 also comes in a 48 V DC version."
+ },
+ {
+  "brand": "epson",
+  "name": "RC-A101",
+  "supply": "AC 100-240 V or DC 48 V",
+  "source_url": "https://epson.com/p/RAX6-A901SSTA",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The page gives no controller size, I/O count or network."
+ },
+ {
+  "brand": "universal-robots",
+  "name": "CB7",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ],
+  "safety_functions": [
+   "safe-io",
+   "safety-network"
+  ],
+  "safety_standards": [
+   "EN ISO 13849-1",
+   "EN ISO 10218-1"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V, 50-60 Hz",
+  "cabinets": [
+   "Core: 393 x 284 x 201",
+   "Core Compact: 387 x 158 x 201"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP54",
+  "source_url": "https://www.universal-robots.com/manuals/EN/DataSheets/comparison_g-series_pdf_online/comparison_g-Series_en.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP54 is from the product page; the user manual mentions IP44. EtherNet/IP works as an adapter. Safety network is PROFIsafe. Reduced performance from 35 °C."
+ },
+ {
+  "brand": "universal-robots",
+  "name": "CB5",
+  "networks": [
+   "modbus-tcp",
+   "ethernet-ip",
+   "profinet"
+  ],
+  "safety_standards": [
+   "ISO 13849-1",
+   "ISO 10218-1"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 100-240 V",
+  "cabinets": [
+   "460 x 449 x 254"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 50,
+  "ip": "IP44",
+  "source_url": "https://www.universal-robots.com/media/1809365/05_2021_e-series_brochure_english_web_rgb_din-a4.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Networks, I/O, supply and standards are from the 2021 e-Series brochure. Size, mass (12 kg) and IP44 match today's CB5 page, but the page does not repeat the rest."
+ }
+]

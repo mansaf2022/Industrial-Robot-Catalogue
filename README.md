@@ -16,8 +16,8 @@ npm run serve      # http://127.0.0.1:8765
 ## Folders
 | Path | What |
 |---|---|
-| `data/` | **Source of truth.** `brands.csv` and one `<brand>.csv` per brand. Files starting with `_` are ignored (`_template.csv`). |
-| `schema.json` | Every field, with its rules. |
+| `data/` | **Source of truth.** `brands.csv`, `controllers.csv` and one `<brand>.csv` per brand. Files starting with `_` are ignored (`_template.csv`). |
+| `schema.json`, `controllers.schema.json` | Every robot and controller field, with its rules. |
 | `scripts/` | `validate.mjs`, `build.mjs`, `pages.mjs` |
 | `public/` | The website. `public/data/`, `public/robot/` and `robots.html` are generated: don't hand-edit them. |
 
@@ -36,6 +36,13 @@ npm run serve      # http://127.0.0.1:8765
 - `cycle_s` needs `cycle_test`, the test move and load it was measured with.
 - `collab_speed_mms`: cobots only, the maximum speed in collaborative mode.
 - `source_url` and `checked` are required. `verify` is `true` when a value is inferred or the maker's documents disagree; say why in `notes`.
+- `uses`, `industries`: only what the maker names for the model or its series. Sealing counts as `dispensing`; deburring, grinding, polishing and material removal as `finishing`; milling, drilling and cutting as `machining`.
+- `environments`: the maker offers this model, or a version of it, for that environment. Say in `notes` when it is a separate version. `washdown` covers wet use the maker names; an IP rating alone doesn't count.
+- `networks`, `options`, `safety_functions`, `safety_standards`: normally in `controllers.csv`, standard or optional. The build adds them to every robot with that controller. Fill them in on the robot only for what is specific to it.
+- **An empty cell means "the maker doesn't say", never "no".** If the maker says a robot can't do something, write it in `notes`.
+
+### Controllers
+One row per controller in `data/controllers.csv`. `name` must match the robots' `controller` column. A value must hold for every robot with that controller; otherwise put it on the robots it applies to.
 
 ## URLs
 `#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`

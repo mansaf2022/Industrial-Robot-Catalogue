@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T19:50:30.908Z",
+ "built": "2026-12-25T10:07:22.759Z",
  "count": 186,
  "brands": 3,
  "byCategory": {
@@ -40,6 +40,15 @@
   "cycle_s",
   "cycle_test",
   "safety",
+  "uses",
+  "industries",
+  "environments",
+  "temp_min_c",
+  "temp_max_c",
+  "networks",
+  "options",
+  "safety_functions",
+  "safety_standards",
   "variants",
   "source_url",
   "checked",
