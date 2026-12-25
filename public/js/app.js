@@ -22,6 +22,8 @@ const brandOf = (c) => brandMap.get(c.brand) || { name: c.brand, colour_hex: "#8
 const SITE = "Industrial Robot Catalogue";
 
 initTheme($("#theme"));
+// Before the data arrives, keep the hero only where showSelect will show it, so the page doesn't jump.
+$("#hero").hidden = !/^(#\/?(select(\/1)?)?(\?.*)?)?$/.test(location.hash);
 main().catch((err) => {
   console.error(err);
   showView("finder");
@@ -39,7 +41,7 @@ async function main() {
   brandMap = new Map(brs.map((b) => [b.id, b]));
   botMap = new Map(bots.map((c) => [c.id, c]));
   $("#updated").textContent = new Date(meta.built).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-  $("#total").textContent = `${meta.count} robots · ${meta.brands} brands`;
+  $("#total").textContent = `${meta.count.toLocaleString("en")} robots · ${meta.brands} brands`;
   // Drop pinned ids that no longer exist in the data.
   replacePinned(getPinned().filter((id) => botMap.has(id)));
   document.addEventListener("click", onGlobalClick);
@@ -54,6 +56,10 @@ async function main() {
   $("#filters-toggle").addEventListener("click", () => toggleDrawer());
   $("#filters-close").addEventListener("click", () => toggleDrawer(false));
   $("#scrim").addEventListener("click", () => toggleDrawer(false));
+  $("#hero-start").addEventListener("click", () => {
+    $("#view-select").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    $("#select-title").focus({ preventScroll: true });
+  });
   addEventListener("keydown", (e) => { if (e.key === "Escape") toggleDrawer(false); });
   addEventListener("hashchange", route);
   route();
@@ -78,6 +84,7 @@ function route() {
 }
 function showView(name) {
   currentView = name;
+  $("#hero").hidden = true; // showSelect brings it back on the start page
   for (const v of ["select", "finder", "robot", "compare"]) $(`#view-${v}`).hidden = v !== name;
   document.querySelectorAll(".nav a").forEach((a) => a.setAttribute("aria-current", a.dataset.view === name ? "page" : "false"));
 }
@@ -138,6 +145,8 @@ function showSelect(step, params) {
   showView("select");
   document.title = `${now === "result" ? "Your robot shortlist" : "Find a robot for your job"} · ${SITE}`;
   renderSelect($("#view-select"), { step: now, params, robots, brandOf, setHash, feedbackForm, onCompare: (ids) => { replacePinned(ids); location.hash = `#/compare?ids=${ids.map(encodeURIComponent).join(",")}`; } });
+  // The hero opens the start page, with or without saved answers. Going back to question 1 skips it.
+  $("#hero").hidden = !/^#\/select\/1(\?|$)/.test(location.hash) || (selectShown !== null && params.size > 0);
   if (now === "result") lastList = location.hash;
   const strip = $("#view-select .steps"), current = strip.querySelector("[aria-current]"); // on a phone the steps scroll sideways
   strip.scrollLeft = current.getBoundingClientRect().left - strip.getBoundingClientRect().left - 12;
@@ -185,7 +194,7 @@ function renderTabs() {
   tabs.innerHTML = CATEGORIES.map((c) => {
     const n = c.id === "all" ? robots.length : robots.filter((x) => inCategory(x, c.id)).length;
     const on = c.id === state.cat;
-    return `<button type="button" role="tab" id="tab-${c.id}" aria-selected="${on}" aria-controls="results" tabindex="${on ? 0 : -1}" data-cat="${c.id}"${n ? "" : " disabled"}>${c.label} <span class="count">${n}</span></button>`;
+    return `<button type="button" role="tab" id="tab-${c.id}" aria-selected="${on}" aria-controls="results" tabindex="${on ? 0 : -1}" data-cat="${c.id}"${n ? "" : " disabled"}>${c.label} <span class="count">${n.toLocaleString("en")}</span></button>`;
   }).join("");
   const btns = [...tabs.querySelectorAll("button")];
   btns.forEach((b) => b.addEventListener("click", () => selectCat(b.dataset.cat)));
@@ -223,7 +232,7 @@ function renderResults(rows, ofN) {
   const n = activeCount(state.f);
   $("#filters-toggle").textContent = n ? `Filters (${n})` : "Filters";
   $("#status").classList.remove("error");
-  $("#status").textContent = rows.length === ofN ? `${rows.length} robot${rows.length === 1 ? "" : "s"}` : `${rows.length} of ${ofN} robots match`;
+  $("#status").textContent = rows.length === ofN ? `${rows.length.toLocaleString("en")} robot${rows.length === 1 ? "" : "s"}` : `${rows.length.toLocaleString("en")} of ${ofN.toLocaleString("en")} robots match`;
   $("#empty").hidden = rows.length > 0;
   $("#results-table").hidden = rows.length === 0;
   renderTable($("#results-table"), {

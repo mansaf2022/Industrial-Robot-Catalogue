@@ -75,5 +75,8 @@ Address: https://mansaf2022.github.io/Industrial-Robot-Catalogue/ (`site.url` in
 
 `.github/workflows/check.yml` checks pull requests, and `main`. Brand colours in `brands.csv` are provisional.
 
+## Look
+Shared with the Industrial Camera Catalogue: graphite header, hero and footer, one slate-blue accent, brand colours only as accents. Font: Hanken Grotesk, served from `public/fonts/` (SIL Open Font License, `OFL.txt`). `public/og-image.png` is the picture shown when someone shares a link.
+
 ## Licence
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see `LICENSE`.

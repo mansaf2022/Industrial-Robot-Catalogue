@@ -62,6 +62,7 @@ ${seoTags({ title, desc, url, image })}
 ${head}
 ${THEME_BOOT}
 <link rel="icon" href="${up}favicon.svg" type="image/svg+xml">
+<link rel="preload" href="${up}fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${up}css/app.css">
 </head>
 <body>
@@ -89,7 +90,7 @@ ${body}
 
 function footer(meta, up) {
   return `<footer class="foot">
-  <span>Data last updated: <strong>${fmtDate(meta.built)}</strong> · ${meta.count} robots · ${meta.brands} brands</span>
+  <span>Data last updated: <strong>${fmtDate(meta.built)}</strong> · ${meta.count.toLocaleString("en")} robots · ${meta.brands} brands</span>
   <a href="${up}robots.html">All robots</a>
   <a href="${up}controllers.html">Controllers</a>
   <a href="${up}about.html">About, method &amp; reporting errors</a>
@@ -157,7 +158,7 @@ ${footer(meta, "../")}`;
 
 function listPage(ctx) {
   const { meta, base, image, robots, brandMap } = ctx;
-  const title = `All ${meta.count} industrial robots by type and brand | ${SITE}`;
+  const title = `All ${meta.count.toLocaleString("en")} industrial robots by type and brand | ${SITE}`;
   const desc = clip(`Every robot in the ${SITE}: ${CATEGORIES.filter((c) => c.id !== "all" && c.id !== "cobot" && meta.byCategory[c.id]).map((c) => `${meta.byCategory[c.id]} ${c.label.toLowerCase()}`).join(", ")}. Each links to full specs and its source.`, 158);
   const sections = CATEGORIES.filter((k) => k.id !== "all" && k.id !== "cobot").map((k) => {
     const inCat = robots.filter((c) => inCategory(c, k.id));
@@ -168,8 +169,8 @@ function listPage(ctx) {
         ${inCat.filter((c) => c.brand === b.id).map((c) => `<li style="${brandStyle(b)}"><a href="robot/${c.id}.html"><strong>${esc(c.model)}</strong></a> <span class="muted small">${esc(c.family)} · ${esc(keySpec(c))}</span></li>`).join("")}
       </ul>`).join("")}</section>`;
   }).join("");
-  const body = `<main id="main" class="page about" tabindex="-1">
-  <div class="page-head"><h1>All robots</h1><p class="muted">${meta.count} robots from ${meta.brands} brands. <a href="index.html#/select">Answer a few questions</a> to get a shortlist, or <a href="index.html#/finder">filter and sort the list</a>. Cobots are listed under their mechanical type.</p></div>
+  const body = `<main id="main" class="page about robot-list" tabindex="-1">
+  <div class="page-head"><h1>All robots</h1><p class="muted">${meta.count.toLocaleString("en")} robots from ${meta.brands} brands. <a href="index.html#/select">Answer a few questions</a> to get a shortlist, or <a href="index.html#/finder">filter and sort the list</a>. Cobots are listed under their mechanical type.</p></div>
   ${confirmNote()}
   ${sections}
 </main>

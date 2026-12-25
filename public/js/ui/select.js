@@ -10,11 +10,11 @@ import { shortlist, DEFAULT_MARGIN } from "../select/engine.js";
 const KEY = "robot-select";
 const FIRST = 5, MORE = 20; // robots shown in full, and how many more each "Show more" adds
 const LEVEL = { pass: "Met", warn: "Check", unknown: "Ask the maker", info: "Note", fail: "Not met" };
-const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const plural = (n, one, many = `${one}s`) => `${n.toLocaleString("en")} ${n === 1 ? one : many}`;
 
 export const selectHash = (step, a) => { const q = writeAnswers(a); return `#/select/${step}${q ? `?${q}` : ""}`; };
 const save = (a) => { try { localStorage.setItem(KEY, writeAnswers(a)); } catch {} };
-export function savedAnswers() { try { return readAnswers(new URLSearchParams(localStorage.getItem(KEY) || "")); } catch { return {}; } }
+function savedAnswers() { try { return readAnswers(new URLSearchParams(localStorage.getItem(KEY) || "")); } catch { return {}; } }
 
 /** ctx: { step, params, robots, brandOf, setHash, onCompare } */
 export function renderSelect(root, ctx) {
@@ -123,7 +123,7 @@ const figureList = (rows) => (rows.length ? `<dl class="figs">${rows.map(([k, v,
 function soFar(s, a, total) {
   const task = TASKS.find((t) => t.id === a.task);
   const types = task?.types.map((t) => typeLabel({ category: t }));
-  return `<p class="big-count"><strong>${s.fits.length}</strong> of ${total} robots still fit</p>
+  return `<p class="big-count"><strong>${s.fits.length.toLocaleString("en")}</strong> of ${total.toLocaleString("en")} robots still fit</p>
     ${types?.length ? `<p class="small">Usual types for ${esc(task.label.toLowerCase())}: ${esc(types.join(", "))}.</p>` : ""}
     ${figureList(figures(s.need, a))}
     ${s.reasons.length ? `<h3>Removed so far</h3>${reasonList(s.reasons.slice(0, 5))}` : ""}`;
