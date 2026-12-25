@@ -1,5 +1,6 @@
-// Feedback section under the shortlist. The site has no server, so nothing is sent from here: the visitor
-// sees the whole message, copies it and sends it to whoever shared the site with them.
+// Feedback section under the shortlist. The site has no server. With settings.json feedback_form set, a button
+// opens that Google Form with the requirement and shortlist filled in. The message to copy is the fallback,
+// and the only way while no form is set.
 import { esc } from "../util.js";
 import { writeAnswers } from "../select/questions.js";
 
@@ -11,22 +12,44 @@ const load = () => { try { const v = JSON.parse(localStorage.getItem(KEY)); retu
 const save = (f) => { try { localStorage.setItem(KEY, JSON.stringify(f)); } catch {} };
 export const clearFeedback = () => { try { localStorage.removeItem(KEY); } catch {} };
 
+const resultLines = ({ a, requirement, robots, total }) => [
+  "Requirement entered", ...requirement.map(([k, v]) => `- ${k.replace(/\?$/, "")}: ${v}`),
+  "", `Shortlist: ${total} robots fit${robots.length ? `, first ${robots.length}:` : ""}`, ...robots.map((r) => `- ${r}`),
+  "", `Answer code: ${writeAnswers(a)}`,
+];
+
+const MARK = "TEST";
+const MAX_URL = 6000; // cautious: very long links can be refused. The answer code alone restores the requirement
+/** The form link with the requirement and shortlist in place of TEST, or null when `template` isn't usable. */
+export function formUrl(template, data) {
+  let url;
+  try { url = new URL(template); } catch { return null; }
+  if (url.protocol !== "https:" || url.hostname !== "docs.google.com" || !url.pathname.startsWith("/forms/")) return null;
+  const field = [...url.searchParams].find(([k, v]) => /^entry\.\d+$/.test(k) && v.trim() === MARK)?.[0];
+  if (!field) return null;
+  url.searchParams.set(field, resultLines(data).join("\n"));
+  if (url.href.length > MAX_URL) url.searchParams.set(field, resultLines({ ...data, requirement: [] }).slice(2).join("\n"));
+  return url.href;
+}
+
 /** The message to send. `include` adds the requirement and the first robots, so the result can be looked at again. */
-export function feedbackText(f, { a, requirement, robots, total, include = true }) {
+export function feedbackText(f, { include = true, ...data }) {
   const given = FIELDS.filter(([k]) => String(f[k] ?? "").trim());
   return [
     "Feedback on the robot questionnaire", ...given.flatMap(([k, label]) => ["", label, String(f[k]).trim()]),
-    ...(include ? ["", "Requirement entered", ...requirement.map(([k, v]) => `- ${k.replace(/\?$/, "")}: ${v}`),
-      "", `Shortlist: ${total} robots fit${robots.length ? `, first ${robots.length}:` : ""}`, ...robots.map((r) => `- ${r}`),
-      "", `Answer code: ${writeAnswers(a)}`] : []),
+    ...(include ? ["", ...resultLines(data)] : []),
   ].join("\n");
 }
 
-/** data: { a, requirement: [[label, value]], robots: [name], total } */
+/** data: { a, requirement: [[label, value]], robots: [name], total, form: settings.json feedback_form } */
 export function renderFeedback(root, data) {
   const f = load();
+  const form = formUrl(data.form, data);
   root.innerHTML = `<h3>How did it do?</h3>
-    <p class="muted">Your experience helps improve the questions and the order of the shortlist. Every answer is optional.</p>
+    <p class="muted">Your experience helps improve the questions and the order of the shortlist.${form ? "" : " Every answer is optional."}</p>
+    ${form ? `<p><a class="btn primary" id="fb-form" href="${esc(form)}" target="_blank" rel="noopener noreferrer">Send feedback ↗</a></p>
+    <p class="q-help">Opens a short Google Form with your requirement and the first robots filled in. You can read and change them before you send.</p>
+    <details class="fb-copy"><summary>Can't open the form? Copy a message instead</summary>` : ""}
     <form class="fb" novalidate>
       <div class="fb-fields">
         <div class="q"><label for="fb-job">What were you choosing a robot for?</label>
@@ -43,7 +66,7 @@ export function renderFeedback(root, data) {
         <textarea id="fb-text" readonly rows="12"></textarea>
         <p class="q-help">Nothing is sent from this page. Copy the message and send it to the person who shared this site with you.</p>
         <div class="ask-nav"><button type="submit" class="btn primary">Copy feedback</button><span id="fb-status" role="status"></span></div></div>
-    </form>`;
+    </form>${form ? "</details>" : ""}`;
   const $ = (s) => root.querySelector(s);
   const update = () => { $("#fb-text").value = feedbackText(f, { ...data, include: f.include !== false }); $("#fb-status").textContent = ""; };
   update();

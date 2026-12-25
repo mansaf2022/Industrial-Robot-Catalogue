@@ -545,3 +545,5 @@ fieldset .q-help { margin: 0 0 8px; }
 .fb #fb-text { flex: 1; font-size: 13.5px; color: var(--muted); }
 .fb .ask-nav { margin-top: 12px; }
 @media screen and (max-width: 860px) { .fb { grid-template-columns: minmax(0, 1fr); } }
+.feedback > .q-help { margin: -8px 0 14px; }
+.fb-copy summary { cursor: pointer; } .fb-copy .fb { margin-top: 16px; }

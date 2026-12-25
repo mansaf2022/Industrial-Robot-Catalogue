@@ -42,7 +42,7 @@ npm run serve      # http://127.0.0.1:8765
 - `public/js/select/questions.js`: steps, questions, and which industry or task makes a question matter.
 - `public/js/select/engine.js`: the selection rules (pure functions, tested in `tests/select.test.mjs`).
 - `public/js/ui/select.js`: the pages.
-- `public/js/ui/feedback.js`: feedback section under the shortlist. It builds a message to copy; the site sends nothing. The "answer code" in a message opens the same result: `#/select/result?<code>`.
+- `public/js/ui/feedback.js`: feedback section under the shortlist. With `feedback_form` set in `settings.json` it opens that Google Form with the result filled in; the message to copy is the fallback. The "answer code" in a message opens the same result: `#/select/result?<code>`.
 - Only a published value can remove a robot. A missing value is "ask the maker": it never removes and never counts as met.
 - The questionnaire reads these optional robot fields when they exist: `uses`, `environments`, `networks`, `options`, `safety_functions`, `temp_min_c`, `temp_max_c`.
 

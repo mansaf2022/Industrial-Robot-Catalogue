@@ -162,7 +162,7 @@ export function resultText(s, a, brandOf) {
   ].join("\n");
 }
 
-function renderResult(root, a, { robots, brandOf, go, reset, onCompare }) {
+function renderResult(root, a, { robots, brandOf, go, reset, onCompare, feedbackForm }) {
   const s = shortlist(robots, a), gapKeys = new Set(s.gaps.map((g) => g.key));
   const answered = Object.keys(a).length;
   const key = [a.part == null && ["part weight", 2], a.reach == null && ["reach", 3]].filter(Boolean);
@@ -201,7 +201,7 @@ function renderResult(root, a, { robots, brandOf, go, reset, onCompare }) {
     </div>
     ${answered ? '<section class="card feedback no-print" id="feedback" aria-label="Feedback"></section>' : ""}`;
   if (answered) renderFeedback(root.querySelector("#feedback"), {
-    a, requirement: summaryRows(a).flatMap((g) => g.rows), total: s.fits.length,
+    a, requirement: summaryRows(a).flatMap((g) => g.rows), total: s.fits.length, form: feedbackForm,
     robots: s.fits.slice(0, FIRST).map((x) => `${brandOf(x.bot).name} ${x.bot.model}`),
   });
 

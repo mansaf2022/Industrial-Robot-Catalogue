@@ -3,6 +3,7 @@
   "name": "Industrial Robot Catalogue",
   "url": "",
   "issues_url": "",
-  "_comment": "Fill url and issues_url when the site is published. While url is empty the build leaves out canonical links and sitemap.xml."
+  "feedback_form": "",
+  "_comment": "Fill url and issues_url when the site is published. While url is empty the build leaves out canonical links and sitemap.xml. feedback_form: a Google Forms pre-filled link with TEST typed in the answer that should receive the requirement and shortlist. While it is empty the feedback section offers a message to copy."
  }
 }

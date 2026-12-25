@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { derive, evaluate, shortlist, ipLevel } from "../public/js/select/engine.js";
 import { STEPS, QUESTIONS, INDUSTRIES, TASKS, readAnswers, writeAnswers, mattersFor } from "../public/js/select/questions.js";
-import { feedbackText } from "../public/js/ui/feedback.js";
+import { feedbackText, formUrl } from "../public/js/ui/feedback.js";
 import { loadData } from "../scripts/validate.mjs";
 
 const { robots } = loadData();
@@ -150,6 +150,17 @@ test("feedback holds what was typed, and the answer code brings the same require
   assert.ok(text.includes("Boxes") && text.includes("- X One") && !text.includes("missing or wrong"));
   assert.deepEqual(readAnswers(new URLSearchParams(text.split("Answer code: ")[1])), a);
   assert.ok(!feedbackText({ job: "Boxes" }, { ...data, include: false }).includes("Heaviest part"));
+});
+
+test("the feedback form link carries the requirement in place of TEST", () => {
+  const data = { a: { part: 2 }, requirement: [["Heaviest part", "2 kg & more"]], robots: ["X One"], total: 3 };
+  const base = "https://docs.google.com/forms/d/e/abc/viewform?usp=pp_url";
+  const u = new URL(formUrl(`${base}&entry.11=Yes&entry.22=TEST`, data));
+  assert.ok(u.searchParams.get("entry.22").includes("- Heaviest part: 2 kg & more\n") && u.searchParams.get("entry.22").includes("X One"));
+  assert.equal(u.searchParams.get("entry.11"), "Yes");
+  const long = formUrl(`${base}&entry.22=TEST`, { ...data, requirement: [["Q", "x".repeat(9000)]] });
+  assert.ok(long.length < 6000 && new URL(long).searchParams.get("entry.22").includes("Answer code: part=2"));
+  for (const bad of ["", undefined, base, "https://evil.example/forms/?entry.2=TEST", "javascript:alert(1)", "http://docs.google.com/forms/?entry.2=TEST"]) assert.equal(formUrl(bad, data), null);
 });
 
 test("the start page opens on the questionnaire", () => {

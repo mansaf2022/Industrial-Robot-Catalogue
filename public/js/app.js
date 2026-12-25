@@ -32,7 +32,8 @@ main().catch((err) => {
 
 async function main() {
   const get = (p) => fetch(p, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`); return r.json(); });
-  const [bots, brs, meta] = await Promise.all(["robots", "brands", "meta"].map((n) => get(`data/${n}.json`)));
+  const [bots, brs, meta, settings] = await Promise.all(["robots", "brands", "meta", "settings"].map((n) => get(`data/${n}.json`)));
+  feedbackForm = settings.site?.feedback_form || "";
   robots = bots; brands = brs;
   brandMap = new Map(brs.map((b) => [b.id, b]));
   botMap = new Map(bots.map((c) => [c.id, c]));
@@ -129,12 +130,13 @@ function afterPrint() { openedForPrint.forEach((d) => (d.open = false)); openedF
 const setHash = (h) => { if (location.hash !== h) history.replaceState(null, "", h); };
 
 // ---------- questionnaire ----------
+let feedbackForm = "";
 let selectShown = null; // the step on screen, to move focus only when it changes
 function showSelect(step, params) {
   const now = step === "result" ? "result" : step || "1";
   showView("select");
   document.title = `${now === "result" ? "Your robot shortlist" : "Find a robot for your job"} · ${SITE}`;
-  renderSelect($("#view-select"), { step: now, params, robots, brandOf, setHash, onCompare: (ids) => { replacePinned(ids); location.hash = `#/compare?ids=${ids.map(encodeURIComponent).join(",")}`; } });
+  renderSelect($("#view-select"), { step: now, params, robots, brandOf, setHash, feedbackForm, onCompare: (ids) => { replacePinned(ids); location.hash = `#/compare?ids=${ids.map(encodeURIComponent).join(",")}`; } });
   if (now === "result") lastList = location.hash;
   const strip = $("#view-select .steps"), current = strip.querySelector("[aria-current]"); // on a phone the steps scroll sideways
   strip.scrollLeft = current.getBoundingClientRect().left - strip.getBoundingClientRect().left - 12;
