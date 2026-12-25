@@ -65,12 +65,13 @@ ${THEME_BOOT}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brandmark" href="${up}index.html#/finder">
+  <a class="brandmark" href="${up}index.html#/select">
     <div class="site-title">${logoMarkup()}</div>
-    <p class="tagline">Compare industrial robots and cobots across brands. Every robot links to its source.</p>
+    <p class="tagline">Answer questions about your job and get a robot shortlist with reasons.</p>
   </a>
   <nav class="nav" aria-label="Main">
-    <a href="${up}index.html#/finder">Finder</a>
+    <a href="${up}index.html#/select">Find a robot</a>
+    <a href="${up}index.html#/finder">All robots</a>
     <a href="${up}index.html#/compare">Compare</a>
     <a href="${up}about.html" data-view="about">About</a>
   </nav>
@@ -114,7 +115,7 @@ function robotPage(c, b, ctx) {
   let host = c.source_url; try { host = new URL(c.source_url).hostname; } catch {}
   const body = `
 <main id="main" class="page static-bot" tabindex="-1">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#/finder">Finder</a> › <a href="../index.html#/finder?cat=${c.category}">${esc(typeLabel(c))}</a> › <a href="../index.html#/finder?cat=${c.category}&amp;b=${b.id}">${esc(b.name)}</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#/finder">All robots</a> › <a href="../index.html#/finder?cat=${c.category}">${esc(typeLabel(c))}</a> › <a href="../index.html#/finder?cat=${c.category}&amp;b=${b.id}">${esc(b.name)}</a></nav>
   <header class="bot-head" style="${brandStyle(b)}">
     <div>
       <span class="brand-pill">${esc(b.name)}</span>
@@ -122,7 +123,7 @@ function robotPage(c, b, ctx) {
       <p class="muted">${esc(c.family)} · ${esc(typeLabel(c))}</p>
     </div>
     <div class="head-actions">
-      <a class="btn primary" href="../index.html#/robot/${encodeURIComponent(c.id)}">Open in the Finder →</a>
+      <a class="btn primary" href="../index.html#/robot/${encodeURIComponent(c.id)}">Open to compare →</a>
       <a class="btn" href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
     </div>
   </header>
@@ -162,7 +163,7 @@ function listPage(ctx) {
       </ul>`).join("")}</section>`;
   }).join("");
   const body = `<main id="main" class="page about" tabindex="-1">
-  <div class="page-head"><h1>All robots</h1><p class="muted">${meta.count} robots from ${meta.brands} brands. Use the <a href="index.html#/finder">Finder</a> to filter and sort. Cobots are listed under their mechanical type.</p></div>
+  <div class="page-head"><h1>All robots</h1><p class="muted">${meta.count} robots from ${meta.brands} brands. <a href="index.html#/select">Answer a few questions</a> to get a shortlist, or <a href="index.html#/finder">filter and sort the list</a>. Cobots are listed under their mechanical type.</p></div>
   ${sections}
 </main>
 ${footer(meta, "")}`;
@@ -210,7 +211,7 @@ export function writePages({ root, robots, brands, meta, settings }) {
     body: `<main id="main" class="page about" tabindex="-1"><section class="card">
   <h1>Page not found</h1>
   <p>That address doesn't match a page. The robot may have been renamed or removed.</p>
-  <p><a class="btn primary" href="index.html#/finder">Open the Finder</a> <a class="btn" href="robots.html">All robots</a></p>
+  <p><a class="btn primary" href="index.html#/select">Find a robot</a> <a class="btn" href="robots.html">All robots</a></p>
 </section></main>
 ${footer(meta, "")}`,
   });

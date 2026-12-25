@@ -1,4 +1,6 @@
-// App shell: loads the generated data and routes between three views (all state is in the URL hash):
+// App shell: loads the generated data and routes between four views (all state is in the URL hash):
+//   #/select/2?ind=food&part=4…                                              questionnaire step (start page)
+//   #/select/result?…                                                        shortlist with reasons
 //   #/finder?cat=cobot&b=fanuc,epson&q=crx&pay=10&reach=1300&s=payload.desc   browse and filter
 //   #/robot/<id>                                                             one robot
 //   #/compare?ids=a,b                                                        side by side
@@ -7,13 +9,14 @@ import { initTheme } from "./ui/theme.js";
 import { renderFilters, applyFilters, emptyFilters, activeCount } from "./ui/filters.js";
 import { renderTable, sortRows, COLSETS } from "./ui/table.js";
 import { renderRobot } from "./ui/detail.js";
+import { renderSelect } from "./ui/select.js";
 import { getPinned, togglePin, replacePinned, clearPinned, syncPins, renderTray, renderCompare, MAX } from "./ui/compare.js";
 
 const $ = (s) => document.querySelector(s);
 const state = { cat: "all", sort: null, f: emptyFilters(), open: new Set() };
 let robots = [], brands = [], brandMap = new Map(), botMap = new Map();
 let lastList = "#/finder";
-let currentView = "finder";
+let currentView = "select";
 const brandOf = (c) => brandMap.get(c.brand) || { name: c.brand, colour_hex: "#888888" };
 const SITE = "Industrial Robot Catalogue";
 
@@ -29,7 +32,8 @@ main().catch((err) => {
 
 async function main() {
   const get = (p) => fetch(p, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`); return r.json(); });
-  const [bots, brs, meta] = await Promise.all(["robots", "brands", "meta"].map((n) => get(`data/${n}.json`)));
+  const [bots, brs, meta, settings] = await Promise.all(["robots", "brands", "meta", "settings"].map((n) => get(`data/${n}.json`)));
+  feedbackForm = settings.site?.feedback_form || "";
   robots = bots; brands = brs;
   brandMap = new Map(brs.map((b) => [b.id, b]));
   botMap = new Map(bots.map((c) => [c.id, c]));
@@ -43,7 +47,7 @@ async function main() {
     if (currentView === "compare") showCompare(new URLSearchParams());
     else drawTray();
   });
-  addEventListener("storage", (e) => { if (e.key === "compare") dispatchEvent(new CustomEvent("compare-change")); });
+  addEventListener("storage", (e) => { if (e.key === "robot-compare") dispatchEvent(new CustomEvent("compare-change")); });
   addEventListener("beforeprint", beforePrint);
   addEventListener("afterprint", afterPrint);
   $("#filters-toggle").addEventListener("click", () => toggleDrawer());
@@ -59,20 +63,21 @@ function parseHash() {
   const raw = location.hash.replace(/^#\/?/, "");
   const [path, query = ""] = raw.split("?");
   const parts = path.split("/").filter(Boolean);
-  return { view: parts[0] || "finder", arg: parts[1] ? decodeURIComponent(parts[1]) : null, params: new URLSearchParams(query) };
+  return { view: parts[0] || "select", arg: parts[1] ? decodeURIComponent(parts[1]) : null, params: new URLSearchParams(query) };
 }
 function route() {
   const { view, arg, params } = parseHash();
   toggleDrawer(false);
   if (view === "compare") showCompare(params, true);
   else if (view === "robot" && botMap.has(arg)) showRobot(botMap.get(arg));
+  else if (view === "select") showSelect(arg, params);
   else { if (view === "robot") history.replaceState(null, "", "#/finder"); showFinder(params); }
   drawTray();
   syncPins();
 }
 function showView(name) {
   currentView = name;
-  for (const v of ["finder", "robot", "compare"]) $(`#view-${v}`).hidden = v !== name;
+  for (const v of ["select", "finder", "robot", "compare"]) $(`#view-${v}`).hidden = v !== name;
   document.querySelectorAll(".nav a").forEach((a) => a.setAttribute("aria-current", a.dataset.view === name ? "page" : "false"));
 }
 const drawTray = () => renderTray($("#tray"), { botMap, brandOf, hidden: currentView === "compare" });
@@ -123,6 +128,21 @@ function beforePrint() {
 }
 function afterPrint() { openedForPrint.forEach((d) => (d.open = false)); openedForPrint = []; }
 const setHash = (h) => { if (location.hash !== h) history.replaceState(null, "", h); };
+
+// ---------- questionnaire ----------
+let feedbackForm = "";
+let selectShown = null; // the step on screen, to move focus only when it changes
+function showSelect(step, params) {
+  const now = step === "result" ? "result" : step || "1";
+  showView("select");
+  document.title = `${now === "result" ? "Your robot shortlist" : "Find a robot for your job"} · ${SITE}`;
+  renderSelect($("#view-select"), { step: now, params, robots, brandOf, setHash, feedbackForm, onCompare: (ids) => { replacePinned(ids); location.hash = `#/compare?ids=${ids.map(encodeURIComponent).join(",")}`; } });
+  if (now === "result") lastList = location.hash;
+  const strip = $("#view-select .steps"), current = strip.querySelector("[aria-current]"); // on a phone the steps scroll sideways
+  strip.scrollLeft = current.getBoundingClientRect().left - strip.getBoundingClientRect().left - 12;
+  if (selectShown && selectShown !== now) { $("#select-title").focus({ preventScroll: true }); scrollTo(0, 0); }
+  selectShown = now;
+}
 
 // ---------- robot page ----------
 function showRobot(bot) {

@@ -88,7 +88,8 @@ const BEST = {
   "Robot mass": { val: (c) => c.mass_kg, better: "low" },
 };
 const LABELS = ["Type", "Family", "Status", "Sold for", "Axes", "Payload", "Reach", "Vertical stroke", "Repeatability", "Wrist load moment", "Wrist load inertia",
-  "Robot mass", "Mounting", "Protection (body)", "Protection (wrist)", "Cleanroom", "Joint speeds", "Max tool speed", "Collaborative speed", "Cycle time", "Safety", "Controller"];
+  "Robot mass", "Mounting", "Protection (body)", "Protection (wrist)", "Cleanroom", "Joint speeds", "Max tool speed", "Collaborative speed", "Cycle time",
+  "Uses the maker states", "Industries the maker states", "Special versions", "Ambient temperature", "Networks", "Options", "Safety functions", "Safety standards", "Safety", "Controller"];
 const specOf = (c, label) => specRows(c).find(([k]) => k === label)?.[1] ?? null;
 const ROWS = [
   ...LABELS.map((label) => ({ label, get: (c) => specOf(c, label), ...BEST[label] })),
@@ -100,7 +101,7 @@ const ROWS = [
 export function renderCompare(root, { bots, brandOf, onRemove }) {
   if (bots.length === 0) {
     root.innerHTML = `<div class="page-head"><h2>Compare</h2></div>
-      <p class="empty">Nothing to compare yet. Use <strong>+ Compare</strong> in the Finder or on a robot page to pin up to ${MAX} robots.</p>`;
+      <p class="empty">Nothing to compare yet. Use <strong>+ Compare</strong> in your shortlist, in the list of all robots, or on a robot page to pin up to ${MAX} robots.</p>`;
     return;
   }
   const head = `<tr><th scope="col"><span class="sr-only">Spec</span></th>${bots.map((c) => {
