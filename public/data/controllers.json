@@ -1753,5 +1753,564 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Built into the robot base. The accepted voltage range differs slightly by model. Networks are listed on each robot."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi7-N00",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "680 x 520 x 610"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "80 kg. The network list may be cut off on the page. Up to 14 axes as an option. HDC cobots use the Hi7-N00-70."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi7-N30",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "680 x 520 x 610"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "80 kg. The network list may be cut off on the page. Up to 14 axes as an option."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi7-N80",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "680 x 520 x 610"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "90 kg. The network list may be cut off on the page. Up to 14 axes as an option."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N00 HK",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz; 380-480 V as an option",
+  "cabinets": [
+   "650 x 600 x 890"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "185 kg."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N30 HK",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz; 380-480 V as an option",
+  "cabinets": [
+   "650 x 600 x 890"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "165 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N80 HK",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz; 380-480 V as an option",
+  "cabinets": [
+   "650 x 600 x 890"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "195 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N00",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz; 380-480 V as an option",
+  "cabinets": [
+   "650 x 560 x 580"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "120 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N30",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz; 380-480 V as an option",
+  "cabinets": [
+   "650 x 560 x 580"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "120 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N80",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz; 380-480 V as an option",
+  "cabinets": [
+   "650 x 560 x 580"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "125 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N10",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "600 x 550 x 335"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "60 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-N20",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "600 x 550 x 300"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "55 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi6-T15",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "profibus",
+   "devicenet",
+   "cc-link",
+   "cc-link-ie"
+  ],
+  "supply": "AC 220 V ±10%, single phase, 50/60 Hz",
+  "cabinets": [
+   "420 x 285 x 130"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "12 kg. It also lists a POWERLINK slave."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi5a-S10",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "devicenet",
+   "profibus",
+   "cc-link"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "375 x 650 x 600"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "65 kg. The page also lists serial MODBUS."
+ },
+ {
+  "brand": "hd-hyundai",
+  "name": "Hi5a-S20",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "devicenet",
+   "profibus",
+   "cc-link"
+  ],
+  "supply": "AC 220 V ±10%, three-phase, 50/60 Hz",
+  "cabinets": [
+   "300 x 550 x 600"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://hd-hyundairobotics.com/en/biz/product/60010003",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "45 kg. The page also lists serial MODBUS."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC S6",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 220 V ±10%, single phase",
+  "cabinets": [
+   "340 x 320 x 133"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "9 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC C6",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 220 V ±10%, single phase",
+  "cabinets": [
+   "430 x 400 x 255"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "30 kg. EtherCAT and the EtherNet/IP master are options. I/O cannot be expanded."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC M6",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 380 V ±10%, three-phase",
+  "cabinets": [
+   "710 x 550 x 776.5"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "98 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out. With SR12 and SR25 robots the rear compartment is IP22."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC L6",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 380 V ±10%, three-phase",
+  "cabinets": [
+   "790 x 590 x 1056.5"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "145 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC ME6",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 380 V ±10%, three-phase",
+  "cabinets": [
+   "710 x 550 x 1200"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "145 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC E5",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 380 V ±10%, three-phase",
+  "cabinets": [
+   "713 x 552 x 737"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "80 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out. The rear compartment is IP22."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC G5",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 380 V ±10%, three-phase",
+  "cabinets": [
+   "711 x 555 x 1060"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "180 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out. The rear compartment is IP22."
+ },
+ {
+  "brand": "siasun",
+  "name": "SRC L5",
+  "networks": [
+   "profinet",
+   "modbus-tcp",
+   "ethernet-ip",
+   "ethercat",
+   "devicenet",
+   "cc-link"
+  ],
+  "options": [
+   "vision"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 380 V ±10%, three-phase",
+  "cabinets": [
+   "790 x 592 x 1060"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP54",
+  "source_url": "https://en.siasun.com/wp-content/uploads/2026/01/%E3%80%8ASiasun-Industrial-Robot-Product-Comprehensive-Catalog%E3%80%8B.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "170 kg. EtherCAT and CC-Link and the EtherNet/IP master are options. I/O can grow to 64 in and 64 out. The rear compartment is IP20."
  }
 ]
