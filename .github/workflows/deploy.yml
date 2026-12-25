@@ -25,7 +25,8 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/build.mjs
-      - run: node --test tests/data.test.mjs tests/select.test.mjs
+      - run: node --test tests/data.test.mjs tests/select.test.mjs tests/stamp.test.mjs
+      - run: node scripts/stamp.mjs public # so browsers don't mix old and new files after an update
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
