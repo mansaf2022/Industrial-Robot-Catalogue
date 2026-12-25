@@ -114,7 +114,7 @@
   "source_url": "https://universal-robots.com/articles/ur/interface-communication/standard-robot-command-interface-srci-how-to-guide",
   "checked": "2026-12-25",
   "verify": false,
-  "notes": "PolyScope X is not supported. The guide names the e-Series only, so ask about the UR Series and g-Series."
+  "notes": "PolyScope X is not supported."
  },
  {
   "id": "kuka-mxa-siemens",
@@ -218,14 +218,14 @@
    "profinet",
    "ethernet-ip"
   ],
-  "requirements": "KSS 8.7, CODESYS 3.5.10.0, the mxAutomation option and the matching KUKA network option",
+  "requirements": "KSS 8.7, mxAutomation 3.3, CODESYS 3.5.18.20 and the matching KUKA network option",
   "source_url": "https://store.codesys.com/en/mxautomation.html",
   "more_sources": [
-   "https://www.kuka.com/plc-mxautomation"
+   "https://us.store.codesys.com/media/n98_media_assets/files/m/x/mxautomation_library_for_kuka_en_v3.3_2.pdf"
   ],
   "checked": "2026-12-25",
-  "verify": true,
-  "notes": "To verify: the page says version 3.3 suits the KR C5 with KSS 8.7, but its requirements table names the KR C4."
+  "verify": false,
+  "notes": "The data sheet names the KR C5 with KSS 8.7. The library includes EtherCAT and UDP; EtherNet/IP and PROFINET are on request."
  },
  {
   "id": "kuka-iiqka-srci",
@@ -707,5 +707,414 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "To verify: B&R names articulated, SCARA, delta and palletiser robots from ABB, but no models and no B&R controller. The launch was in 2019, so ask which current arms it covers."
+ },
+ {
+  "id": "schneider-pacdrive-p",
+  "brand": "schneider",
+  "method": "PacDrive 3 with an LMC motion controller",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "families": [
+   "Lexium P",
+   "Lexium T"
+  ],
+  "outside_controllers": [
+   "schneider-lmc402"
+  ],
+  "requirements": "Lexium 62 drives and Sercos cables",
+  "source_url": "https://product-help.schneider-electric.com/Machine+Expert/V2.1/en/LXMPHG/LXMPHG/D-SE-0069243.html",
+  "more_sources": [
+   "https://product-help.schneider-electric.com/Machine+Expert/V2.1/en/LXMTHG/LXMTHG/D-SE-0069192.html"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "These robots have no controller of their own. The manuals name LMC101, 106, 201, 212, 216, 400, 402, 600 and 802, so choose one with enough axes. Robot and controller come from the same maker."
+ },
+ {
+  "id": "ur-srci-siemens-ur20-ur30",
+  "brand": "universal-robots",
+  "method": "SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "robots": [
+   "universal-robots-ur20-1750",
+   "universal-robots-ur30-1300"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "requirements": "PolyScope 5.15.0 or later, a paid UR licence, S7-1500 firmware 2.8 or later, TIA Portal 16 or later and the SIMATIC Robot Library",
+  "source_url": "https://docs.universal-robots.com/tutorials/communication-protocol-tutorials/srci-tutorials.html",
+  "more_sources": [
+   "https://universal-robots.com/developer/communication-protocol/srci"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "PolyScope X is not supported. The tutorial names the e-Series, UR20 and UR30. Ask about the UR8 Long, UR15, UR18 and g-Series."
+ },
+ {
+  "id": "kuka-mxa-micro",
+  "brand": "kuka",
+  "method": "mxAutomation",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "KR C5 micro-2"
+  ],
+  "families": [
+   "KR 4 AGILUS",
+   "KR AGILUS",
+   "KR AGILUS ultra",
+   "KR SCARA"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn",
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580"
+  ],
+  "networks": [
+   "profinet",
+   "ethernet-ip"
+  ],
+  "requirements": "The mxAutomation option on the robot",
+  "source_url": "https://www.kuka.com/en-de/products/robot-systems/software/hub-technologies/kuka,-d-,plc-mxautomation",
+  "more_sources": [
+   "https://infosys.beckhoff.com/content/1033/tf5120/13091309323.html"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: KUKA says mxAutomation works with all its robots except the KR DELTA, but does not name the KR C5 micro-2. Beckhoff's list of supported controllers leaves the micro types out."
+ },
+ {
+  "id": "nachi-software-plc",
+  "brand": "nachi",
+  "method": "Software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "CFDs",
+   "CFDq",
+   "FD18",
+   "FD20"
+  ],
+  "source_url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7001E-28.pdf",
+  "more_sources": [
+   "https://www.nachirobotics.com/wp-content/uploads/2024/12/Total-Robot.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "In the basic specifications of these controllers, programmed with ISaGRAF 6. The catalogue doesn't say in words that it is standard."
+ },
+ {
+  "id": "nachi-software-plc-fd",
+  "brand": "nachi",
+  "method": "Software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "FD series"
+  ],
+  "requirements": "On the first FD controller it is an option; the FD18 and FD20 list it in their basic specifications",
+  "source_url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7405E.pdf",
+  "more_sources": [
+   "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7001E-28.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IEC 61131-3. Ask which FD controller comes with your robot."
+ },
+ {
+  "id": "nachi-software-plc-more",
+  "brand": "nachi",
+  "method": "Software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "robots": [
+   "nachi-lp130f",
+   "nachi-lp180",
+   "nachi-lp210",
+   "nachi-mr20l",
+   "nachi-mr35",
+   "nachi-mr50",
+   "nachi-mz10",
+   "nachi-mz10f",
+   "nachi-mz10sf",
+   "nachi-mz12h",
+   "nachi-mz12w"
+  ],
+  "source_url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7001E-28.pdf",
+  "more_sources": [
+   "https://www.nachirobotics.com/wp-content/uploads/2024/12/Total-Robot.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The catalogue lists these robots with the CFDs, CFDq, FD18 or FD20 controller, and those controllers with a software PLC in their basic specifications."
+ },
+ {
+  "id": "shibaura-tcmini-tsl3000",
+  "brand": "shibaura",
+  "method": "Built-in PLC (TCmini)",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "TSL3000",
+   "TS5000"
+  ],
+  "source_url": "https://www.shibaura-machine.co.jp/en/product/robot/lineup/th/tsl3000.html",
+  "more_sources": [
+   "https://www.shibaura-machine.co.jp/en/product/robot/lineup/th/ts5000.html",
+   "http://www.escogroup.site/esco_download_file/German/2.%20Automatisierung%20&%20Steuerungs/2.%20Robotik/1.%20SCARA%20THL/3.%20Funktionshandb%C3%BCcher/STE85368_PLC%20function%20manual.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "A simple PLC that is included in the controller."
+ },
+ {
+  "id": "shibaura-plc-ts3100",
+  "brand": "shibaura",
+  "method": "Built-in PLC function",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "TS3100"
+  ],
+  "source_url": "https://pdf.directindustry.com/pdf/tm-robotics/robot-controller-ts3100/20959-665489.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "From the brochure of the distributor TM Robotics."
+ },
+ {
+  "id": "otc-software-plc",
+  "brand": "otc-daihen",
+  "method": "Built-in software PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "requirements": "An FD21 or FD19 controller",
+  "source_url": "https://www.daihen-usa.com/product/fd21-robot-controller/",
+  "more_sources": [
+   "https://www.thefabricator.com/thefabricator/article/automationrobotics/a-welding-robot-controller-for-the-digital-age",
+   "https://www.sitco.com.my/downloads/otc-daihen/fd19-robot-controller.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "ISaGRAF programming software is included. To verify: a trade article says the FD21 is sold with all OTC DAIHEN welding robots, but OTC DAIHEN does not list the robots on the pages read."
+ },
+ {
+  "id": "hd-hyundai-embedded-plc",
+  "brand": "hd-hyundai",
+  "method": "Embedded PLC (HRLadder)",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "controllers": [
+   "Hi5a-S00",
+   "Hi7-NX2"
+  ],
+  "source_url": "https://manual2-hd.web.app/docs/en/hi5a/",
+  "more_sources": [
+   "https://www.hd-hyundairobotics.com/en/biz/product/support/280"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: there is an Embedded PLC manual for the Hi5a, and the HRLadder software is for the Hi7. The pages read do not name these exact controller types or say if it is an option."
+ },
+ {
+  "id": "denso-command-slave-rc9",
+  "brand": "denso",
+  "method": "Command Slave",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RC9",
+   "CRC9"
+  ],
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn",
+   "rockwell-compactlogix-5380",
+   "rockwell-controllogix-5580",
+   "beckhoff-cx5340",
+   "beckhoff-cx2043",
+   "codesys-control"
+  ],
+  "networks": [
+   "ethercat",
+   "profinet"
+  ],
+  "source_url": "https://www.computer-automation.de/robotik/denso-robotics-europe-nahtlose-robotersteuerung-mit-plcopen-programmierung.htm",
+  "more_sources": [
+   "https://support.densorobotics.com/en/support/solutions/articles/60000696705-command-slave-2-0-overview"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: a German trade article from August 2025 names the RC9 and CRC9 with Siemens, Beckhoff, Rockwell and CODESYS PLCs. DENSO's own support page names only the RC8 and RC8A. No PLC models are named."
+ },
+ {
+  "id": "yamaha-remote-commands",
+  "brand": "yamaha",
+  "method": "Remote commands",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "controllers": [
+   "RCX340"
+  ],
+  "networks": [
+   "cc-link",
+   "devicenet"
+  ],
+  "requirements": "The network board for the robot controller",
+  "source_url": "https://global.yamaha-motor.com/business/robot/lineup/controller/pdf/index/controller-feature.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: Yamaha says the CC-Link and DeviceNet word functions send commands and data to the robot, and lists remote commands for the RCX340. The move commands and the other networks were not read in an RCX340 manual."
+ },
+ {
+  "id": "fairino-remote-mode",
+  "brand": "fairino",
+  "method": "Remote mode",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "outside_controllers": [
+   "siemens-s7-1515-2pn"
+  ],
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat",
+   "cc-link-ie"
+  ],
+  "requirements": "A network board in the robot controller",
+  "source_url": "https://manual.fairino.support/latest/CobotsManual/remote_mode.html",
+  "more_sources": [
+   "https://www.profibus.com/technologies/robotics-srci-standard-robot-command-interface/vendor-map"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "FAIRINO tested it with the S7-1500 CPU 1515-2 PN (PROFINET), the Mitsubishi FX5S (CC-Link IE Field Basic) and the Omron NX102 (EtherNet/IP and EtherCAT). To verify: the command list has linear, joint and jog moves, but the manual does not name the robots. FAIRINO also has SRCI in limited release."
+ },
+ {
+  "id": "dobot-srci",
+  "brand": "dobot",
+  "method": "SRCI",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "siemens-s7-1515-2pn",
+   "siemens-s7-1515t-2pn"
+  ],
+  "networks": [
+   "profinet"
+  ],
+  "requirements": "TIA Portal",
+  "source_url": "https://www.dobot-robots.com/insights/news/dobot-integrates-siemens-srci-for-faster-plc-controlled-cobot-deployment.html",
+  "more_sources": [
+   "https://www.profibus.com/technologies/robotics-srci-standard-robot-command-interface/vendor-map"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: Dobot calls it a limited release and names no robots, controllers or PLC models."
+ },
+ {
+  "id": "autonox-keba",
+  "brand": "autonox",
+  "method": "KeMotion",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "outside_controllers": [
+   "keba-kedrive-d3"
+  ],
+  "requirements": "Motors and drives that match the arm",
+  "source_url": "https://www.keba.com/en/industrial-automation/lp/kemotion-controls-autonox-robot",
+  "more_sources": [
+   "https://www.keba.com/en/news/industrial-automation/success-story-autonox"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "KEBA says all autonox robot mechanics work with its controls. It names one arm, the articc.m6-1665-30kg, and no controller model for each arm."
+ },
+ {
+  "id": "autonox-ctrlx",
+  "brand": "autonox",
+  "method": "ctrlX AUTOMATION",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "bosch-ctrlx-core-x3"
+  ],
+  "source_url": "https://apps.boschrexroth.com/microsites/ctrlx-automation/en/ctrlx-world/partner/autonox-en/",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: Bosch Rexroth lists autonox as a partner with more than 300 mechanics possible, but names no arms and no controller model."
+ },
+ {
+  "id": "kassow-ctrlx",
+  "brand": "kassow",
+  "method": "Kassow app for ctrlX OS",
+  "route": "commands",
+  "maker_controller_stays": true,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "bosch-ctrlx-core-x3"
+  ],
+  "source_url": "https://www.boschrexroth.com/en/us/company/press/kassow-robots-develops-app-based-real-time-interface-for-ctrlx-os-8128.html",
+  "more_sources": [
+   "https://control.com/news/kassow-robots-launches-app-based-interface-for-bosch-rexroths-ctrlx-os/"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: it can send motion commands and jog the robot from a ctrlX OS device. The pages do not say which Kassow robots it covers, or whether Kassow's own controller is still needed."
+ },
+ {
+  "id": "comau-openrobotics",
+  "brand": "comau",
+  "method": "openROBOTICS (B&R)",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "br-x20cp3686x"
+  ],
+  "requirements": "B&R drives; Comau supplies the arm and its cables",
+  "source_url": "https://www.comau.com/en/?p=100",
+  "more_sources": [
+   "https://www.comau.com/wp-content/uploads/2021/06/INTEGRATED-Open-Robotics-Double-Page.pdf"
+  ],
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: Comau names no arms and no B&R controller model."
+ },
+ {
+  "id": "comau-kemotion",
+  "brand": "comau",
+  "method": "KeMotion (KEBA)",
+  "route": "drives",
+  "maker_controller_stays": false,
+  "robots_not_stated": true,
+  "outside_controllers": [
+   "keba-kedrive-d3"
+  ],
+  "requirements": "A cabinet with KeMotion parts; Comau supplies the arm and its cables",
+  "source_url": "https://www.comau.com/en/?p=100",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: Comau names no arms and no KEBA controller model."
+ },
+ {
+  "id": "estun-soft-plc",
+  "brand": "estun",
+  "method": "Soft PLC",
+  "route": "built-in",
+  "maker_controller_stays": true,
+  "robots_not_stated": true,
+  "source_url": "https://www.worldrobotconference.com/profile/robot/download/2025/07/15/%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892025%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BB%BC%E5%90%88%E6%A0%B7%E5%86%8C-%E5%AE%9A_20250715101109A146.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "To verify: ESTUN's 2025 catalogue (in Chinese) lists a soft PLC among its software functions, without saying which controllers or robots have it."
  }
 ]

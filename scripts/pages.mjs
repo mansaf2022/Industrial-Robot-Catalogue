@@ -180,7 +180,7 @@ const KINDS = { plc: "PLC", cnc: "CNC", "pc-based": "PC-based controller", softw
 function controllersPage(ctx) {
   const { meta, base, image, robots, brandMap, controllers, outside, links } = ctx;
   const title = `Robot controllers and PLCs: ports, networks and compatible robots | ${SITE}`;
-  const desc = clip(`PLCs and controllers from Siemens, Rockwell Automation, Beckhoff, CODESYS, Mitsubishi and B&R, with ports and networks, and the industrial robots they can work with. Every link has a source.`, 158);
+  const desc = clip(`PLCs and controllers from Siemens, Rockwell Automation, Beckhoff, Mitsubishi and others, with ports and networks, and the industrial robots they can work with. Every link has a source.`, 158);
   const byName = (a, b) => a.name.localeCompare(b.name);
   const kv = (rows) => `<dl class="kv">${rows.filter(([, v]) => v).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   const temp = (c) => (c.temp_min_c != null && c.temp_max_c != null ? `${c.temp_min_c} to ${c.temp_max_c} °C` : "");
@@ -200,7 +200,7 @@ function controllersPage(ctx) {
   }).join("");
   const linkBrands = [...new Set(links.map((l) => l.brand))].map((id) => brandMap.get(id)).sort(byName);
   const linkCards = linkBrands.map((b) => `<div id="links-${b.id}"><h3 class="brand-h" style="${brandStyle(b)}"><i></i>${esc(b.name)}</h3>
-    ${links.filter((l) => l.brand === b.id).map((l) => `<details class="ctl-link"><summary><strong>${esc(l.method)}</strong>${verifyTag(l)} <span class="muted small">${esc([...new Set((l.outside_controllers || []).map((id) => outside.find((o) => o.id === id).maker))].join(", ") || "Built in")} · ${esc(scope(l))}</span></summary>
+    ${links.filter((l) => l.brand === b.id).map((l) => `<details class="ctl-link"><summary><strong>${esc(l.method)}</strong>${verifyTag(l)} <span class="muted small">${esc([...new Set((l.outside_controllers || []).map((id) => outside.find((o) => o.id === id).maker))].join(", ") || (l.route === "built-in" ? "Built in" : "Any PLC on the network"))} · ${esc(scope(l))}</span></summary>
       ${kv([["How", ROUTES[l.route].title], ...linkFacts(l, outside, l.controllers)])}
       <p class="ctl-brands">${l.robots_not_stated ? "The source doesn't say which robots this covers. Ask the maker." : `Robots: ${robots.filter((r) => linkScope(l, r) === "in").map((r) => `<a href="robot/${r.id}.html">${esc(r.model)}</a>`).join(", ")}`}</p>
       ${l.excluded_note ? `<p class="note">${esc(l.excluded_note)}</p>` : ""}

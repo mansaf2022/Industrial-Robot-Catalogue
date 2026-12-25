@@ -50,6 +50,7 @@ One row per controller in `data/controllers.csv`. `name` must match the robots' 
 - `data/control-links.csv`: one row per published way to use them with a brand's robots. The scope is every robot of the brand that meets all of `controllers`, `families` and `robots` that are filled in.
 - `route`: `commands` (a PLC sends the moves, the maker's controller carries them out), `drives` (the outside controller plans the moves) or `built-in` (a PLC inside the robot controller). `maker_controller_stays` says whether the robot maker's controller is still needed; a `drives` link can still need it.
 - `excluded_families` is for families the maker rules out, with its words in `excluded_note`. A robot with no link means "none recorded", never "not possible".
+- `outside_controllers`: needed unless the PLC is built in. For a `commands` link whose source names only a network, leave it empty and fill in `networks`.
 - `robots_not_stated`: `true` when the source names the brand but not its robots. The robot pages then show it as a question for the maker, and it doesn't count as a link.
 - Link only what a document states. When it names a PLC brand but no model, say so in `notes`.
 

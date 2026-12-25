@@ -262,5 +262,79 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "The temperature is for horizontal mounting (up to 50 °C when vertical). Its main network is POWERLINK, which this catalogue has no filter for. B&R does not name the PLCs that run mapp Robotics on the page read, so confirm this one. No lifecycle status was found. B&R belongs to ABB."
+ },
+ {
+  "id": "schneider-lmc402",
+  "maker": "Schneider Electric",
+  "name": "PacDrive LMC Pro2, LMC402CBI10000",
+  "kind": "plc",
+  "ports": [
+   "2 x RJ45 Sercos",
+   "Ethernet (10/100/1000 Mbit/s)",
+   "2 x RJ45 real-time Ethernet",
+   "PROFIBUS DP",
+   "CAN (CANopen)",
+   "RS232",
+   "RS422/RS485",
+   "USB",
+   "Master encoder"
+  ],
+  "networks": [
+   "profibus"
+  ],
+  "robot_support": "Drives the Lexium P and Lexium T delta robots through Lexium 62 drives",
+  "supply": "DC 24 V",
+  "temp_min_c": 5,
+  "temp_max_c": 55,
+  "ip": "IP20",
+  "source_url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--qDo_kWTW--/v1/documents/1887/LMC402CBI10000_document.pdf",
+  "more_sources": [
+   "https://product-help.schneider-electric.com/Machine+Expert/V2.1/en/LXMPHG/LXMPHG/D-SE-0069243.html",
+   "https://www.se.com/be/en/product-range/63072"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The model page is a Schneider product sheet on a distributor site. The data sheet does not say which protocols the real-time Ethernet ports use. Its main drive network is Sercos, which this catalogue has no filter for. Schneider lists the LMC range as commercialised, but no status was read for this model. One example from the LMC range (LMC101 to LMC802)."
+ },
+ {
+  "id": "keba-kedrive-d3",
+  "maker": "KEBA",
+  "name": "KeDrive D3 Control",
+  "kind": "pc-based",
+  "networks": [
+   "ethercat"
+  ],
+  "robot_support": "KeMotion robot control; optional safety functions for robots",
+  "source_url": "https://keba.com/en/industrial-automation/products/controls-ipc/kedrive-d3-control-detail",
+  "more_sources": [
+   "https://www.keba.com/en/news/industrial-automation/success-story-autonox"
+  ],
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Control and drive system in one. As the real-time master it has two EtherCAT ports, or one Sercos and one EtherCAT, and it also has a multiprotocol Ethernet slave interface. The page gives no full port list, supply voltage, temperature, protection rating or lifecycle status."
+ },
+ {
+  "id": "bosch-ctrlx-core-x3",
+  "maker": "Bosch Rexroth",
+  "name": "ctrlX CORE X3",
+  "kind": "plc",
+  "ports": [
+   "EtherCAT master (RJ45, 1 Gbit/s)",
+   "Engineering Ethernet (RJ45, 1 Gbit/s)",
+   "TSN Ethernet (RJ45, 1 Gbit/s)",
+   "USB-C 2.0",
+   "Micro SD"
+  ],
+  "networks": [
+   "ethercat"
+  ],
+  "supply": "DC 24 V (19.2-30 V)",
+  "temp_min_c": -25,
+  "temp_max_c": 55,
+  "ip": "IP20",
+  "source_url": "https://apps.boschrexroth.com/microsites/ctrlx-automation/files/ctrlx/Downloadable%20Assets/Product%20Information/ctrlX%20CORE/ctrlX_CORE_Product_information_EN_202606.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The document says nothing about robots. The robot makers name ctrlX OS devices without a model, so this one is an example. No lifecycle status was found."
  }
 ]
