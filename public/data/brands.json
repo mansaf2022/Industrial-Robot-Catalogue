@@ -19,5 +19,19 @@
   "country": "Japan",
   "website": "https://epson.com",
   "colour_hex": "#003399"
+ },
+ {
+  "id": "mitsubishi",
+  "name": "Mitsubishi Electric",
+  "country": "Japan",
+  "website": "https://www.mitsubishielectric.com/fa/",
+  "colour_hex": "#E60012"
+ },
+ {
+  "id": "staubli",
+  "name": "Stäubli",
+  "country": "Switzerland",
+  "website": "https://www.staubli.com",
+  "colour_hex": "#FF6600"
  }
 ]

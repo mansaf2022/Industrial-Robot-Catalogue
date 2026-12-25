@@ -279,5 +279,299 @@
   "checked": "2026-12-25",
   "verify": true,
   "notes": "Networks, I/O, supply and standards are from the 2021 e-Series brochure. Size, mass (12 kg) and IP44 match today's CB5 page, but the page does not repeat the rest. Safety functions are from the UR20 manual (PL d, Cat. 3): joint and tool speed limits, safety planes, safety inputs and outputs."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-D",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l(na)-09091eng/l09091e.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Standalone type. Networks need an option card. Up to 8 extra axes. Safety functions: Cat. 3, PL d, SIL 2. Cabinet size, supply and I/O were not readable in the source."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-CHD",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "cabinets": [
+   "430 x 425 x 99.5"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Modbus TCP is built in; the other networks need an option card. Safety I/O needs the safety option. Up to 8 extra axes. Mass about 12.5 kg."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-R",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l(na)-09091eng/l09091e.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Works with a MELSEC iQ-R PLC. Networks need an option card. Up to 8 extra axes. Safety functions: Cat. 3, PL d, SIL 2. Cabinet size, supply and I/O were not readable in the source."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-Q",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l(na)-09091eng/l09091e.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Works with a MELSEC Q PLC. Networks need an option card. Up to 8 extra axes. Safety functions: Cat. 3, PL d, SIL 2. Cabinet size, supply and I/O were not readable in the source."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-CVD",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 200-230 V, single phase",
+  "cabinets": [
+   "430 x 425 x 99.5"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Modbus TCP is built in; the other networks need an option card. Safety I/O needs the safety option. Up to 8 extra axes. Mass about 12.5 kg."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-12CVD",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ],
+  "io_in": 32,
+  "io_out": 32,
+  "supply": "AC 230 V single phase, or 200-230 V three phase",
+  "cabinets": [
+   "430 x 425 x 99.5"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Modbus TCP is built in; the other networks need an option card. Safety I/O needs the safety option. Up to 8 extra axes. Mass about 12.5 kg."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR860-R",
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-35_50_80FR-R_PARENT00000000004013&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Used with RV-35FR, RV-50FR and RV-80FR. Only the name was found; networks, supply and I/O were not in the page read."
+ },
+ {
+  "brand": "mitsubishi",
+  "name": "CR800-05VD",
+  "networks": [
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ],
+  "safety_standards": [
+   "EN ISO 10218-1:2011",
+   "EN ISO 13849-1:2015",
+   "IEC 61508"
+  ],
+  "supply": "AC 100-120 V or 200-230 V, single phase",
+  "cabinets": [
+   "430 x 425 x 99.5"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "ip": "IP20",
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09104eng/l09104e.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Networks need an option card. Safety functions use a safety extension unit. Mass about 12.5 kg."
+ },
+ {
+  "brand": "staubli",
+  "name": "CS9 SE",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ],
+  "cabinets": [
+   "421 x 353 x 144"
+  ],
+  "ip": "IP20",
+  "source_url": "https://www.staubli.com/global/en/robotics/products/robot-controllers/cs9-robot-controller.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 12 kg. PROFIBUS and CC-Link client are options, but the page does not say on which versions. Safe speed, stop, tool and zone are modular options (SIL 3 / PL e). An industrial chassis gives IP54; it is not on every version."
+ },
+ {
+  "brand": "staubli",
+  "name": "CS9 LP",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ],
+  "cabinets": [
+   "445 x 365 x 270"
+  ],
+  "source_url": "https://www.staubli.com/global/en/robotics/products/robot-controllers/cs9-robot-controller.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 38 kg. PROFIBUS and CC-Link client are options, but the page does not say on which versions. Safe speed, stop, tool and zone are modular options (SIL 3 / PL e). An industrial chassis gives IP54; it is not on every version."
+ },
+ {
+  "brand": "staubli",
+  "name": "CS9 MP",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ],
+  "cabinets": [
+   "445 x 365 x 297"
+  ],
+  "source_url": "https://www.staubli.com/global/en/robotics/products/robot-controllers/cs9-robot-controller.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 44 kg. PROFIBUS and CC-Link client are options, but the page does not say on which versions. Safe speed, stop, tool and zone are modular options (SIL 3 / PL e). An industrial chassis gives IP54; it is not on every version."
+ },
+ {
+  "brand": "staubli",
+  "name": "CS9 HP",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ],
+  "cabinets": [
+   "680 x 600 x 780"
+  ],
+  "source_url": "https://www.staubli.com/global/en/robotics/products/robot-controllers/cs9-robot-controller.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 86 kg. PROFIBUS and CC-Link client are options, but the page does not say on which versions. Safe speed, stop, tool and zone are modular options (SIL 3 / PL e). An industrial chassis gives IP54; it is not on every version."
  }
 ]

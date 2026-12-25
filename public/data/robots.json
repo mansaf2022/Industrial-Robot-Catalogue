@@ -11488,6 +11488,3843 @@
   ]
  },
  {
+  "id": "mitsubishi-rv-5as-d",
+  "brand": "mitsubishi",
+  "family": "ASSISTA",
+  "model": "RV-5AS-D (MELFA ASSISTA)",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 5.5,
+  "reach_mm": 910,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 32,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP54"
+  ],
+  "controller": [
+   "CR800-05VD"
+  ],
+  "tcp_speed_mms": 1000,
+  "collab_speed_mms": 250,
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "options": [
+   "vision",
+   "force-sensing"
+  ],
+  "safety_standards": [
+   "ISO/TS 15066:2016",
+   "EN ISO 10218-1:2011",
+   "EN ISO 13849-1:2015",
+   "IEC 61508"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09104eng/l09104e.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The maximum payload applies only with the flange facing down (within 10 degrees of vertical). The speeds were read from a poorly extracted table; confirm them.",
+  "networks": [
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-3crh4018",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-3CRH4018",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 400,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   180
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 14,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-6crh6020",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-6CRH6020",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 17,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-6crh7020",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-6CRH7020",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 6,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 18,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-10crh60",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-10CRH60",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 600,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 20,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-10crh70",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-10CRH70",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 21,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-10crh80",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-10CRH80",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 10,
+  "reach_mm": 800,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   200,
+   300
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable. The mass of the 800 mm version was not clearly readable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-20crh8542",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-20CRH8542",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 20,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   1
+  ],
+  "mass_kg": 54,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-20crh10042",
+  "brand": "mitsubishi",
+  "family": "RH-CRH",
+  "model": "RH-20CRH10042",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 10,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.025,
+  "stroke_mm": [
+   420
+  ],
+  "wrist_inertia_kgm2": [
+   1
+  ],
+  "mass_kg": 57,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "controller": [
+   "CR800-CHD"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass is without the machine cable.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "options": [
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-3frh35",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-3FRH35",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.06
+  ],
+  "mass_kg": 29,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.41,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-3FRH35 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-3FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The cleanroom version is separate. Stroke is 120 mm for the cleanroom version.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-3frh45",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-3FRH45",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 450,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.06
+  ],
+  "mass_kg": 29,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.46,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-3FRH45 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-3FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "The cleanroom version is separate. Stroke is 120 mm for the cleanroom version.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-3frh55",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-3FRH55",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.012,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.06
+  ],
+  "mass_kg": 32,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.51,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-3FRH55 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-3FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "The cleanroom version is separate. Stroke is 120 mm for the cleanroom version. The maker page also shows 0.010 mm and 29 kg for this size.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-6frh35",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-6FRH35",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200,
+   340
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 36,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-6FRH35 M (oil mist)",
+   "RH-6FRH35 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-6FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-6frh45",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-6FRH45",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 450,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200,
+   340
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 36,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-6FRH45 M (oil mist)",
+   "RH-6FRH45 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-6FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-6frh55",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-6FRH55",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 6,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.012,
+  "stroke_mm": [
+   200,
+   340
+  ],
+  "wrist_inertia_kgm2": [
+   0.12
+  ],
+  "mass_kg": 37,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.29,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-6FRH55 M (oil mist)",
+   "RH-6FRH55 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-6FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-12frh55",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-12FRH55",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 550,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.012,
+  "stroke_mm": [
+   350,
+   450
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 65,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-12FRH55 M (oil mist)",
+   "RH-12FRH55 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-12FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate. Values were matched to arm sizes by their order in the maker table; confirm them.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-12frh70",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-12FRH70",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 700,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   350,
+   450
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 67,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-12FRH70 M (oil mist)",
+   "RH-12FRH70 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-12FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate. Values were matched to arm sizes by their order in the maker table; confirm them.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-12frh85",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-12FRH85",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 3,
+  "payload_max_kg": 12,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   350,
+   450
+  ],
+  "wrist_inertia_kgm2": [
+   0.3
+  ],
+  "mass_kg": 69,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-12FRH85 M (oil mist)",
+   "RH-12FRH85 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-12FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate. Values were matched to arm sizes by their order in the maker table; confirm them.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-20frh85",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-20FRH85",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 20,
+  "reach_mm": 850,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   350,
+   450
+  ],
+  "wrist_inertia_kgm2": [
+   1.05
+  ],
+  "mass_kg": 75,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-20FRH85 M (oil mist)",
+   "RH-20FRH85 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-20FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate. Values were matched to arm sizes by their order in the maker table; confirm them.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-20frh100",
+  "brand": "mitsubishi",
+  "family": "RH-FRH",
+  "model": "RH-20FRH100",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 20,
+  "reach_mm": 1000,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   350,
+   450
+  ],
+  "wrist_inertia_kgm2": [
+   1.05
+  ],
+  "mass_kg": 77,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.36,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 2 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RH-20FRH100 M (oil mist)",
+   "RH-20FRH100 C (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-20FRH-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP65 is the oil mist version; the cleanroom version is separate. Values were matched to arm sizes by their order in the maker table; confirm them.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rh-3frhr35",
+  "brand": "mitsubishi",
+  "family": "RH-FRHR",
+  "model": "RH-3FRHR35",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_rated_kg": 1,
+  "payload_max_kg": 3,
+  "reach_mm": 350,
+  "reach_basis": "arm-length",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   150
+  ],
+  "wrist_inertia_kgm2": [
+   0.05
+  ],
+  "mass_kg": 24,
+  "mounting": [
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP20",
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "cycle_s": 0.32,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "variants": [
+   "RH-3FRHR3512C (cleanroom)",
+   "RH-3FRHR3512W (waterproof)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RH-3FRHR-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is the waterproof version; the cleanroom version is separate. Mass is 28 kg and stroke 120 mm for the cleanroom and waterproof versions.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-8crl",
+  "brand": "mitsubishi",
+  "family": "RV-CR",
+  "model": "RV-8CRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 7,
+  "payload_max_kg": 8,
+  "reach_mm": 931,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   16.2,
+   16.2,
+   6.86
+  ],
+  "wrist_inertia_kgm2": [
+   0.45,
+   0.45,
+   0.1
+  ],
+  "mass_kg": 41,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CR800-CVD"
+  ],
+  "joint_speed_dps": [
+   288,
+   321,
+   360,
+   337,
+   450,
+   720
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "options": [
+   "force-sensing",
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting restricts J1. IP65 is for oil mist.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-12crl",
+  "brand": "mitsubishi",
+  "family": "RV-CR",
+  "model": "RV-12CRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 12,
+  "payload_max_kg": 12,
+  "reach_mm": 1504,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "wrist_moment_nm": [
+   26.5,
+   26.5,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.9,
+   0.9,
+   0.3
+  ],
+  "mass_kg": 110,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "controller": [
+   "CR800-12CVD"
+  ],
+  "joint_speed_dps": [
+   270,
+   253,
+   290,
+   487,
+   480,
+   780
+  ],
+  "uses": [
+   "material-handling",
+   "assembly"
+  ],
+  "options": [
+   "force-sensing",
+   "vision",
+   "conveyor-tracking",
+   "extra-axes"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123c.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is for oil mist.",
+  "networks": [
+   "cc-link-ie",
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-io"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-2fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-2FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 3,
+  "reach_mm": 504,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   4.17,
+   4.17,
+   2.45
+  ],
+  "wrist_inertia_kgm2": [
+   0.18,
+   0.18,
+   0.04
+  ],
+  "mass_kg": 19,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   300,
+   150,
+   300,
+   450,
+   450,
+   720
+  ],
+  "tcp_speed_mms": 4950,
+  "cycle_s": 0.6,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-2FR-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-2frl",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-2FRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 3,
+  "reach_mm": 649,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   4.17,
+   4.17,
+   2.45
+  ],
+  "wrist_inertia_kgm2": [
+   0.18,
+   0.18,
+   0.04
+  ],
+  "mass_kg": 21,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP30"
+  ],
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   225,
+   105,
+   165,
+   412,
+   450,
+   720
+  ],
+  "tcp_speed_mms": 4200,
+  "cycle_s": 0.7,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-2FRL-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-4fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-4FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 515,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   6.66,
+   6.66,
+   3.9
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.1
+  ],
+  "mass_kg": 39,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   450,
+   450,
+   300,
+   540,
+   623,
+   720
+  ],
+  "tcp_speed_mms": 9000,
+  "cycle_s": 0.36,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-4FRM (oil mist)",
+   "RV-4FRC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-4FR-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-4frl",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-4FRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 4,
+  "payload_max_kg": 4,
+  "reach_mm": 649,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   6.66,
+   6.66,
+   3.9
+  ],
+  "wrist_inertia_kgm2": [
+   0.2,
+   0.2,
+   0.1
+  ],
+  "mass_kg": 41,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   420,
+   336,
+   250,
+   540,
+   623,
+   720
+  ],
+  "tcp_speed_mms": 9000,
+  "cycle_s": 0.36,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-4FRLM (oil mist)",
+   "RV-4FRLC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-4FRL-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-7fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-7FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 7,
+  "payload_max_kg": 7,
+  "reach_mm": 713,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   16.2,
+   16.2,
+   6.86
+  ],
+  "wrist_inertia_kgm2": [
+   0.45,
+   0.45,
+   0.1
+  ],
+  "mass_kg": 65,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   360,
+   401,
+   450,
+   337,
+   450,
+   720
+  ],
+  "tcp_speed_mms": 11000,
+  "cycle_s": 0.32,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-7FRM (oil mist)",
+   "RV-7FRC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-7FR-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-7frl",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-7FRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 7,
+  "payload_max_kg": 7,
+  "reach_mm": 908,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "wrist_moment_nm": [
+   16.2,
+   16.2,
+   6.86
+  ],
+  "wrist_inertia_kgm2": [
+   0.45,
+   0.45,
+   0.1
+  ],
+  "mass_kg": 67,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   288,
+   321,
+   360,
+   337,
+   450,
+   720
+  ],
+  "tcp_speed_mms": 11000,
+  "cycle_s": 0.35,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-7FRLM (oil mist)",
+   "RV-7FRLC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-7FRL-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-7frll",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-7FRLL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 7,
+  "payload_max_kg": 7,
+  "reach_mm": 1503,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   16.2,
+   16.2,
+   6.86
+  ],
+  "wrist_inertia_kgm2": [
+   0.45,
+   0.45,
+   0.1
+  ],
+  "mass_kg": 130,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   234,
+   164,
+   219,
+   375,
+   450,
+   720
+  ],
+  "tcp_speed_mms": 15300,
+  "cycle_s": 0.63,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 1 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-7FRLLM (oil mist)",
+   "RV-7FRLLC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-7FRLL-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate. The product line leaflet gives a repeatability of 0.02 mm; the specification page gives 0.06 mm.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-13fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-13FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 12,
+  "payload_max_kg": 13,
+  "reach_mm": 1094,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   19.3,
+   19.3,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.14
+  ],
+  "mass_kg": 120,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   290,
+   234,
+   312,
+   375,
+   375,
+   720
+  ],
+  "tcp_speed_mms": 10450,
+  "cycle_s": 0.53,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 5 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-13FRM (oil mist)",
+   "RV-13FRC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-13FR-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-13frl",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-13FRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 12,
+  "payload_max_kg": 13,
+  "reach_mm": 1388,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   19.3,
+   19.3,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   0.47,
+   0.47,
+   0.14
+  ],
+  "mass_kg": 130,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   234,
+   164,
+   219,
+   375,
+   375,
+   720
+  ],
+  "tcp_speed_mms": 9700,
+  "cycle_s": 0.68,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 5 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-13FRLM (oil mist)",
+   "RV-13FRLC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-13FRL-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-20fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-20FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 15,
+  "payload_max_kg": 20,
+  "reach_mm": 1094,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "wrist_moment_nm": [
+   49,
+   49,
+   11
+  ],
+  "wrist_inertia_kgm2": [
+   1.4,
+   1.4,
+   0.14
+  ],
+  "mass_kg": 120,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "joint_speed_dps": [
+   110,
+   110,
+   110,
+   124,
+   125,
+   360
+  ],
+  "tcp_speed_mms": 4200,
+  "cycle_s": 0.7,
+  "cycle_test": "300 mm horizontal, 25 mm vertical, round trip, 5 kg",
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-20FRM (oil mist)",
+   "RV-20FRC (cleanroom)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-20FR-D&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-20frl",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-20FRL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 15,
+  "payload_max_kg": 20,
+  "reach_mm": 1388,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.05,
+  "mass_kg": 130,
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP40",
+   "IP67"
+  ],
+  "cleanroom_iso": 3,
+  "controller": [
+   "CR800-D",
+   "CR800-R",
+   "CR800-Q"
+  ],
+  "uses": [
+   "material-handling",
+   "assembly",
+   "packing"
+  ],
+  "industries": [
+   "electronics",
+   "food",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 40,
+  "variants": [
+   "RV-20FRLM (oil mist)",
+   "RV-20FRLC (cleanroom)"
+  ],
+  "source_url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09139eng/l09139n.pdf",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Wall mounting is a custom version with limited J1 travel. IP67 is the oil mist version; the cleanroom version is separate. The maker page for this model did not load, so speeds and wrist limits are left out and the rest is from the line-up leaflet.",
+  "networks": [
+   "cc-link",
+   "cc-link-ie",
+   "ethernet-ip",
+   "profinet",
+   "ethercat",
+   "profibus",
+   "devicenet"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone"
+  ]
+ },
+ {
+  "id": "mitsubishi-rv-35fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-35FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 35,
+  "reach_mm": 2100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   210,
+   210,
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   19.6,
+   19.6,
+   7.7
+  ],
+  "mass_kg": 560,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "CR860-R"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   185,
+   260,
+   260,
+   360
+  ],
+  "tcp_speed_mms": 13400,
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "variants": [
+   "RV-35FRM (oil mist)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-35_50_80FR-R_PARENT00000000004013&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Body IP67 is the oil mist version. The maker table merges cells across the three sizes, so confirm the value for each size."
+ },
+ {
+  "id": "mitsubishi-rv-50fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-50FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 50,
+  "reach_mm": 2100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   210,
+   210,
+   130
+  ],
+  "wrist_inertia_kgm2": [
+   28,
+   28,
+   11
+  ],
+  "mass_kg": 560,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "CR860-R"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   185,
+   260,
+   260,
+   360
+  ],
+  "tcp_speed_mms": 13400,
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "variants": [
+   "RV-50FRM (oil mist)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-35_50_80FR-R_PARENT00000000004013&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Body IP67 is the oil mist version. The maker table merges cells across the three sizes, so confirm the value for each size."
+ },
+ {
+  "id": "mitsubishi-rv-80fr",
+  "brand": "mitsubishi",
+  "family": "RV-FR",
+  "model": "RV-80FR",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 80,
+  "reach_mm": 2100,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.06,
+  "wrist_moment_nm": [
+   336,
+   336,
+   194
+  ],
+  "wrist_inertia_kgm2": [
+   34,
+   34,
+   13.7
+  ],
+  "mass_kg": 560,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "ip_wrist": [
+   "IP67"
+  ],
+  "controller": [
+   "CR860-R"
+  ],
+  "joint_speed_dps": [
+   180,
+   180,
+   160,
+   185,
+   165,
+   280
+  ],
+  "tcp_speed_mms": 12700,
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "variants": [
+   "RV-80FRM (oil mist)"
+  ],
+  "source_url": "https://www.mitsubishielectric.com/fa/products/faspec/detail.page?kisyu=%2Frobot&formNm=RV-35_50_80FR-R_PARENT00000000004013&lang=2&word=Robot&category=ex&id=spec",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "Body IP67 is the oil mist version. The maker table merges cells across the three sizes, so confirm the value for each size."
+ },
+ {
+  "id": "staubli-ts2-40",
+  "brand": "staubli",
+  "family": "TS2",
+  "model": "TS2-40",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8.4,
+  "reach_mm": 460,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CS9 SE",
+   "CS9 LP"
+  ],
+  "cycle_s": 0.25,
+  "cycle_test": "25-300-25 mm, 2 kg",
+  "uses": [
+   "assembly",
+   "material-handling"
+  ],
+  "industries": [
+   "electronics",
+   "automotive",
+   "medical",
+   "pharma",
+   "food"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/global/en/robotics/products/industrial-robots/scara/ts2-40.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is with the ball screw cover and bellows. Wall mounting needs a mechanical interface. ISO class 5 is the Stericlean version; food-grade, washdown and ESD each need the matching version. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-ts2-60",
+  "brand": "staubli",
+  "family": "TS2",
+  "model": "TS2-60",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8.4,
+  "reach_mm": 620,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.01,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CS9 SE",
+   "CS9 LP"
+  ],
+  "cycle_s": 0.27,
+  "cycle_test": "25-300-25 mm, 2 kg",
+  "uses": [
+   "assembly",
+   "packing",
+   "inspection"
+  ],
+  "industries": [
+   "food",
+   "pharma",
+   "electronics",
+   "automotive"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/scara/ts2-60.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is with the ball screw cover and bellows. Wall mounting needs a mechanical interface. ISO class 5 is the Stericlean version; food-grade, washdown and ESD each need the matching version. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-ts2-80",
+  "brand": "staubli",
+  "family": "TS2",
+  "model": "TS2-80",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8.4,
+  "reach_mm": 800,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.015,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CS9 SE",
+   "CS9 LP"
+  ],
+  "cycle_s": 0.3,
+  "cycle_test": "25-300-25 mm, 2 kg",
+  "uses": [
+   "assembly",
+   "inspection"
+  ],
+  "industries": [
+   "food",
+   "electronics",
+   "pharma",
+   "automotive",
+   "metal"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/tr/en/robotics/products/industrial-robots/ts2-80.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is with the ball screw cover and bellows. Wall mounting needs a mechanical interface. ISO class 5 is the Stericlean version; food-grade, washdown and ESD each need the matching version. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-ts2-100",
+  "brand": "staubli",
+  "family": "TS2",
+  "model": "TS2-100",
+  "category": "scara",
+  "cobot": false,
+  "status": "current",
+  "axes": 4,
+  "payload_max_kg": 8.4,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "stroke_mm": [
+   200,
+   400
+  ],
+  "mounting": [
+   "floor",
+   "ceiling",
+   "wall"
+  ],
+  "ip_body": [
+   "IP65"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CS9 SE",
+   "CS9 LP"
+  ],
+  "cycle_s": 0.35,
+  "cycle_test": "25-300-25 mm, 2 kg",
+  "uses": [
+   "pick-place",
+   "assembly",
+   "packing",
+   "machine-tending"
+  ],
+  "industries": [
+   "food",
+   "pharma",
+   "electronics",
+   "automotive",
+   "metal"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/scara/ts2-100.html",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "IP65 is with the ball screw cover and bellows. Wall mounting needs a mechanical interface. ISO class 5 is the Stericlean version; food-grade, washdown and ESD each need the matching version. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-40",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-40",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 2,
+  "reach_mm": 515,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 29,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 LP"
+  ],
+  "tcp_speed_mms": 8600,
+  "industries": [
+   "electronics",
+   "pharma"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd"
+  ],
+  "variants": [
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-40.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-60",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-60",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 4.5,
+  "reach_mm": 670,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 52,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 LP"
+  ],
+  "tcp_speed_mms": 8400,
+  "uses": [
+   "packing"
+  ],
+  "industries": [
+   "metal",
+   "electronics",
+   "pharma",
+   "food",
+   "medical"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-60.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-60l",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-60L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 3.7,
+  "reach_mm": 920,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 53,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 LP"
+  ],
+  "tcp_speed_mms": 11100,
+  "uses": [
+   "packing"
+  ],
+  "industries": [
+   "metal",
+   "electronics",
+   "pharma",
+   "food",
+   "medical"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-60.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-90",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-90",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 14,
+  "reach_mm": 1000,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 114,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 LP"
+  ],
+  "tcp_speed_mms": 10900,
+  "industries": [
+   "metal",
+   "electronics",
+   "pharma",
+   "food"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-90.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-90l",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-90L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 12,
+  "reach_mm": 1200,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 117,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 LP"
+  ],
+  "tcp_speed_mms": 11100,
+  "industries": [
+   "metal",
+   "electronics",
+   "pharma",
+   "food"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-90.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-90xl",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-90XL",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 7,
+  "reach_mm": 1450,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 119,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 LP"
+  ],
+  "tcp_speed_mms": 11600,
+  "industries": [
+   "metal",
+   "electronics",
+   "pharma",
+   "food"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-90.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-140",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-140",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 40,
+  "reach_mm": 1510,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.015,
+  "mass_kg": 250,
+  "mounting": [
+   "floor",
+   "angle",
+   "wall",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 MP"
+  ],
+  "tcp_speed_mms": 9500,
+  "uses": [
+   "laser-processing",
+   "machine-tending",
+   "material-handling",
+   "inspection",
+   "assembly"
+  ],
+  "industries": [
+   "food"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-140.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-160",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-160",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 40,
+  "reach_mm": 1710,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.02,
+  "mass_kg": 260,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 MP"
+  ],
+  "tcp_speed_mms": 10300,
+  "uses": [
+   "laser-processing",
+   "machine-tending",
+   "material-handling",
+   "assembly"
+  ],
+  "industries": [
+   "electronics",
+   "pharma",
+   "metal"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-160.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-160l",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-160L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 25,
+  "reach_mm": 2010,
+  "reach_basis": "wrist-centre",
+  "repeat_mm": 0.03,
+  "mass_kg": 265,
+  "mounting": [
+   "floor",
+   "ceiling"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 4,
+  "controller": [
+   "CS9 MP"
+  ],
+  "tcp_speed_mms": 12300,
+  "uses": [
+   "laser-processing",
+   "machine-tending",
+   "material-handling",
+   "assembly"
+  ],
+  "industries": [
+   "electronics",
+   "pharma",
+   "metal"
+  ],
+  "environments": [
+   "cleanroom",
+   "esd",
+   "food-grade",
+   "washdown"
+  ],
+  "variants": [
+   "HE (humid and hygienic)",
+   "Stericlean (pharma)",
+   "ESD"
+  ],
+  "source_url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/6-axis/tx2-160.html",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "IP67 is with the pressurised version. Food-grade, washdown, cleanroom and ESD each need the matching version. ISO class 4 is for the Stericlean version and was read from a merged table cell; confirm it. The maker gives one load figure only.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-200",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-200",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 170,
+  "reach_mm": 2209,
+  "reach_basis": "flange",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   50,
+   20
+  ],
+  "mass_kg": 980,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CS9 HP"
+  ],
+  "joint_speed_dps": [
+   160,
+   160,
+   165,
+   260,
+   360,
+   450
+  ],
+  "tcp_speed_mms": 12000,
+  "industries": [
+   "automotive",
+   "metal"
+  ],
+  "environments": [
+   "cleanroom",
+   "food-grade",
+   "washdown"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 45,
+  "variants": [
+   "HE (humid environment)",
+   "Stericlean (pharma)",
+   "Harsh environment",
+   "Pressurised"
+  ],
+  "source_url": "https://www.staubli.com/content/dam/robotics/products/robots/tx2/TX2-200-datasheet-EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Inertia is for axes 5 and 6. Reach is measured from axis 1 to axis 6. Ceiling mounting: ask the maker. IP67 is with the pressurised version. Food-grade and washdown need the HE version.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2-200l",
+  "brand": "staubli",
+  "family": "TX2",
+  "model": "TX2-200L",
+  "category": "articulated",
+  "cobot": false,
+  "status": "current",
+  "axes": 6,
+  "payload_max_kg": 110,
+  "reach_mm": 2609,
+  "reach_basis": "flange",
+  "repeat_mm": 0.02,
+  "wrist_inertia_kgm2": [
+   40,
+   15
+  ],
+  "mass_kg": 1000,
+  "mounting": [
+   "floor"
+  ],
+  "ip_body": [
+   "IP65",
+   "IP67"
+  ],
+  "cleanroom_iso": 5,
+  "controller": [
+   "CS9 HP"
+  ],
+  "joint_speed_dps": [
+   160,
+   160,
+   165,
+   260,
+   360,
+   450
+  ],
+  "tcp_speed_mms": 14000,
+  "industries": [
+   "automotive",
+   "metal"
+  ],
+  "environments": [
+   "cleanroom",
+   "food-grade",
+   "washdown"
+  ],
+  "temp_min_c": 5,
+  "temp_max_c": 45,
+  "variants": [
+   "HE (humid environment)",
+   "Stericlean (pharma)",
+   "Harsh environment",
+   "Pressurised"
+  ],
+  "source_url": "https://www.staubli.com/content/dam/robotics/products/robots/tx2/TX2-200-datasheet-EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Inertia is for axes 5 and 6. Reach is measured from axis 1 to axis 6. Ceiling mounting: ask the maker. IP67 is with the pressurised version. Food-grade and washdown need the HE version.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2touch-60",
+  "brand": "staubli",
+  "family": "TX2touch",
+  "model": "TX2touch-60",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 3.5,
+  "payload_max_kg": 4.5,
+  "reach_mm": 670,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.02,
+  "mass_kg": 51,
+  "controller": [
+   "CS9 LP"
+  ],
+  "safety": "Safe speed, stop, zone and tool functions, and a touch-sensitive skin that stops the robot on contact; SIL 3 / PL e",
+  "source_url": "https://assets.staubli.com/Robotics/Landing_pages/TX2touch_range_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 9 kg under conditions set by the maker. The leaflet says only \"CS9\"; its size matches the CS9 LP.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2touch-60l",
+  "brand": "staubli",
+  "family": "TX2touch",
+  "model": "TX2touch-60L",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 2,
+  "payload_max_kg": 3.7,
+  "reach_mm": 920,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 52,
+  "controller": [
+   "CS9 LP"
+  ],
+  "safety": "Safe speed, stop, zone and tool functions, and a touch-sensitive skin that stops the robot on contact; SIL 3 / PL e",
+  "source_url": "https://assets.staubli.com/Robotics/Landing_pages/TX2touch_range_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 5 kg under conditions set by the maker. The leaflet says only \"CS9\"; its size matches the CS9 LP.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2touch-90",
+  "brand": "staubli",
+  "family": "TX2touch",
+  "model": "TX2touch-90",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 6,
+  "payload_max_kg": 14,
+  "reach_mm": 1000,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.03,
+  "mass_kg": 111,
+  "controller": [
+   "CS9 LP"
+  ],
+  "safety": "Safe speed, stop, zone and tool functions, and a touch-sensitive skin that stops the robot on contact; SIL 3 / PL e",
+  "source_url": "https://assets.staubli.com/Robotics/Landing_pages/TX2touch_range_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 20 kg under conditions set by the maker. The leaflet says only \"CS9\"; its size matches the CS9 LP.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2touch-90l",
+  "brand": "staubli",
+  "family": "TX2touch",
+  "model": "TX2touch-90L",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 5,
+  "payload_max_kg": 12,
+  "reach_mm": 1200,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.035,
+  "mass_kg": 114,
+  "controller": [
+   "CS9 LP"
+  ],
+  "safety": "Safe speed, stop, zone and tool functions, and a touch-sensitive skin that stops the robot on contact; SIL 3 / PL e",
+  "source_url": "https://assets.staubli.com/Robotics/Landing_pages/TX2touch_range_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 15 kg under conditions set by the maker. The leaflet says only \"CS9\"; its size matches the CS9 LP.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
+  "id": "staubli-tx2touch-90xl",
+  "brand": "staubli",
+  "family": "TX2touch",
+  "model": "TX2touch-90XL",
+  "category": "articulated",
+  "cobot": true,
+  "status": "current",
+  "axes": 6,
+  "payload_rated_kg": 4,
+  "payload_max_kg": 7,
+  "reach_mm": 1450,
+  "reach_basis": "not-stated",
+  "repeat_mm": 0.04,
+  "mass_kg": 116,
+  "controller": [
+   "CS9 LP"
+  ],
+  "safety": "Safe speed, stop, zone and tool functions, and a touch-sensitive skin that stops the robot on contact; SIL 3 / PL e",
+  "source_url": "https://assets.staubli.com/Robotics/Landing_pages/TX2touch_range_EN.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Up to 9 kg under conditions set by the maker. The leaflet says only \"CS9\"; its size matches the CS9 LP.",
+  "networks": [
+   "ethercat",
+   "ethernet-ip",
+   "profinet",
+   "modbus-tcp"
+  ],
+  "safety_functions": [
+   "safe-speed",
+   "safe-zone",
+   "safety-network"
+  ]
+ },
+ {
   "id": "universal-robots-ur3e-540",
   "brand": "universal-robots",
   "family": "e-Series",
