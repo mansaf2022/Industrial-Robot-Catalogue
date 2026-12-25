@@ -12,7 +12,9 @@
 <meta property="og:title" content="Find an industrial robot for your job | Industrial Robot Catalogue">
 <meta property="og:description" content="Answer questions about your project and get a shortlist of industrial robots and cobots with reasons, checked against published specifications.">
 <meta property="og:url" content="https://mansaf2022.github.io/Industrial-Robot-Catalogue/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://mansaf2022.github.io/Industrial-Robot-Catalogue/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <!-- seo:end -->
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
@@ -25,6 +27,7 @@
   })();
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -48,6 +51,49 @@
 </header>
 
 <div id="main" tabindex="-1">
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero-in">
+      <div>
+        <h2 id="hero-title">Choose an industrial robot for the job it has to do</h2>
+        <p>Describe the load, the reach and the surroundings. You get a shortlist of industrial robots and cobots, with a reason for each one and a link to the maker's document.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn primary" id="hero-start">Find a robot for my job</button>
+          <a class="btn" href="#/finder">Browse all robots</a>
+        </div>
+      </div>
+      <!-- Generic robot, no brand. One worked example: part 3 kg + gripper 1 kg = 4 kg, with 30% spare = 5.2 kg (select/engine.js). -->
+      <svg viewBox="0 0 640 420" role="img" aria-label="Example: a robot arm holds a 3 kg part in a 1 kg gripper, 900 mm from its base. With 30 percent spare it needs a payload of at least 5.2 kg.">
+        <defs>
+          <linearGradient id="h-metal" x1="0" x2="1"><stop offset="0" stop-color="#7C838F"/><stop offset=".35" stop-color="#565C67"/><stop offset="1" stop-color="#2B2E35"/></linearGradient>
+          <linearGradient id="h-arm" gradientUnits="userSpaceOnUse" x1="150" y1="150" x2="206" y2="172"><stop offset="0" stop-color="#8A909C"/><stop offset=".45" stop-color="#5C626D"/><stop offset="1" stop-color="#33373F"/></linearGradient>
+          <linearGradient id="h-fore" gradientUnits="userSpaceOnUse" x1="320" y1="68" x2="314" y2="124"><stop offset="0" stop-color="#9298A4"/><stop offset=".45" stop-color="#5C626D"/><stop offset="1" stop-color="#33373F"/></linearGradient>
+          <linearGradient id="h-steel" x1="0" x2="1"><stop offset="0" stop-color="#D9DCE1"/><stop offset=".55" stop-color="#A5ABB6"/><stop offset="1" stop-color="#777E8B"/></linearGradient>
+          <linearGradient id="h-zone" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="330"><stop offset="0" stop-color="#8FA6D9" stop-opacity="0"/><stop offset=".55" stop-color="#8FA6D9" stop-opacity=".2"/><stop offset="1" stop-color="#8FA6D9" stop-opacity=".34"/></linearGradient>
+          <linearGradient id="h-arc" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="200"><stop offset="0" stop-color="#8FA6D9" stop-opacity="0"/><stop offset="1" stop-color="#8FA6D9"/></linearGradient>
+        </defs>
+        <path d="M66 330H560L606 378H20Z" fill="#24272D"/>
+        <path d="M150 244L245 0H361L365 4A322 322 0 0 1 460 330H150Z" fill="url(#h-zone)"/>
+        <path d="M365 4A322 322 0 0 1 460 330" stroke="url(#h-arc)" stroke-dasharray="7 6" fill="none"/>
+        <ellipse cx="158" cy="352" rx="98" ry="15" fill="#101216"/><ellipse cx="430" cy="352" rx="82" ry="12" fill="#101216"/>
+        <path d="M362 306H498V344a68 9 0 0 1-136 0Z" fill="#33373F"/><ellipse cx="430" cy="306" rx="68" ry="10" fill="#4B505A"/>
+        <path d="M84 326H216V346H84Z" fill="url(#h-metal)"/><path d="M84 326.5H216" stroke="#A9AEB8"/>
+        <path d="M108 262H192L202 326H98Z" fill="url(#h-metal)"/><path d="M103 300H197" stroke="#17191D" stroke-width="3"/>
+        <path d="M150 244L206 90" stroke="url(#h-arm)" stroke-width="56" stroke-linecap="round"/>
+        <path d="M137 238L190 92" stroke="#A9AEB8" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+        <path d="M206 88L262 84L420 108V132L262 128L206 124Z" fill="url(#h-fore)"/><path d="M262 84.5L420 108.5" stroke="#C9CDD4" stroke-opacity=".6"/>
+        <circle cx="150" cy="244" r="40" fill="url(#h-metal)"/><circle cx="150" cy="244" r="25" fill="#33373F"/><circle cx="150" cy="244" r="9" fill="#8FA6D9"/>
+        <circle cx="206" cy="100" r="34" fill="url(#h-metal)"/><circle cx="206" cy="100" r="20" fill="#33373F"/><circle cx="206" cy="100" r="7" fill="#8FA6D9"/>
+        <circle cx="430" cy="121" r="23" fill="url(#h-metal)"/><circle cx="430" cy="121" r="12" fill="#33373F"/><circle cx="430" cy="121" r="4.5" fill="#8FA6D9"/>
+        <path d="M413 138H447V164H413Z" fill="url(#h-metal)"/><rect x="408" y="164" width="44" height="8" fill="#1F2126"/>
+        <path d="M394 172H466V188H394Z" fill="url(#h-metal)"/><path d="M396 188H408V228H396ZM452 188H464V228H452Z" fill="#7C838F"/>
+        <path d="M408 206v34a22 5 0 0 0 44 0v-34Z" fill="url(#h-steel)"/><ellipse cx="430" cy="206" rx="22" ry="5" fill="#E6E8EB"/><ellipse cx="430" cy="206" rx="10" ry="2.4" fill="#4B505A"/>
+        <g stroke="#A9AEB8" fill="none"><path d="M150 394H430M150 388V400M430 388V400"/><path d="M452 222L490 196H506"/></g>
+        <text x="290" y="414" text-anchor="middle">900 mm reach needed</text>
+        <text x="512" y="180" class="dim">Part, gripper</text><text x="512" y="199">3 kg + 1 kg</text>
+        <text x="512" y="230" class="dim">Payload</text><text x="512" y="249">5.2 kg or more</text>
+      </svg>
+    </div>
+  </section>
   <main id="view-select" class="page" hidden></main>
   <div id="view-finder" hidden>
     <nav class="tabs" id="tabs" role="tablist" aria-label="Robot category"></nav>
