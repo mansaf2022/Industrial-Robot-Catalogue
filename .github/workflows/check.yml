@@ -20,4 +20,4 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/build.mjs
-      - run: node --test tests/data.test.mjs
+      - run: node --test tests/data.test.mjs tests/select.test.mjs

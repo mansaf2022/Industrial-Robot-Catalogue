@@ -5,6 +5,7 @@ import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT, COLUMNS, loadData, coverage, report, withController } from "./validate.mjs";
 import { writePages } from "./pages.mjs";
+import { formUrl } from "../public/js/ui/feedback.js";
 
 const data = loadData();
 console.log(coverage(data.brands, data.robots) + "\n");
@@ -38,6 +39,8 @@ writeFileSync(join(out, "meta.json"), json(meta));
 // Site settings for the browser.
 const settings = JSON.parse(readFileSync(join(ROOT, "settings.json"), "utf8"));
 writeFileSync(join(out, "settings.json"), json(settings));
+if (settings.site?.feedback_form && !formUrl(settings.site.feedback_form, { a: {}, requirement: [], robots: [], total: 0 }))
+  console.warn("WARN  settings.json feedback_form is ignored: it must be a full docs.google.com/forms pre-filled link with TEST as the answer to fill in.");
 
 // Static robot pages, list page, sitemap, robots, SEO tags.
 const pages = writePages({ root: ROOT, robots, brands: data.brands, meta, settings });

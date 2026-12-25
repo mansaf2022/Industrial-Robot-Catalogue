@@ -1,6 +1,7 @@
 # Industrial Robot Catalogue
 
-A static, read-only website for finding and comparing industrial robots and cobots across brands.
+A static website that helps someone select an industrial robot or cobot from their project requirements.
+A questionnaire gives a shortlist with reasons; the full list of robots is a second page.
 Plain HTML/CSS/JS, no backend. Built from the code of the Industrial Camera Catalogue.
 
 **Status: private pilot, not published.** Brands so far: FANUC, Universal Robots and Epson (pilot), and ABB, KUKA, Yaskawa, Kawasaki, Nachi, Mitsubishi Electric, DENSO and Stäubli (set 1); Doosan, Techman, JAKA, Dobot, Elite, FAIRINO, Huayan, AUBO, Rainbow, Hanwha, Kassow and NEURA (set 2); Yamaha, Shibaura, Inovance, EFORT, HD Hyundai, Comau, ROKAE, SIASUN, HIWIN, Delta, IAI and Estun (set 3); Panasonic, OTC Daihen, Franka, Flexiv, Neuromeka, Agile Robots, UFACTORY, Standard Bots, Brooks, igus, Codian, autonox and Schneider Electric (set 4).
@@ -44,8 +45,16 @@ npm run serve      # http://127.0.0.1:8765
 ### Controllers
 One row per controller in `data/controllers.csv`. `name` must match the robots' `controller` column. A value must hold for every robot with that controller; otherwise put it on the robots it applies to.
 
+## Questionnaire
+- `public/js/select/questions.js`: steps, questions, and which industry or task makes a question matter.
+- `public/js/select/engine.js`: the selection rules (pure functions, tested in `tests/select.test.mjs`).
+- `public/js/ui/select.js`: the pages.
+- `public/js/ui/feedback.js`: feedback section under the shortlist. With `feedback_form` set in `settings.json` it opens that Google Form with the result filled in; the message to copy is the fallback. The "answer code" in a message opens the same result: `#/select/result?<code>`.
+- Only a published value can remove a robot. A missing value is "ask the maker": it never removes and never counts as met.
+- The questionnaire reads these optional robot fields when they exist: `uses`, `environments`, `networks`, `options`, `safety_functions`, `temp_min_c`, `temp_max_c`.
+
 ## URLs
-`#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`
+`#/select/<step>?<answers>`, `#/select/result?<answers>`, `#/finder?cat=…&b=…&q=…&pay=…&reach=…&s=…`, `#/robot/<id>`, `#/compare?ids=…`
 
 ## Before publishing
 - Set `site.url` and `site.issues_url` in `settings.json`.
