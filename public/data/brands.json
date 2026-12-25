@@ -47,5 +47,12 @@
   "country": "Switzerland",
   "website": "https://www.abb.com/robotics",
   "colour_hex": "#FF000F"
+ },
+ {
+  "id": "kuka",
+  "name": "KUKA",
+  "country": "Germany",
+  "website": "https://www.kuka.com",
+  "colour_hex": "#FF5800"
  }
 ]

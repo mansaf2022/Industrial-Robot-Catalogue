@@ -743,5 +743,53 @@
   "checked": "2026-12-25",
   "verify": false,
   "notes": "Up to 6 additional drive units. SafeMove safety is available. The datasheet lists PROFINET, EtherNet/IP, CC-Link IE, EtherCAT, DeviceNet and PROFIsafe, but not readably by controller type, so networks are left empty. ISO 10218:2025 needs RobotWare 8.0."
+ },
+ {
+  "brand": "kuka",
+  "name": "KR C5 micro",
+  "networks": [
+   "profinet",
+   "ethernet-ip",
+   "ethercat"
+  ],
+  "options": [
+   "extra-axes"
+  ],
+  "safety_functions": [
+   "safety-network"
+  ],
+  "safety_standards": [
+   "ISO 10218-1",
+   "ISO 13849-1"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "supply": "AC 200-240 V, single phase",
+  "cabinets": [
+   "392 x 300 x 134"
+  ],
+  "temp_min_c": 0,
+  "temp_max_c": 45,
+  "ip": "IP20",
+  "source_url": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kr_c5_micro_en.pdf",
+  "checked": "2026-12-25",
+  "verify": false,
+  "notes": "Mass 9.8 kg. EtherCAT as a device needs an external gateway. Cat. 3 / PL d. The leaflet also mentions IP54 for the cabinet."
+ },
+ {
+  "brand": "kuka",
+  "name": "KR C5 micro-2",
+  "options": [
+   "extra-axes"
+  ],
+  "io_in": 16,
+  "io_out": 16,
+  "cabinets": [
+   "449 x 300 x 89"
+  ],
+  "source_url": "https://www.kuka.com/en-us/products/robotics-systems/robot-controllers/kr-c5-micro",
+  "checked": "2026-12-25",
+  "verify": true,
+  "notes": "From the page for the KR C5 micro with iiQKA.OS2, whose size differs from the older KR C5 micro; confirm that it is the KR C5 micro-2. KUKA says all current fieldbus standards are supported, without naming them."
  }
 ]
